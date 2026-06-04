@@ -1,0 +1,77 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Design-Tokens: Light (:root) + Dark (.dark) — passend zu ausbildungswelt.traivend.com */
+@layer base {
+  :root {
+    /* ---- Light Mode (warmes Creme/Weiß wie im Screenshot) ---- */
+    --background: 36 24% 87%;
+    --background-secondary: 36 30% 92%;
+    --foreground: 24 12% 14%;
+    --primary: 33 94% 52%;
+    --primary-glow: 33 100% 60%;
+    --primary-foreground: 0 0% 100%;
+    --card: 40 40% 99%;
+    --card-elevated: 0 0% 100%;
+    --card-foreground: 24 12% 16%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 24 12% 16%;
+    --secondary: 36 22% 90%;
+    --secondary-foreground: 24 12% 18%;
+    --muted: 36 20% 89%;
+    /* dunkler für klare Lesbarkeit auf hellem Creme (WCAG-AA) */
+    --muted-foreground: 26 12% 30%;
+    --accent: 33 94% 52%;
+    --accent-foreground: 0 0% 100%;
+    --success: 142 65% 35%;
+    --success-glow: 142 70% 45%;
+    --success-foreground: 0 0% 100%;
+    --destructive: 0 75% 50%;
+    --destructive-foreground: 0 0% 100%;
+    --border: 32 16% 73%;
+    --input: 32 18% 84%;
+    --ring: 33 94% 52%;
+    --radius: 0.75rem;
+  }
+
+  .dark {
+    /* ---- Dark Mode (Default) ---- */
+    --background: 0 0% 7%;
+    --background-secondary: 0 0% 12%;
+    --foreground: 0 0% 98%;
+    --primary: 38 92% 55%;
+    --primary-glow: 33 100% 64%;
+    --primary-foreground: 0 0% 7%;
+    --card: 0 0% 10%;
+    --card-elevated: 0 0% 14%;
+    --card-foreground: 0 0% 95%;
+    --popover: 0 0% 10%;
+    --popover-foreground: 0 0% 95%;
+    --secondary: 0 0% 18%;
+    --secondary-foreground: 0 0% 95%;
+    --muted: 0 0% 20%;
+    --muted-foreground: 0 0% 65%;
+    --accent: 38 92% 55%;
+    --accent-foreground: 0 0% 7%;
+    --success: 142 76% 36%;
+    --success-glow: 142 76% 50%;
+    --success-foreground: 0 0% 98%;
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 0 0% 20%;
+    --input: 0 0% 18%;
+    --ring: 38 92% 55%;
+    --radius: 0.75rem;
+  }
+
+  * {
+    border-color: hsl(var(--border));
+  }
+  body {
+    background-color: hsl(var(--background));
+    color: hsl(var(--foreground));
+    font-family: Inter, system-ui, -apple-system, sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+}

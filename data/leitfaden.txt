@@ -1,0 +1,503 @@
+Leitfaden
+Leitfaden für die Traivend-Ausbildungswelt
+Der Leitfaden für die Traivend-Ausbildungswelt ist so aufgebaut, dass der Trader in jeder Phase genau weiß, welches Video als Nächstes anzuschauen ist und welche Aufgaben anschließend bearbeitet werden sollen. Aufgrund des großen Umfangs an Videomaterial ist es nicht sinnvoll, sämtliche Inhalte auf einmal zu konsumieren. Stattdessen wechseln sich Theorie- und Praxisphasen bewusst kontinuierlich ab, um das Gelernte direkt anwenden zu können.
+Neben den klassischen Prüfungen am Ende eines jeden (Unter-)Moduls gibt es innerhalb der einzelnen Phasen zusätzliche Aufgaben, die den Trader möglichst früh an die praktische Arbeit im Chart heranführen sollen. Jede Phase besteht daher aus einem Video-Block und einem darauf aufbauenden Aufgaben-Block.
+Es wird empfohlen, die Videos jeweils zweimal durchzuarbeiten. Im ersten Durchgang soll der Fokus ausschließlich auf dem Verständnis des Inhalts liegen. Im zweiten Durchgang sollten ergänzende Notizen erstellt werden, um die wichtigsten Inhalte aktiv zu verarbeiten. Erst nachdem beide Durchgänge abgeschlossen wurden, sollten die zusätzlichen Aufgaben bearbeitet werden.
+Wichtig ist außerdem, Themen erst dann abzuschließen, wenn sie wirklich verstanden wurden. Offene Fragen sollten zunächst eigenständig analysiert und durchdacht werden, bevor sie im Discord gestellt werden, da genau dieser eigene Lösungsprozess einen wesentlichen Teil des Lerneffekts ausmacht. Schwierige Themen sollten regelmäßig wiederholt und zusätzlich mit eigenen Zusammenfassungen oder bestehenden Dokumenten der Traivend-Family abgeglichen werden.
+Phase 1: Grundlagen & Bias
+Anzusehende Videos (Theorie)
+Einstieg ins Trading
+Onboarding
+3 Lektionen
+1h 35min
+Grundverständnis
+Charttechnisches Grundverständnis
+Fundamentales Grundverständnis
+67 Lektionen
+5h 46min
+Analyse
+Grundlagen-Analyse
+Bias
+Spielfeldanalyse
+689 Lektionen
+49h 34min
+Zusätzliche Aufgaben (Praxis)
+Sobald ein grundlegendes Marktverständnis aufgebaut wurde, beginnt das strukturierte Bias- und Analyse-Training. Dazu gehören unter anderem das Erstellen von M15-Analysen (einfache Handelsverlaufsanalyse) sowie von eigenen Bias-Analysen. Der Trader bekommt hierfür Aufgaben mit Musterlösungen, jeweils für den NQ und den ES.
+
+Ziel dieser Phase ist es, den Markt nicht mehr zufällig wahrzunehmen, sondern klare Strukturen, Wahrscheinlichkeiten und wiederkehrende Verhaltensmuster erkennen zu lernen.
+To-Do:
+Erstellen von …
+4 M15-Analysen (2x NQ, 2x ES)
+4 Bias-Analysen gemäß Workbook (Beschreibung, Interpretation, Bias-Einschätzung, Location einzeichnen) (2x NQ, 2x ES)
+Phase 2: Technische Infrastruktur & Plattform-Setup 
+Anzusehende Videos (Theorie)
+Einstieg ins Trading
+Technische Grundlagen
+Technische Basis
+Datenfeed
+Plattformen
+
+Zusätzliche Aufgaben (Praxis)
+Installiere und konfiguriere deine bevorzugten Trading-Plattformen. Für den Beginn reicht es, wenn du dich entweder für Atas oder für TradingView entscheidest. Achte bei TradingView darauf, dass du auch die Möglichkeit zum Replay (Balkenwiedergabe) hast. Dafür brauchst du min. das Essential-Paket. In Atas ist dies automatisch enthalten. Bookmap kannst du zunächst über den Discord-Stream benutzen. Für spätere Praxisübungen empfiehlt es sich aber auch hier, bereits ein Monats-Abo abzuschließen.
+Stelle zudem sicher, dass dein Datenfeed korrekt läuft, damit du für die anstehende Beobachtungsphase bereit bist.
+Mach dich mit den Plattformen vertraut, indem du nun selbst eigene Bias-Analysen erstellst. Hierfür reicht entweder Atas oder TradingView. Lade hierfür ausgewählte Handelstage rein, mache deine Bias-Analyse für den entsprechenden Handelstag und gleiche sie im Anschluss mit der Musterlösung und dem echten Handelsverlauf für den jeweiligen Handelstag ab. 
+Notiere dir vor allem, was gut lief und woran du noch arbeiten musst. Gibt es Punkte, die du komplett vergessen hast oder bei denen du dir unsicher warst? Falls erforderlich, gehe in das entsprechende Modul zurück und arbeite die nötigen Lektionen nochmal durch. 
+To-Do:
+Erstellen von …
+Einer kurzen Anleitung, wie man das Bar-Replay in TradingView bzw. den entsprechenden Handelstag in Atas einstellt.
+6 Bias-Analysen an ausgewählten Handelstagen. Hier nur Bias-Einschätzung und Locations einzeichnen. (3x NQ, 3x ES)
+Phase 3: Orderflow und erste Marktbeobachtung 
+Anzusehende Videos (Theorie)
+Vorbereitung Live-Markt
+Management
+Trademanagement
+Risikomanagement
+Intraday Management
+Scalping Management
+
+Orderflow
+FPC-Grundlagen
+Grundlagen vom Orderflow
+Algos
+Auktionsqualität und -geschwindigkeit
+FPC (fortgeschritten)
+Delta/Cum-Delta
+Price Action
+Liquidität (Spoofing/Flippping)
+Korrelation
+Anomalien
+Indikatoren
+Erweiterte Marktmechanismen (fortgeschritten)
+
+Zusätzliche Aufgaben (Praxis)
+Nachdem die Grundlagen erarbeitet wurden, folgt die wichtigste Phase der Ausbildung: das reine Marktverständnis. Für mindestens zwei Wochen sollten die Märkte täglich für etwa 60-90 Min. beobachtet werden. Bevorzugte Zeit ist zwischen 15-18 Uhr (US-Opening). Aber auch EU-Opening (9-11 Uhr) oder Abend-Session (19-21:30 Uhr) sind möglich – je nach zeitlicher Präferenz. Dabei werden bewusst keine Trades ausgeführt. Ziel ist zunächst nur, ein Gefühl für den Markt zu entwickeln und das Marktverhalten lesen zu lernen. 
+Hierfür wird folgendes Chart-Setup empfohlen:
+ES: FPC im M5-Chart, M15-Chart
+NQ: M1 oder 900er Tickchart, M15-Chart
+
+Beobachtet werden sollen unter anderem:
+Trend- und Balancephasen
+Auktionsqualität
+Konsolidierungen
+Akkumulationen und Distributionen
+Exhaustions
+Fakeouts
+Stopruns
+Divergenzen
+Cluster (FPC)
+Big Trades (FPC)
+Stacked Imbalances (FPC)
+Velocity
+
+Auffällige Situationen sollten per Screenshot dokumentiert und ausführlich beschrieben werden. In der ersten Woche (5 Handelstage) beschränkt sich die Analyse auf die reine Price Action in Atas oder TradingView, ggf. mit dem FPC. Die Analyse im FPC lässt sich aktuell jedoch nur mit Atas durchführen.
+To-Do:
+Erstellen von …
+3 Beispielen im NQ im M1-Chart.
+3 Beispielen im ES im FPC.
+Diese sollen lediglich eine Orientierung geben, wie die Aufgabe von oben auszusehen hat.
+
+In der zweiten Woche (5 Handelstage) erfolgt derselbe Prozess in Bookmap, diesmal mit zusätzlichem Fokus auf:
+Liquidität (Spoofing & Flipping, langfristige LQ, LQ-Blocks, offene LQ-Zonen) 
+Velocity
+Korrelation
+Stopruns
+Fakeouts
+Cum Delta
+
+To-Do:
+Erstellen von …
+3 Beispielen im NQ in Bookmap.
+3 Beispielen im ES in Bookmap.
+Diese sollen lediglich eine Orientierung geben, wie die Aufgabe von oben auszusehen hat.
+
+Ziel dieser Phase ist es, die Marktmechanik und das Verhalten von Käufern und Verkäufern besser zu verstehen, bevor überhaupt aktiv gehandelt wird.
+Phase 4: Fortgeschrittenes Bias-Training 
+Anzusehende Videos (Theorie)
+Vorbereitung Live-Markt
+Fortgeschrittenes Fundament
+Marktcharakteristiken und Logiken
+Die entscheidenden Kernfaktoren
+Was ist ein Trading-Setup?
+Orderflow Workshop
+
+Zusätzliche Aufgaben (Praxis)
+Gehe in die Charts (M5-Chart im ES (ohne FPC), M1-Chart im NQ) und achte bewusst auf nachfolgende Marktcharakteristika, indem du zu jeder Charakteristik zehn Handelssituationen per Screenshot raussuchst und die wichtigsten Auffälligkeiten festhälst.
+Konsolidierung
+Akkumulation
+Distribution
+Exhaustion
+Fakeouts von markanten Strukturpunkten
+
+Frage dich unter anderem folgende Punkte:
+Woran erkennt man, dass die Handelssituation eine Konsolidierung, Akkumulation etc. war?
+Macht es Sinn, dass der Markt an diesem Preisbereich konsolidiert, akkumuliert etc. (ja/nein mit Begründung)?
+Hätte man diese Handelssituation auch traden können (ja/nein mit Begründung)?
+
+To-Do:
+Erstellen von …
+Jeweils einem Beispiel im NQ & ES zu jeder Marktcharakteristik.
+Diese sollen lediglich eine Orientierung geben, wie die Aufgabe von oben auszusehen hat.
+Phase 5: Handelsansätze im Research
+Anzusehende Videos (Theorie)
+Findung der Edge
+Handelsansätze
+Scalping (Strategien & Setups)
+Intraday (Strategien)
+
+Zusätzliche Aufgaben (Praxis)
+Darauf aufbauend beginnt das eigentliche Strategie-Research. Für jeden Handelsansatz sollten zehn hochwertige Praxisbeispiele per Screenshot gesammelt werden, sowohl Gewinner als auch Verlierer. Dabei müssen der vorherige Handelsverlauf, die Marktsituation, die Location, der Entry, Stop-Loss und Take-Profit analysiert und dokumentiert werden.
+
+Zusätzlich sollte beschrieben werden:
+Was sprach für den Trade?
+Was sprach gegen den Trade?
+Warum war die Location gut oder schlecht?
+Wie war die Marktstruktur?
+Wie war die Auktionsqualität?
+
+Entscheide dich zunächst entweder für die Strategien aus dem Scalping oder aus dem Intraday-Handel. Gerne kann auch beides gemacht werden, um ein besseres Gefühl zu bekommen, in welche Richtung man sein eigenes Trading später auslegen möchte. 
+Für die Dokumentation der Scalping-Ansätze ist Bookmap sehr stark zu empfehlen. Hierfür lohnt es sich im Zuge dieser Phase, Bookmap für min. einen Monat zu abonnieren. Hier können entsprechende Replay-Dateien für Bookmap heruntergeladen werden. Für das Intraday-Research ist der Kerzenchart vollkommen ausreichend.
+
+To-Do:
+Erstellen von …
+Jeweils einem Beispiel im NQ & ES zu jedem Handelsansatz - sowohl Scalping als auch Intraday.
+Diese sollen lediglich eine Orientierung geben, wie die Aufgabe von oben auszusehen hat.
+Phase 6: Handelsansätze am Live-Markt
+Anzusehende Videos (Theorie)
+Findung der Edge
+Live-Markt-Analyse
+
+Zusätzliche Aufgaben (Praxis)
+Hier werden zu jedem Setup 4 Live-Praxisbeispiele getradet (Replay auch möglich) - 2 Beispiele, in denen das Setup aufgegangen ist, und 2 Beispiele, in denen es nicht aufgegangen ist (4 Screenshots pro Setup).
+
+Regeln:
+Anwendung des Fill-or-Kill Managements.
+Screenshots des gesamten Workspace inklusive Markierung von Entry, SL und TP.
+Ausführliche Beschreibung: Warum wurde der Trade gemacht? Was sprach dafür/dagegen? Wäre der Trade weitergelaufen? War der SL gut gesetzt? Verbesserungspotenziale?
+Hier besteht bereits die Möglichkeit, die Trades in TradeTracer einzupflegen.
+Phase 7: Fokusphase
+Anzusehende Videos (Theorie)
+-
+Zusätzliche Aufgaben (Praxis)
+Welche zwei Setups aus Phase 6 haben dir am besten gefallen? Diese werden nun in einem Markt aktiv gehandelt. Ziel ist es, Spezialisierung und Routine aufzubauen, statt ständig zwischen verschiedenen Ansätzen zu wechseln. Definiere dir im Vorhinein feste Regeln, die du während dem aktiven Handel einhalten möchtest.
+
+Orientiere dich hierbei an folgende Parameter:
+Risiko-Regeln (max. SL pro Trade)
+Kontraktanzahl
+Handelszeiten (EU-Session, US-Session, Abend-Session)
+Tageslimits, ab wann du den Tag beendest (Daily Win/Loss)
+Trade-Limits, wie viel Trades du max. an einem Handelstag bzw. pro Handelssession machen möchtest.
+
+Jeder Trade wird vollständig dokumentiert, inklusive:
+Charts
+Bookmap (abhängig on Scalping oder Intraday)
+Emotionen
+Fehlern
+Regelverstößen
+
+Dadurch entsteht eine strukturierte Arbeitsweise und die Fähigkeit, konsistent nach klaren Regeln zu handeln. Diese Phase ist entscheidend, um im weiteren Verlauf mehr Klarheit darüber zu bekommen, wie man sich im Umfeld des aktiven Tradings verhält und welche Eigenschaften man dabei aufweist. Damit kann sichergestellt werden, dass der anschließende Persönlichkeitstest bereits mit einer gewissen Markterfahrung beantwortet werden kann.
+Phase 8: Trader-Persönlichkeit
+Anzusehende Videos (Theorie)
+Findung der Edge
+Edge-Schmiede
+
+Zusätzliche Aufgaben (Praxis)
+In dieser Phase gilt es die eigene Trading-Persönlichkeit zu bestimmen. Anhand von 10-20 Fragen gilt es herauszufinden, welcher Trading-Stil am besten zur eigenen Persönlichkeit passt und mit welchen Tools und Chartdarstellungen man sich am wohlsten fühlt. Dieser Test soll in die Ausbildungswelt integriert werden und nach dem Beantworten der Fragen automatisch ein Ergebnis liefern. 
+Ein Fragen- oder Persönlichkeitstest kann dabei helfen, einen sinnvollen Fokus festzulegen und Überforderung durch zu viele gleichzeitige Ansätze zu vermeiden. Das Ergebnis ist lediglich eine Empfehlung. Letztendlich entscheidet der Trader selbst, welchen Ansatz (Scalping, Intraday oder irgendwas dazwischen) er verfolgt, welche Märkte (NQ oder ES) er traden und welches Chart-Setup (reiner Kerzen-Chart, mit/ohne FPC, mit/ohne Bookmap etc.) er benutzen möchte.
+
+To-Do:
+Persönlichkeitstest erstellen
+Phase 9: Tradingplan erstellen
+Anzusehende Videos (Theorie)
+Findung der Edge
+Tradingplan
+
+Zusätzliche Aufgaben (Praxis)
+Bevor aktiv und strukturiert gehandelt wird, sollte ein eigener Tradingplan erstellt werden. Ziel ist es, klare Regeln und Prozesse zu definieren, um impulsives und emotionales Handeln zu vermeiden. Der Tradingplan dient als persönliches Regelwerk und bildet die Grundlage für langfristige Konstanz. 
+Der Tradingplan sollte regelmäßig angepasst und weiterentwickelt werden, sobald neue Erkenntnisse oder Erfahrungen gesammelt werden.
+To-Do:
+Tradingplan als Vorlage erstellen
+Phase 10: Performanceaufbau und Evaluation
+Anzusehende Videos (Theorie)
+Findung der Edge
+Researchmodul
+
+Psychologie
+Die Tradingpsychologie (Kaan)
+Die Tradingpsychologie (Alex)
+
+Wake-Up-Calls
+
+Overtrading Webinar
+
+Umsetzung ins Echtgeld
+Eigenkapital
+Fremdkapital
+
+Die Skalierung
+
+Zusätzliche Aufgaben (Praxis)
+Gemäß dem zuvor aufgestellten Trading-Plan erfolgt strukturierter Demohandel. Erst wenn man eine konstante Performance-Statistik über mehrere Monate (empfohlen sind min. 3 positive Monate) aufgebaut hat, kann der Schritt ins EK/FK unternommen werden.
+
+Dazu gehören:
+Jeden Trade im Journal (TradeTracer) dokumentieren (Screenshots mit TP, Entry, SL).
+Erstellung von Wochenreflexionen: Analyse von Fehlern, Erfolgen und Emotionen, indem alle Trades der Woche erneut durchgegangen und folgende Fragen beantwortet werden: (1) Kurzer Recap der Woche, (2) Was mir diese Woche positiv aufgefallen ist (anders als sonst), (3) Was ich noch besser machen muss, (4) Ziele für die kommende Handelswoche, (5) Meine wichtigste Erkenntnis dieser Woche.
+
+To-Do:
+Tutorials erstellen, wie man seine Trades am besten dokumentiert und in TradeTracer einpflegt.
+Research und Wissensfestigung
+Anzusehende Videos (Theorie)
+Finale Phase
+Researchwelt
+Einführung Research
+Research Orderflow
+Research im FPC
+Research der Struktur
+Research der Handelsansätze
+Research des Managements
+Research der Bias
+Zusatzmodul - Erweiterte Inhalte
+Abschluss - Meine Worte an dich
+
+Abschluss
+
+Parallel zum Demo- bzw. EK-/FK-Handel ist zu empfehlen, im Research sein bestehendes Wissen zu festigen und zusätzliche Markterfahrung zu sammeln. Die Videos der Ausbildungswelt sollten ebenfalls in regelmäßigen Abständen wiederholt werden, um alte Wissenslücken zu schließen. Selbst beim 3. oder 4. Anschauen der Videos kann man immer noch für sich neue Erkenntnisse gewinnen. 
+Buddy-Gruppe
+Der Trader wird an dieser Stelle automatisch einer Buddy-Gruppe von 2-3 Personen zugewiesen, die ebenfalls die gesamte Ausbildungswelt bis hierher erfolgreich durchgearbeitet haben und eine ähnliche Trading-Persönlichkeit aufweisen. 
+Der Trader gibt hierfür an, welchen übergeordneten Handelsansatz (Scalping, Intraday oder irgendwas dazwischen) er verfolgt, welche Märkte er tradet und zu welchen Uhrzeiten er am Markt aktiv ist. Dadurch kann ein Austausch auf Augenhöhe stattfinden, der insbesondere am Anfang einer Trader-Laufbah sehr wichtig ist.
+
+Module der ABW
+Einstieg ins Trading
+Onboarding
+Grundverständnis
+Charttechnisches Grundverständnis
+Fundamentales Grundverständnis
+Analyse
+Grundlagen-Analyse
+Marktphasen und Marktzyklen
+Price Action
+Volumen
+Timeframes
+Fundamentale Ereignisse
+Average True Range
+Handelssessions
+Kontext Bestimmung
+Unterschied zwischen SFA & Bias
+Bias
+Technik (Technische Grundlagen für die Bias)
+Price Action
+Volumen
+Handelssessions
+Tagesrange
+Marktphänomene & fundamentale Ereignisse
+Bias-Charakteristiken
+Locations, Key Levels & Alarme
+Gewichtung & Vorgewichtung der Faktoren
+Das Bias-System (1)
+Praxisteil der Bias-Analyse
+Das Bias-System (2)
+Anwendung des Bias-Systems in der Praxis
+Schluss
+Spielfeldanalyse
+Technische Grundlagen
+Technische Basis
+Datenfeed
+Plattformen
+Vorbereitung Live-Markt
+Management
+Trademanagement
+Risikomanagement
+Intraday Management
+Scalping Management
+Orderflow
+FPC-Grundlagen
+Grundlagen vom Orderflow
+Algos
+Auktionsqualität/Auktionsgeschwindigkeit
+FPC (fortgeschritten)
+Delta/Cum-Delta
+Price Action
+Liquidität (Spoofing/Flippping)
+Korrelation
+Anomalien
+Indikatoren
+Erweiterte Marktmechanismen (fortgeschritten)
+Fortgeschrittenes Fundament
+Marktcharakteristiken und Logiken
+Die entscheidenden Kernfaktoren
+Was ist ein Trading-Setup?
+Orderflow Workshop
+Findung der Edge
+Handelsansätze
+Scalping (Strategien & Setups)
+Intraday (Strategien)
+Live-Markt-Analyse
+Edge-Schmiede
+Tradingplan
+Researchmodul
+Psychologie
+Die Tradingpsychologie (Kaan)
+Die Tradingpsychologie (Alex)
+Wake-Up-Calls
+Overtrading Webinar
+Umsetzung ins Echtgeld
+Eigenkapital
+Fremdkapital
+Die Skalierung
+Finale Phase
+Researchwelt
+Einführung Research
+Research Orderflow
+Research im FPC
+Research der Struktur
+Research der Handelsansätze
+Research des Managements
+Research der Bias
+Zusatzmodul - Erweiterte Inhalte
+Abschluss - Meine Worte an dich
+Abschluss
+
+		
+
+Persönlichkeitstest
+Persönlichkeitstest
+https://claude.ai/chat/d9d447e7-9a1c-4ba7-a04f-de4529892a00
+Trading-Edge-Videos in der ABW
+
+What describes you best?
+I’m pretty easy-going.
+I am serious and determined.
+      2. At a social event how do you interact?
+I interact with many people, including strangers 
+
+Was würde ich ändern
+Was würde ich ändern?
+Das Video (“Unterschied zwischen SFA & Bias”) würde ich an den Beginn des Moduls der Spielfeldanalyse packen und nicht bereits zur Bias, weil zu diesem Zeitpunkt noch gar nicht klar ist, was die SFA überhaupt ist.
+Entwurf
+Leitfaden für die Traivend-Ausbildungswelt
+Phase 1: Grundlagen & Orientierung
+Phase 1a: Videos anschauen - ohne Notizen
+Die Ausbildung beginnt mit dem systematischen Erarbeiten der Grundlagen. Zunächst sollten alle Videos einmal vollständig angeschaut werden, ohne dabei Notizen zu machen. Ziel ist es, ein allgemeines Verständnis für die Inhalte und Zusammenhänge zu entwickeln, ohne sich direkt in Details zu verlieren. 
+Phase 1b: Videos erneut anschauen - mit Notizen
+Anschließend werden die Videos ein zweites Mal angesehen, dieses Mal mit Notizen. Erst wenn ein Thema wirklich verstanden wurde, sollte zum nächsten übergegangen werden. Fragen sollten zunächst eigenständig durchdacht werden, bevor sie im Discord gestellt werden, da der eigene Lösungsprozess einen wichtigen Teil des Lerneffekts ausmacht. Schwierige Themen sollten regelmäßig wiederholt und mit Zusammenfassungen oder Leitfäden abgeglichen werden.
+Phase 1c: Persönlichkeits-Test
+Parallel dazu sollte möglichst früh die eigene Trading-Persönlichkeit bestimmt werden. Anhand von 10-20 Fragen gilt es herauszufinden, welcher Trading-Stil am besten zur eigenen Persönlichkeit passt und mit welchen Tools und Chartdarstellungen man sich am wohlsten fühlt. Dieser Test soll in die Ausbildungswelt integriert werden und nach dem Beantworten der Fragen automatisch ein Ergebnis liefern.
+
+Mögliche Bereiche:
+Scalping
+Intraday
+Bias-Trading
+
+Mögliche Tools:
+ATAS
+Bookmap
+TradingView
+M1-/Tickchart
+mit oder ohne FPC
+
+Mögliche Märkte:
+NQ
+ES
+
+Ein Fragen- oder Persönlichkeitstest kann dabei helfen, einen sinnvollen Startfokus festzulegen und Überforderung durch zu viele gleichzeitige Ansätze zu vermeiden. Das Ergebnis ist lediglich eine Empfehlung. Letztendlich entscheidet der Trader selbst, welchen Ansatz er erfolgt.
+Phase 2: Marktverständnis aufbauen
+Nachdem die Grundlagen erarbeitet wurden, folgt die wichtigste Phase der Ausbildung: das reine Marktverständnis. Für mindestens zwei Wochen sollten die Märkte täglich für etwa 60-90 Min. beobachtet werden. Bevorzugte Zeit ist zwischen 15-18 Uhr (US-Opening). Aber auch EU-Opening (9-11 Uhr) oder Abend-Session (19-21:30 Uhr) sind möglich – je nach zeitlicher Präferenz und Persönlichkeits-Test. Dabei werden bewusst keine Trades ausgeführt. Ziel ist zunächst nur, ein Gefühl für den Markt zu entwickeln und Marktverhalten lesen zu lernen. 
+
+Beobachtet werden sollen unter anderem:
+Trend- und Balancephasen
+Auktionsqualität
+Konsolidierungen
+Akkumulationen und Distributionen
+Exhaustions
+Fakeouts
+Stopruns
+Divergenzen
+Imbalances
+Velocity
+
+Auffällige Situationen sollten per Screenshot dokumentiert und ausführlich beschrieben werden. In der ersten Woche (5 Handelstage) beschränkt sich die Analyse auf die reine Price Action in Atas, ggf. mit dem FPC. In der zweiten Woche (5 Handelstage) erfolgt derselbe Prozess in Bookmap, diesmal mit zusätzlichem Fokus auf:
+Liquidität (Spoofing & Flipping, langfristige LQ, LQ-Blocks, offene LQ-Zonen) 
+Velocity
+Korrelation
+Stopruns
+Fakeouts
+Cum Delta
+
+Ziel dieser Phase ist es, die Marktmechanik und das Verhalten von Käufern und Verkäufern besser zu verstehen, bevor überhaupt aktiv gehandelt wird.
+Phase 3: Bias- und Marktanalyse
+Sobald ein grundlegendes Marktverständnis aufgebaut wurde, beginnt das strukturierte Bias- und Analyse-Training. Dazu gehören unter anderem die tägliche Bias-Bestimmung, M5- und M15-Analysen. Der Trader bekommt hierfür Aufgaben mit Musterlösungen, jeweils für den NQ und den ES. Zusätzlich gibt es Swipe-Quizzes mit Antworten zum Abgleich. 
+
+Ziel dieser Phase ist es, den Markt nicht mehr zufällig wahrzunehmen, sondern klare Strukturen, Wahrscheinlichkeiten und wiederkehrende Verhaltensmuster erkennen zu lernen.
+
+Nachdem Phase 3 erfolgreich abgeschlossen wurde (kann anhand den Aufgaben in der ABW getracked werden), wird der Trader - nach vorheriger Einwilligung - automatisch einer Buddy-Gruppe von 2-3 Personen zugewiesen, die ebenfalls Phase 3 erfolgreich bestanden haben und eine ähnliche Trading-Persönlichkeit aufweisen. Dadurch kann ein Austausch auf Augenhöhe stattfinden, der insbesondere für die nachfolgenden Phasen relevant wird.
+Phase 4: Strategie-Research
+Darauf aufbauend beginnt das eigentliche Strategie-Research. Für jedes Setup sollten mindestens fünfzehn hochwertige Praxisbeispiele gesammelt werden, sowohl Gewinner als auch Verlierer. Dabei müssen der vorherige Handelsverlauf, die Marktsituation, die Location, der Entry, Stop-Loss und Take-Profit analysiert und dokumentiert werden.
+
+Zusätzlich sollte beschrieben werden:
+Was sprach für den Trade?
+Was sprach gegen den Trade?
+Warum war die Location gut oder schlecht?
+Wie war die Marktstruktur?
+Wie war die Auktionsqualität?
+
+In Atas (Bias):
+Konsolidierung
+Akkumulation
+Distribution
+Exhaustion
+Fakeouts
+(ggf. Cluster, Stacked Imbalances, BigTrades im FPC)
+
+In Bookmap (Scalping):
+VWAP
+Divergenzen
+Korrelation
+Fakeouts
+Absorption
+Offene LQ-Zonen
+Liquidität
+Velocity
+Tickchartkonsolidierung
+Struktur
+
+In Atas (Intraday):
+(inversed) Fair Value Gaps
+Orderblöcke/Breakerblöcke
+SMT
+
+Auch hier werden zu jedem Ansatz zwei Beispiele vorgestellt (ein Win, ein Loss), an denen sich der Trader orientieren kann. Je nach Trader-Persönlichkeit kann man sich ggf. zunächst auf die Setups in seinem Bereich (Bias, Scalping, Intraday) fokussieren. 
+Phase 5: Live-Praxisbeispiele
+Hier werden zu jedem Setup 4 Live-Praxisbeispiele getradet (Replay auch möglich) - 2 Beispiele, in denen das Setup aufgegangen ist, und 2 Beispiele, in denen es nicht aufgegangen ist (4 Screenshots pro Setup).
+
+Regeln:
+Anwendung des Fill-or-Kill Managements.
+Screenshots des gesamten Workspace inklusive Markierung von Entry, SL und TP.
+Ausführliche Beschreibung: Warum wurde der Trade gemacht? Was sprach dafür/dagegen? Wäre der Trade weitergelaufen? War der SL gut gesetzt? Verbesserungspotenziale?
+Hier besteht bereits die Möglichkeit, die Trades in TradeTracer einzupflegen.
+Phase 6: Fokusphase
+Anschließend folgt eine Fokusphase. Welche zwei Setups aus Phase 5 haben dir am besten gefallen? Diese werden nun in einem Markt aktiv gehandelt. Ziel ist es, Spezialisierung und Routine aufzubauen, statt ständig zwischen verschiedenen Ansätzen zu wechseln.
+
+Es gelten feste:
+Risiko-Regeln
+Handelszeiten
+Tageslimits
+Trade-Limits
+
+Jeder Trade wird vollständig dokumentiert, inklusive:
+Charts
+Bookmap
+Emotionen
+Fehlern
+Regelverstößen
+
+Dadurch entsteht eine strukturierte Arbeitsweise und die Fähigkeit, konsistent nach klaren Regeln zu handeln. 
+Phase 7: Tradingplan erstellen
+Bevor aktiv und strukturiert gehandelt wird, sollte ein eigener Tradingplan erstellt werden. Ziel ist es, klare Regeln und Prozesse zu definieren, um impulsives und emotionales Handeln zu vermeiden. Der Tradingplan dient als persönliches Regelwerk und bildet die Grundlage für langfristige Konstanz. Hierzu sollte die entsprechenden Videos aus der ABW nochmal angesehen werden: Traivend Ausbildungswelt - Day Trading Akademie. 
+Der Tradingplan sollte regelmäßig angepasst und weiterentwickelt werden, sobald neue Erkenntnisse oder Erfahrungen gesammelt werden.
+Phase 8: Performanceaufbau & Evaluation
+Gemäß dem zuvor aufgestellten Trading-Plan erfolgt strukturierter Demohandel. Erst wenn man eine konstante Performance-Statistik über mehrere Monate (empfohlen sind min. 3 positive Monate) aufgebaut hat, kann der Schritt ins EK/FK unternommen werden.
+
+Dazu gehören:
+Jeden Trade im Journal (TradeTracer) dokumentieren (Screenshots mit TP, Entry, SL).
+Erstellung von Wochenreflexionen: Analyse von Fehlern, Erfolgen und Emotionen, indem alle Trades der Woche erneut durchgegangen und folgende Fragen beantwortet werden: (1) Kurzer Recap der Woche, (2) Was mir diese Woche positiv aufgefallen ist (anders als sonst), (3) Was ist noch besser machen muss, (4) Ziele für die kommende Handelswoche, (5) Meine wichtigste Erkenntnis dieser Woche.
+Regelmäßiges Research neben dem aktiven Handel betreiben – entweder im Replay oder im bereits geprinteten Chart.
+

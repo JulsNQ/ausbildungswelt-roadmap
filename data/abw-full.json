@@ -1,0 +1,163 @@
+{
+  "convergeFinale": true,
+  "worlds": [
+    {
+      "id": "fundament", "track": "fundament", "name": "Gemeinsames Fundament", "color": "#f6a823", "kind": "shared",
+      "chapters": [
+        { "name": "Einstieg ins Trading", "modules": [
+          { "n": "Onboarding", "l": 14 },
+          { "n": "Charttechnisches Grundverständnis", "l": 30 },
+          { "n": "Fundamentales Grundverständnis", "l": 38 }
+        ]},
+        { "name": "Grundlagen-Analyse", "modules": [
+          { "n": "Marktphasen und Marktzyklen", "l": 14 },
+          { "n": "Price Action", "l": 52 },
+          { "n": "Volumen", "l": 20 },
+          { "n": "Timeframes", "l": 6 },
+          { "n": "Fundamentale Ereignisse", "l": 24 },
+          { "n": "Average True Range", "l": 18 },
+          { "n": "Handelssessions", "l": 32 },
+          { "n": "Kontext Bestimmung", "l": 7 },
+          { "n": "Unterschied zwischen SFA & BIAS", "l": 1 }
+        ]},
+        { "name": "Technik & Spielfeldanalyse", "modules": [
+          { "n": "Spielfeldanalyse", "l": 49 },
+          { "n": "Technische Basis" },
+          { "n": "Datenfeed" },
+          { "n": "Plattformen" }
+        ]}
+      ]
+    },
+    {
+      "id": "scalping", "track": "scalping", "name": "Scalping-Welt", "sub": "Traivend Scalping · 498 L", "color": "#f6a823", "kind": "weg",
+      "chapters": [
+        { "name": "Vorbereitung: Management", "modules": [
+          { "n": "Trademanagement", "coming": true },
+          { "n": "Risikomanagement", "coming": true },
+          { "n": "Intraday Management", "coming": true },
+          { "n": "Scalping Management", "coming": true }
+        ]},
+        { "name": "THE SECRET – Der Orderflow", "modules": [
+          { "n": "FPC Grundlagen", "coming": true },
+          { "n": "Grundlagen vom Orderflow", "coming": true },
+          { "n": "Algos", "coming": true },
+          { "n": "Auktionsqualität / -geschwindigkeit", "coming": true },
+          { "n": "FPC (Footprint Chart)", "coming": true },
+          { "n": "Delta / Cum-Delta", "coming": true },
+          { "n": "Price Action (Orderflow)", "coming": true },
+          { "n": "Liquidität (Spoofing/Flipping)", "coming": true },
+          { "n": "Korrelation", "coming": true },
+          { "n": "Anomalien", "coming": true },
+          { "n": "Indikatoren", "coming": true },
+          { "n": "Erweiterte Marktmechanismen", "coming": true }
+        ]},
+        { "name": "Fortgeschrittenes Fundament", "modules": [
+          { "n": "Marktcharakteristiken und Logiken", "coming": true },
+          { "n": "Die entscheidenden Kernfaktoren", "coming": true },
+          { "n": "Was ist ein Trading-Setup?", "coming": true },
+          { "n": "Orderflow Workshop", "coming": true }
+        ]},
+        { "name": "Findung der Edge", "modules": [
+          { "n": "Handelsansätze – Scalping (10 Setups)", "coming": true },
+          { "n": "Live Markt Analyse" },
+          { "n": "Edge Schmiede" },
+          { "n": "Tradingplan" },
+          { "n": "Researchmodul" }
+        ]},
+        { "name": "Psychologie & Disziplin", "modules": [
+          { "n": "Die Tradingpsychologie (Kaan)", "coming": true },
+          { "n": "Alex Psycho", "coming": true },
+          { "n": "Wake-Up-Calls" },
+          { "n": "Overtrading Webinar" }
+        ]},
+        { "name": "Echtgeld & Skalierung", "modules": [
+          { "n": "Umsetzung ins Echtgeld – EK", "coming": true },
+          { "n": "Umsetzung ins Echtgeld – FK", "coming": true },
+          { "n": "Die Skalierung" }
+        ]}
+      ]
+    },
+    {
+      "id": "intraday", "track": "intraday", "name": "Intraday-Welt", "sub": "Intraday · 274 L + Dominik's Edge", "color": "#38bdf8", "kind": "weg",
+      "chapters": [
+        { "name": "Intraday-Welt", "modules": [
+          { "n": "Einführung" },
+          { "n": "Smart Money Concept" },
+          { "n": "Bias (Intraday)" },
+          { "n": "Edge Schmiede" },
+          { "n": "Handelssysteme" },
+          { "n": "Indikatoren" },
+          { "n": "Management" },
+          { "n": "Marktzyklen und Handelssessions" },
+          { "n": "Mindset" },
+          { "n": "Abschluss Intraday-Welt" }
+        ]},
+        { "name": "Smart Money Concept – Dominik's Edge", "modules": [
+          { "n": "Einführung Dominiks Edge" },
+          { "n": "Orderblöcke" },
+          { "n": "Breakerblöcke" },
+          { "n": "FVG & iFVG" },
+          { "n": "Liquidität" },
+          { "n": "Data High / Low" },
+          { "n": "VWAP" },
+          { "n": "SMT" },
+          { "n": "Abschluss Dominik's Edge" }
+        ]}
+      ]
+    },
+    {
+      "id": "bias", "track": "bias", "name": "Bias", "sub": "Markttendenz lesen · Kern-Methodik · 509 L", "color": "#a78bfa", "kind": "weg",
+      "chapters": [
+        { "name": "Bias", "modules": [
+          { "n": "Technik (TradingView)", "l": 22 },
+          { "n": "Price Action (BIAS)", "l": 78 },
+          { "n": "Volumen (BIAS)", "l": 30 },
+          { "n": "Handelssessions (BIAS)", "l": 20 },
+          { "n": "Tagesrange", "l": 17 },
+          { "n": "Marktphänomene & fundamentale Ereignisse", "l": 8 },
+          { "n": "Bias-Charakteristiken", "l": 140 },
+          { "n": "Locations, Key Levels & Alarme", "l": 29 },
+          { "n": "Gewichtung & Vorgewichtung der Faktoren", "l": 14 },
+          { "n": "Das Bias-System v1", "l": 24 },
+          { "n": "Praxisteil der Bias-Analyse", "l": 45 },
+          { "n": "Das Bias-System v2", "l": 54 },
+          { "n": "Anwendung des Bias-Systems in der Praxis" },
+          { "n": "Schluss" }
+        ]}
+      ]
+    },
+    {
+      "id": "finale", "track": "finale", "name": "Finale Phase (gemeinsam)", "color": "#f6a823", "kind": "shared",
+      "chapters": [
+        { "name": "Researchwelt", "modules": [
+          { "n": "Einführung Research", "coming": true },
+          { "n": "Research Orderflow", "coming": true },
+          { "n": "Research im FPC", "coming": true },
+          { "n": "Research der Struktur", "coming": true },
+          { "n": "Research der Handelsansätze", "coming": true },
+          { "n": "Research des Managements", "coming": true },
+          { "n": "Research der Bias", "coming": true },
+          { "n": "Zusatzmodul – Erweiterte Inhalte", "coming": true },
+          { "n": "Abschluss – Meine Worte an dich", "coming": true }
+        ]},
+        { "name": "Abschluss", "modules": [
+          { "n": "Finaler Abschluss der Ausbildung" }
+        ]}
+      ]
+    },
+    {
+      "id": "mastermind", "track": "mastermind", "name": "Mastermind (parallel)", "color": "#f472b6", "kind": "overlay",
+      "chapters": [
+        { "name": "Mastermind", "modules": [
+          { "n": "Sonntags-Sonderwebinare" },
+          { "n": "Wöchentliche Live-Tradings" },
+          { "n": "FAQ-Calls / Open Floor" },
+          { "n": "Special Events" },
+          { "n": "Footprint-Workshop" },
+          { "n": "Live Trading Mastermind" },
+          { "n": "Excellence 1:1 (Kaan)", "coming": true }
+        ]}
+      ]
+    }
+  ]
+}

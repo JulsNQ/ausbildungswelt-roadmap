@@ -1,0 +1,1256 @@
+{
+  "tracks": [
+    {
+      "id": "track_onboarding",
+      "name": "Fundament & Onboarding",
+      "order": 1,
+      "tier": "beide",
+      "color_role": "primary"
+    },
+    {
+      "id": "track_grundverstaendnis",
+      "name": "Grundverständnis (Basics)",
+      "order": 2,
+      "tier": "beide",
+      "color_role": "primary"
+    },
+    {
+      "id": "track_analyse",
+      "name": "Grundlagen der Analyse",
+      "order": 3,
+      "tier": "beide",
+      "color_role": "accent"
+    },
+    {
+      "id": "track_bias",
+      "name": "BIAS Mastery",
+      "order": 4,
+      "tier": "beide",
+      "color_role": "accent"
+    },
+    {
+      "id": "track_orderflow",
+      "name": "Orderflow Mastery (Workshops)",
+      "order": 5,
+      "tier": "Orderflow Mastery",
+      "color_role": "secondary"
+    },
+    {
+      "id": "track_mastermind",
+      "name": "Mastermind (Live / Webinare / Events)",
+      "order": 6,
+      "tier": "Mastermind",
+      "color_role": "mastermind"
+    },
+    {
+      "id": "track_tutorials",
+      "name": "Tutorials & Erweiternde Welt",
+      "order": 7,
+      "tier": "beide",
+      "color_role": "secondary"
+    },
+    {
+      "id": "track_archiv",
+      "name": "Alte Welt (Archiv)",
+      "order": 8,
+      "tier": "beide",
+      "color_role": "secondary"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "n_login",
+      "label": "Erster Login & Erste Schritte",
+      "track": "track_onboarding",
+      "phase": "Onboarding",
+      "order": 1,
+      "tier": "beide",
+      "is_interchange": false,
+      "purpose": "Technischer Einstieg in die Plattform Traivend 2.0: einloggen, temporäres Passwort 'traivend' ändern, im Onboarding ankommen.",
+      "outcome": "Eingeloggt, Passwort geändert, Support-Kanäle bekannt (WhatsApp Maurice/Nico, Team-Support, Travis, Discord).",
+      "how_to_start": "Link öffnen, mit registrierter E-Mail einloggen, temporäres Passwort 'traivend' (kleingeschrieben) eingeben und SOFORT ändern.",
+      "prerequisites": "Zugangslink + registrierte E-Mail.",
+      "lesson_count": "Setup-Schritt",
+      "key_topics": [
+        "Login mit E-Mail",
+        "temporäres Passwort 'traivend'",
+        "Passwort sofort ändern",
+        "Support-Kanäle"
+      ],
+      "recommended_tutorials": [
+        "Tutorial zu Traivend 2.0"
+      ],
+      "timing_note": "Allererster Schritt vor dem Onboarding-Video.",
+      "is_interchange_note": ""
+    },
+    {
+      "id": "n_onboarding",
+      "label": "Onboarding-Modul (Punkt 0)",
+      "track": "track_onboarding",
+      "phase": "Onboarding",
+      "order": 2,
+      "tier": "beide",
+      "is_interchange": false,
+      "purpose": "Persönliche Begrüßung durch Kaan Aslan und vollständige Orientierung in der neuen Ausbildungswelt. 'Punkt 0' im Scalping-Bereich. Erklärt Plattform, Team, Community, Mentoring und Navigation.",
+      "outcome": "Man kennt Aufbau, Navigation, Team/Ansprechpartner, Prüfungs- und Fortschrittssystem und kann selbständig mit dem Lernpfad starten.",
+      "how_to_start": "Erster Bereich nach dem Login. Reihenfolge der Videos: EINFÜHRUNG → AUSBILDUNGEN → DASHBOARD → AUFZEICHNUNGEN → EVENTS → COMMUNITY SERVER → DOWNLOADS → MENTORING KONZEPT MASTERMIND.",
+      "prerequisites": "Keine - allererster Schritt für jeden neuen Nutzer.",
+      "lesson_count": "ca. 8-9 Onboarding-Lektionen (+ temporäre Platzhalter-Videos)",
+      "key_topics": [
+        "Begrüßung Kaan Aslan",
+        "Teamvorstellung & Ansprechpartner",
+        "Aufbau & Navigation",
+        "Dashboard & Fortschritts-Tracking",
+        "Aufzeichnungen",
+        "Events",
+        "Community Discord (Verifizierung)",
+        "Downloads (Workbooks)",
+        "Mentoring/Mastermind-Konzept"
+      ],
+      "recommended_tutorials": [
+        "Tutorial zu Traivend 2.0",
+        "Vorwort zum Launch Webinar",
+        "Launch Webinar BIAS Mastery (temporärer Ersatz)"
+      ],
+      "timing_note": "ALLERERSTES anschauen, nur einmal. Onboarding-Modul war zum Launch teils noch in Entwicklung (Ziel Ende März); bis dahin Launch-Webinar als Ersatz. Enthält Mentoring-Konzept-Lektion (Mastermind-relevant).",
+      "is_interchange_note": ""
+    },
+    {
+      "id": "n_pruefungssystem",
+      "label": "Prüfungssystem & Travis KI (Lern-Steuerung)",
+      "track": "track_onboarding",
+      "phase": "Einstieg",
+      "order": 3,
+      "tier": "beide",
+      "is_interchange": false,
+      "purpose": "Sequenzielles Modul-Gating: nächstes Modul erst nach bestandener Prüfung. Dazu Travis KI-Chatbot (fachliche Antworten + Lektions-Zeitstempel), zeitbasierte Notizen, Gamification/Sterne.",
+      "outcome": "Man versteht das Fortschrittssystem (15 Fragen pro Prüfung, 5 leicht/5 mittel/5 schwer), kann Module sequenziell freischalten, Travis nutzen und Notizen anlegen.",
+      "how_to_start": "Videos mit Fragezeichen-Symbol haben Prüfung darunter; 'Prüfung starten' klicken. Travis bei Fachfragen nutzen.",
+      "prerequisites": "Jeweils vorheriges Modul abgeschlossen.",
+      "lesson_count": "Systemfunktion (15 Fragen/Prüfung)",
+      "key_topics": [
+        "Sequenzielles Modul-Gating",
+        "15 Fragen (5/5/5)",
+        "Prüfungszähler (z.B. 17/17)",
+        "Sofort-Feedback richtig/falsch",
+        "Fortgeschrittene: nur Prüfung möglich",
+        "Ausnahme: brandneue Lektionen Video-Pflicht",
+        "Travis KI (Antwort + Zeitstempel)",
+        "zeitbasierte Notizen",
+        "Sterne/Achievements"
+      ],
+      "recommended_tutorials": [
+        "ONBOARDING - NOTIZEN",
+        "Travis-Tutorial"
+      ],
+      "timing_note": "Durchgehend ab erstem prüfungspflichtigen Modul. Travis war zum Launch noch in Entwicklung (zunächst Discord-Version). Scalping = Start-Bereich; Intraday wird nach Schritt 8 (fortgeschrittenes Fundament) freigeschaltet.",
+      "is_interchange_note": ""
+    },
+    {
+      "id": "n_phasen",
+      "label": "Phasen der Ausbildung (Fundament-Philosophie)",
+      "track": "track_onboarding",
+      "phase": "Fundament",
+      "order": 4,
+      "tier": "beide",
+      "is_interchange": true,
+      "purpose": "Meta-Lektionen zum Aufbau und zur Reihenfolge der Ausbildung (Hausbau-Analogie: erst die Bodenplatte). Erklärt Fundament → fortgeschrittenes Fundament → Festigung/Research und empfohlene Lern-Routine.",
+      "outcome": "Man versteht die Lernphilosophie, die Phasen und warum man chronologisch arbeitet; kennt die empfohlene Tages-/Wochenroutine (täglich mind. 15 Min Lektionen + 15 Min Research).",
+      "how_to_start": "Lektionen '2.0 Phasen der Ausbildung - Das Fundament', '2.1 Charttechnik', '2.5 Festigung & Research'.",
+      "prerequisites": "Onboarding.",
+      "lesson_count": "mehrere Meta-Lektionen (2.0, 2.1, 2.5 ...)",
+      "key_topics": [
+        "Fundament / fortgeschrittenes Fundament / Festigung",
+        "Hausbau-Analogie",
+        "chronologisch lernen",
+        "Research (>120 Aufgaben)",
+        "mehrfaches Durchlaufen (6-8x)",
+        "Lern-Routine (15 Min Lektionen + 15 Min Research)",
+        "Qualität vor Geschwindigkeit"
+      ],
+      "recommended_tutorials": [],
+      "timing_note": "Umsteigestation: Ende der Onboarding-Orientierung, Übergang in den eigentlichen Lernpfad. Standard-Empfehlung: strukturierte Welt zuerst, Orderflow Mastery danach als Vertiefung.",
+      "is_interchange_note": "Onboarding/Fundament-Philosophie → Einstieg in Grundverständnis/Analyse"
+    },
+    {
+      "id": "n_grundverstaendnis",
+      "label": "Grundverständnis-Modul (Absolute Basics, ~70 L)",
+      "track": "track_grundverstaendnis",
+      "phase": "Fundament",
+      "order": 1,
+      "tier": "beide",
+      "is_interchange": true,
+      "purpose": "Bringt komplette Anfänger 'von null auf alles' an die Börsen-Basics heran. Aus der alten Welt übernommen. Zweigeteilt: charttechnisches + fundamentales Grundverständnis ('das eine funktioniert nicht ohne das andere').",
+      "outcome": "Man versteht Börse als 'größte Auktion', kann Kerzencharts lesen, Marktphasen/Orderbuch/Ordertypen/Futures, Wirtschaftsgrundlagen und News-Kategorien einordnen. Basis für das Analyse-Modul.",
+      "how_to_start": "Direkt nach dem Onboarding. Erfahrene dürfen das Modul überspringen und direkt mit 'Modul der Analyse' starten (nur Prüfungen).",
+      "prerequisites": "Onboarding. Explizit für Anfänger ohne Vorwissen.",
+      "lesson_count": "~70 Lektionen",
+      "key_topics": [
+        "Charttechnisch + Fundamental",
+        "Wirtschaftsgrundlagen & Konjunkturzyklen",
+        "Futures / Terminkontrakt / Broker / NQ-ES",
+        "Gebührenstruktur",
+        "Korrelation (ES-NQ)",
+        "Kerzenaufbau / Kerzenformationen / Bestätigungskurs",
+        "Orderarten (Market/Limit/Stop)",
+        "Orderbuch-Basics / Bid-Ask / Markttiefe & Liquidität",
+        "Preisakzeptanz vs. -inakzeptanz",
+        "Volumen-Grundlagen",
+        "Marktphasen (Trend/Range)",
+        "News-Reihe 'Fundamentale Ereignisse' 001-020 (FOMC, CPI, NFP, PPI, Michigan ...)"
+      ],
+      "recommended_tutorials": [
+        "Wirtschaftskalender investing.com nutzen",
+        "Listenansicht für chronologisches Durcharbeiten"
+      ],
+      "timing_note": "Optional - für Anfänger. Viele Themen werden hier EINGEFÜHRT und später vertieft (Orderflow/Bookmap, Volumenverständnis, Analyse-Modul). Übergang in 'Grundlagen der Analyse'.",
+      "is_interchange_note": "Grundverständnis → Grundlagen der Analyse (Einstieg ins Analyse-Modul)"
+    },
+    {
+      "id": "n_marktphasen",
+      "label": "Marktphasen",
+      "track": "track_analyse",
+      "phase": "Grundlagen Analyse",
+      "order": 1,
+      "tier": "beide",
+      "is_interchange": false,
+      "purpose": "Versteht die zwei Grundzustände: Trendphasen (Ungleichgewicht, eine Seite dominiert) und Rangephasen (Gleichgewicht, Preisakzeptanz/Liquiditätssammlung). Logisches Fundament jeder Analyse.",
+      "outcome": "Erkennt jederzeit Trend vs. Range und leitet Erwartungshaltung, Risikomanagement und Einstiegslogik ab.",
+      "how_to_start": "Erstes Analyse-Modul; startet mit '001 - Einführung in Marktphasen und Marktzyklen'.",
+      "prerequisites": "Charttechnik-/Technik-Grundlagen, TradingView-Setup. Chronologisch.",
+      "lesson_count": "ca. 5-9 Lektionen",
+      "key_topics": [
+        "Trendphasen (Imbalance)",
+        "Rangephasen (Balance)",
+        "Preisakzeptanz vs. -inakzeptanz",
+        "Balance vs. Ungleichgewicht"
+      ],
+      "recommended_tutorials": [
+        "FAQ 14. April 2026 (Range, Trend und Orderflowphasen)"
+      ],
+      "timing_note": "Modul 1 der 10 Grundlagen-Analyse-Module. Reihenfolge fix. Mehrfaches Anschauen empfohlen.",
+      "is_interchange_note": ""
+    },
+    {
+      "id": "n_marktzyklen",
+      "label": "Marktzyklen (AMDC)",
+      "track": "track_analyse",
+      "phase": "Grundlagen Analyse",
+      "order": 2,
+      "tier": "beide",
+      "is_interchange": false,
+      "purpose": "Wiederkehrende Verhaltensmuster: Akkumulation, Manipulation, Distribution, Konsolidierung (AMDC). Vermittelt den Rhythmus des Marktes.",
+      "outcome": "Erkennt zyklische Muster (Stop-Run als Liquiditätssammlung, Exhaustion, Konsolidierung) und nutzt die Position im Zyklus zur Erwartungsbildung.",
+      "how_to_start": "Direkt nach Marktphasen; gemeinsame Einführung '001'.",
+      "prerequisites": "Marktphasen abgeschlossen.",
+      "lesson_count": "ca. 4-6 Lektionen",
+      "key_topics": [
+        "AMDC",
+        "Typische Arten (005.1)",
+        "Fakeouts / Stop-Runs",
+        "Exhaustion / Konsolidierung",
+        "Bedeutung für Bias & Spielfeldanalyse (009)"
+      ],
+      "recommended_tutorials": [
+        "FAQ 05. Mai 2026 (Akkumulationen, Distributionen & Exhaustions)"
+      ],
+      "timing_note": "Modul 2. Baut auf Marktphasen auf.",
+      "is_interchange_note": ""
+    },
+    {
+      "id": "n_priceaction",
+      "label": "Price Action (Grundlagen, ~52 L)",
+      "track": "track_analyse",
+      "phase": "Grundlagen Analyse",
+      "order": 3,
+      "tier": "beide",
+      "is_interchange": false,
+      "purpose": "Das Fundament für richtiges Trading: Marktstruktur und Preisbewegung über Struktur, Kontext, Dynamik, Charakteristik. Ohne Price Action kein Kontext/Bias/Trendstärke.",
+      "outcome": "Kann Marktstruktur lesen (Hochs/Tiefs, Rotations, Auktionsqualität), Trendstärke einschätzen und über mehrere Timeframes anwenden.",
+      "how_to_start": "Nach Marktzyklen; '001 - Einführung in Marktstruktur und Preisbewegung'.",
+      "prerequisites": "Marktphasen + Marktzyklen. 1000+ Stunden Research-Bereitschaft.",
+      "lesson_count": "ca. 52 Lektionen (Launch-Webinar)",
+      "key_topics": [
+        "Marktstruktur & Bausteine",
+        "Two-Way / One-Way Auction",
+        "Auktionsqualität (Bias-Intensität)",
+        "Rotations & ausgedehnte Rotations",
+        "Starke/schwache Hochs & Tiefs",
+        "Boden-/Deckenbildungen",
+        "Sammelzonen",
+        "kurz-/mittel-/langfristiger Trend"
+      ],
+      "recommended_tutorials": [
+        "Lexikon für Fachbegriffe",
+        "Praxisbeispiele Verlaufs- und Bias-Analyse"
+      ],
+      "timing_note": "Modul 3, umfangreichstes der Grundlagen. UNSICHER: in einem Ergebnis '78 Lektionen' genannt - 52 ist die wahrscheinlichere öffentliche Zahl. Separates vertieftes PA-Modul (~78 L) liegt in der BIAS Mastery.",
+      "is_interchange_note": ""
+    },
+    {
+      "id": "n_volumen",
+      "label": "Volumen (Volumenprofil)",
+      "track": "track_analyse",
+      "phase": "Grundlagen Analyse",
+      "order": 4,
+      "tier": "beide",
+      "is_interchange": false,
+      "purpose": "Volumen als Bestätigung der Price Action (ersetzt sie nicht). Zeigt Preisakzeptanz/-ablehnung und Fußabdruck institutioneller Aktivität. Beschränkt auf TradingView-Volumenprofil.",
+      "outcome": "Unterscheidet nachhaltige von nicht-nachhaltigen Bewegungen, erkennt Volumenkompression (explosive Folgebewegung) und schätzt das Profil mental ab.",
+      "how_to_start": "Nach Price Action; '001 - Einführung in das Volumenverständnis'.",
+      "prerequisites": "Price Action. TradingView mit Volumenprofil.",
+      "lesson_count": "ca. 12-16 Lektionen",
+      "key_topics": [
+        "Zeit- vs. preisbasiertes Volumen",
+        "DVID (Volumenprofil im Detail)",
+        "Volumenberge / VBK / Value Area",
+        "Volumenformationen (D-Profil, B Long)",
+        "POC (Point of Control)",
+        "High/Low Volume, Cluster",
+        "Akkumulationen"
+      ],
+      "recommended_tutorials": [
+        "BIAS Praxisbeispiel - High Volume, akzeptierte Preisbereiche"
+      ],
+      "timing_note": "Modul 4. Liquidität/Bookmap bewusst ausgeklammert (das ist Orderflow).",
+      "is_interchange_note": ""
+    },
+    {
+      "id": "n_timeframes",
+      "label": "Timeframes (Top-Down)",
+      "track": "track_analyse",
+      "phase": "Grundlagen Analyse",
+      "order": 5,
+      "tier": "beide",
+      "is_interchange": false,
+      "purpose": "Kombinieren verschiedener Zeiteinheiten (Top-Down) zu einem vollständigen Marktbild. Big Picture vs. Intraday-Kontext, Strukturvalidierung, präzise SL/TP.",
+      "outcome": "Versteht mehrdimensionale Marktphasen, macht strukturelle Daily+H4-Analyse in <30 Sek., findet präzise Einstiege und filtert Rauschen über höhere Zeiteinheiten.",
+      "how_to_start": "Nach Volumen; '001 - Einführung in Timeframes', dann Daily → H4 → H1 → M15 → M5 (Entry).",
+      "prerequisites": "Kerzen-, Trend-/Range-, Volumen-, Marktlogik-Grundlagen.",
+      "lesson_count": "ca. 7-9 Lektionen",
+      "key_topics": [
+        "Daily / H4 / H1 / M15 / M5 und drunter",
+        "Zusammenspiel der Timeframes",
+        "mehrdimensionale Phasen",
+        "Zeiteinheiten im Volumenkontext"
+      ],
+      "recommended_tutorials": [
+        "Tutorial Top Down Analyse Dominik"
+      ],
+      "timing_note": "Modul 5. Mehrfach anschauen für den Praxisteil.",
+      "is_interchange_note": ""
+    },
+    {
+      "id": "n_fundamentale_ereignisse",
+      "label": "Fundamentale Ereignisse (News)",
+      "track": "track_analyse",
+      "phase": "Grundlagen Analyse",
+      "order": 6,
+      "tier": "beide",
+      "is_interchange": false,
+      "purpose": "Wie News (wirtschaftlich/politisch/geldpolitisch) Erwartungen und damit Volatilität, Orderflow und Liquidität verändern. Nicht Inhalt auswerten, sondern Reaktionsstärke verstehen.",
+      "outcome": "Ordnet News Bias-relevant ein, erkennt warum der Markt vor/während News unsauber läuft, unterscheidet News-Stärken (3- vs. 2-Sterne) und weiß, wann man nicht handelt.",
+      "how_to_start": "Mit '001 Einführung Fundamentale Ereignisse' starten.",
+      "prerequisites": "Marktphasen, Marktzyklen, Price Action, Volumen, Timeframes.",
+      "lesson_count": "ca. 4-6 Kernlektionen (Reihe bis 020 Zusammenfassung)",
+      "key_topics": [
+        "Definition & Bias-Einordnung",
+        "Algorithmen-Reaktion / illiquides Orderbuch vor News",
+        "News-Stärken / Sternkategorien",
+        "FOMC/CPI/NFP vs. kleinere",
+        "Merksatz: Struktur & Volumen wichtiger als Fundamental"
+      ],
+      "recommended_tutorials": [
+        "BIAS Praxisbeispiel - News Charakteristik",
+        "Bias Charakteristik 19/21"
+      ],
+      "timing_note": "Modul 6. Fließt später in Kontextbestimmung und Bias-Charakteristik-System.",
+      "is_interchange_note": ""
+    },
+    {
+      "id": "n_crv",
+      "label": "CRV (Chance-Risiko-Verhältnis)",
+      "track": "track_analyse",
+      "phase": "Grundlagen Analyse",
+      "order": 7,
+      "tier": "beide",
+      "is_interchange": false,
+      "purpose": "Das CRV als Multiplikator des Risikos verstehen und bewerten, ob ein Trade die Erwartung wert ist. Im Launch-Webinar als 'sehr wichtiges Modul' angekündigt.",
+      "outcome": "Kann CRV berechnen (Gewinn/Risiko), als Multiplikator denken (z.B. CRV 11,4), reales CRV bei Teilgewinnmitnahmen neu berechnen und mit Erwartungshaltung/Trade-Qualität verbinden.",
+      "how_to_start": "Baut auf Location/Zielbereichen (Take Profit) und Risikomanagement auf.",
+      "prerequisites": "Vorherige Module; Verständnis SL/TP/Zielbereiche.",
+      "lesson_count": "unklar (eigenständige Grundlagenlektionen nicht eindeutig belegt)",
+      "key_topics": [
+        "CRV als Multiplikator",
+        "Berechnung Gewinn/Risiko",
+        "reales CRV bei Teilausstiegen",
+        "Erwartungswert",
+        "Bias-Puffer-Methode",
+        "Take Profit - Zielbereiche"
+      ],
+      "recommended_tutorials": [
+        "29 - Trade Management - CRV und Erwartung",
+        "36 - Bias Puffer Methode",
+        "42 - Take Profit - Zielbereiche"
+      ],
+      "timing_note": "Modul 7. UNSICHER: einmal als 'ACR' verschrieben (= CRV gemeint). Eigene Grundlagen-Lektionsstruktur nicht eindeutig belegt; Inhalt erscheint in Trade-Management-/Take-Profit-Lektionen.",
+      "is_interchange_note": ""
+    },
+    {
+      "id": "n_handelssessions",
+      "label": "Handelssessions (Asia/EU/US)",
+      "track": "track_analyse",
+      "phase": "Grundlagen Analyse",
+      "order": 8,
+      "tier": "beide",
+      "is_interchange": false,
+      "purpose": "Asia-, EU- und US-Session als globale Marktphasen mit eigener Liquidität/Volatilität/Charakteristik. Kernprinzip: 'Asia baut Struktur, EU bestimmt Tendenz, US macht die endgültige Bewegung.'",
+      "outcome": "Strukturiert Intraday-Handel nach Sessions, passt Risiko/Erwartung je Session an und nutzt Sessions zur Bias-Validierung.",
+      "how_to_start": "Mit '001 Einführung in die Handelssession'.",
+      "prerequisites": "Vorige Module inkl. Fundamentale Ereignisse; Volumen-/Tageszustand-Verständnis.",
+      "lesson_count": "ca. 12-29 Lektionen (zwei parallele Reihen)",
+      "key_topics": [
+        "Sessions = Strukturgeber für Bias",
+        "Asia (Struktur)",
+        "EU (primäre Trading-Phase)",
+        "US (Bias-Entscheidung)",
+        "Liquiditäts-/Volatilitätsunterschiede",
+        "Timing & Risikoanpassung"
+      ],
+      "recommended_tutorials": [
+        "Bias Charakteristik 27 - Handelssessions",
+        "5. Handelszeiten (alte Welt)"
+      ],
+      "timing_note": "Modul 8. Zwei Lektionsreihen: Grundlagen (001-029) und Bias-relevante '_with_intro' (001-014) - vermutlich ältere vs. überarbeitete Variante.",
+      "is_interchange_note": ""
+    },
+    {
+      "id": "n_kontextbestimmung",
+      "label": "Kontextbestimmung (+ Gewichtung der Faktoren)",
+      "track": "track_analyse",
+      "phase": "Grundlagen Analyse",
+      "order": 9,
+      "tier": "beide",
+      "is_interchange": false,
+      "purpose": "Markt logisch einordnen durch Zusammenführen von Struktur, Volumen, Liquidität, Sessions, Tageszustand, Fundamentals und Zeit. Kontext = 'das Warum hinter der Struktur'. Inkl. Gewichtung der Faktoren je Marktphase.",
+      "outcome": "Bestimmt Orientierung/Erwartungshaltung, leitet SL/TP, Positionsgröße und Einstiegszeitpunkte ab, ordnet Bias besser ein und gewichtet Faktoren (Range- vs. Trendzyklus).",
+      "how_to_start": "Mit '001 Kontextbestimmung / Einführung in den Analyseabschnitt'.",
+      "prerequisites": "Alle vorigen Analyse-Module (bündelt sie).",
+      "lesson_count": "ca. 7 Kernlektionen (001-007) + Kontext-Bias 021-025; Gewichtung 001-014+",
+      "key_topics": [
+        "Big Picture / KBP / Tageszustand (ATR, Inside/Outside Day) / Fundamental",
+        "Intraday / erweiterter Intraday / übergeordneter Kontext",
+        "Kontext-Bias (Rolle/Nutzen/Beispiel)",
+        "Gewichtung der Faktoren (Auktionsqualität sehr hoch, Volumen ~7-7,5/10, VWAP, Sessions, News)",
+        "kein Faktor allein"
+      ],
+      "recommended_tutorials": [
+        "007 Location, Key Levels & Alarme",
+        "028 Volumen - Bias-Gewichtung",
+        "FAQ 09. Dezember (4 Kernfaktoren)"
+      ],
+      "timing_note": "Modul 9. 'Gewichtung der Faktoren' ist als Reihe belegt, aber im Launch-Webinar nicht als eines der 10 Module genannt - hier mit Kontextbestimmung gebündelt.",
+      "is_interchange_note": ""
+    },
+    {
+      "id": "n_sfa_vs_bias",
+      "label": "Unterschied Spielfeldanalyse (SFA) vs. BIAS",
+      "track": "track_analyse",
+      "phase": "Grundlagen Analyse",
+      "order": 10,
+      "tier": "beide",
+      "is_interchange": true,
+      "purpose": "Zwei Analyseebenen abgrenzen: SFA = 'WO wir spielen' (Wochenrahmen), Bias = 'WIE wir spielen' (tägliche Handelsrichtung). Erklärt Kombination beider und wann ein Bias-Trader SFA braucht.",
+      "outcome": "Versteht SFA (Wochenausblick sonntags) vs. Bias (täglich neu); weiß, dass man auch NUR mit Bias profitabel traden kann und SFA später ergänzt (nach 2-3 Payouts).",
+      "how_to_start": "Mit '001 Unterschied zwischen SFA und Bias', danach Einführung in die Bias-Lektionen.",
+      "prerequisites": "Abschluss der vorigen Analyse-Module.",
+      "lesson_count": "1 Kern-Abgrenzungslektion + Bias-Einführung (002-005) + Bedeutung/Komponenten/Ebenen",
+      "key_topics": [
+        "SFA = WO (Wochenausblick, größere Zonen)",
+        "Bias = WIE (täglich, Mikroanalyse)",
+        "Bias-Kategorien: Long / Seitwärts / Short",
+        "Einführung in die Bias (002-005)",
+        "Komponenten (013) / Ebenen (021)",
+        "ohne SFA profitabel möglich"
+      ],
+      "recommended_tutorials": [
+        "Weekly Recap & SFA",
+        "BIAS Webinar 06. April 2026"
+      ],
+      "timing_note": "Umsteigestation: Modul 10 - letztes Grundlagen-Modul und Übergang zur BIAS Mastery (Herzstück, ~250-280 Lektionen).",
+      "is_interchange_note": "Grundlagen der Analyse → BIAS Mastery (Herzstück)"
+    },
+    {
+      "id": "n_technik",
+      "label": "Technik-Modul / TradingView (Setup)",
+      "track": "track_analyse",
+      "phase": "Grundlagen Analyse",
+      "order": 11,
+      "tier": "beide",
+      "is_interchange": false,
+      "purpose": "Komplett neu aufgenommenes TradingView-Modul: Installation (App vs. Browser), Charts, Workspaces/Templates bis Pine Editor und Hotkeys. Voraussetzung für die Praxis.",
+      "outcome": "Lernender kann die Trading-Software einrichten und bedienen.",
+      "how_to_start": "Software-Tutorials je nach Plattform; parallel einen nackten Kerzenchart öffnen.",
+      "prerequisites": "Grundverständnis empfohlen.",
+      "lesson_count": "Tutorial-Modul",
+      "key_topics": [
+        "Installation App/Browser",
+        "Charts & Templates",
+        "Pine Editor",
+        "Hotkeys",
+        "ATR-Indikator einstellen"
+      ],
+      "recommended_tutorials": [
+        "TradingView-Tutorials",
+        "Bookmap-/ATAS-Tutorials",
+        "Trade-Tracer-Software"
+      ],
+      "timing_note": "Technisch früh nötig (Voraussetzung für Praxis), läuft begleitend zu den Analyse-Modulen. BIAS Mastery selbst beschränkt sich bewusst auf TradingView (handy-tauglich).",
+      "is_interchange_note": ""
+    },
+    {
+      "id": "n_bias_einfuehrung",
+      "label": "BIAS Mastery - Einführung & BIAS-System",
+      "track": "track_bias",
+      "phase": "BIAS Mastery",
+      "order": 1,
+      "tier": "beide",
+      "is_interchange": false,
+      "purpose": "Herzstück der Ausbildung: komplette BIAS-Ausbildung (Markttendenz aus allen Informationen). Einführung in die Bias + BIAS-System (Trade Management, Buffer-Methode, Money/Risk Management).",
+      "outcome": "Versteht die Bias eigenständig zu bestimmen und 'was du wann zu tun hast'.",
+      "how_to_start": "Nach Abschluss der 10 Grundlagen-Module. BIAS Mastery mind. 2x anschauen, dann Praxisteil 2x.",
+      "prerequisites": "Grundlagen-Analyse (10 Module) abgeschlossen.",
+      "lesson_count": "BIAS Mastery gesamt 250-280 Lektionen",
+      "key_topics": [
+        "Einführung in die Bias",
+        "Komponenten / Arten / Ebenen der Bias",
+        "Trade Management",
+        "Bias-Puffer-Methode",
+        "Money/Risk Management",
+        "Tendenz aus Makro/Marktphasen/Zyklen"
+      ],
+      "recommended_tutorials": [
+        "Launch Webinar BIAS Mastery",
+        "BIAS Webinare (wöchentlich)"
+      ],
+      "timing_note": "Wird nach und nach freigeschaltet (im Aufbau). Lebenslanger Zugang - kein Zeitstress.",
+      "is_interchange_note": ""
+    },
+    {
+      "id": "n_bias_priceaction78",
+      "label": "Weiterführendes Price-Action-Modul (~78 L)",
+      "track": "track_bias",
+      "phase": "BIAS Mastery",
+      "order": 2,
+      "tier": "beide",
+      "is_interchange": false,
+      "purpose": "Vertiefendes Price-Action-Modul SEPARAT von den ~52 PA-Grundlagen. Liefert das technische Fundament zum Lesen der Charakteristiken.",
+      "outcome": "Kann Marktstruktur präzise lesen: Rotations, Dominanz, Arten von Hochs/Tiefs, Sammelzonen, Konsolidierungen, Boden-/Deckenbildungen, POIs.",
+      "how_to_start": "Begleitend/vor den Charakteristiken; baut auf Grundlagen-PA (52 L) auf.",
+      "prerequisites": "Grundlagen-Analysemodul.",
+      "lesson_count": "~78 Lektionen",
+      "key_topics": [
+        "Marktstruktur & Rotations",
+        "Dominanz-Analyse",
+        "starke/schwache Hochs & Tiefs",
+        "Sammelzonen (Arten/Verhalten)",
+        "Distribution/Akkumulation/Konsolidierung",
+        "POIs (Point of Interest)",
+        "Boden-/Deckenbildungen",
+        "Segmentierungen, Naked POC"
+      ],
+      "recommended_tutorials": [
+        "Praxisbeispiel - Verlaufs und Bias Analyse",
+        "BIAS Praxisbeispiel - Locations bestimmen (Alex Waldbauer)"
+      ],
+      "timing_note": "Praxis-/analysebegleitend; mehrfaches Durchschauen empfohlen.",
+      "is_interchange_note": ""
+    },
+    {
+      "id": "n_bias_tagesrange",
+      "label": "Tagesrange / Tages Range (~25 L)",
+      "track": "track_bias",
+      "phase": "BIAS Mastery",
+      "order": 3,
+      "tier": "beide",
+      "is_interchange": false,
+      "purpose": "Tagesvolatilität und durchschnittliche Tagesbewegung (ATR) als Rahmen für die tägliche Bias. Realistisches Bewegungspotenzial, Inside vs. Outside Days.",
+      "outcome": "Schätzt mit ATR ein realistisches Tageslimit, erkennt Inside/Outside Days und leitet defensive vs. aggressive Bias-Erwartung ab.",
+      "how_to_start": "Mit '001 Tagesrange' (baut auf ATR-Verständnis auf).",
+      "prerequisites": "ATR-Grundlagen, Tagesstrukturen, Ranges, Volumen, Marktphasen.",
+      "lesson_count": "ca. 18-25 Lektionen",
+      "key_topics": [
+        "ATR als Bias-Rahmen / Tageslauf-Limit",
+        "Inside Day (Definition, mehrere, Double)",
+        "Outside Day (Entstehung, Folgetag)",
+        "Tagestickrange",
+        "Volumenkompression → Ausbruch",
+        "Vortageshoch/-tief"
+      ],
+      "recommended_tutorials": [
+        "ATR-Indikator in TradingView",
+        "BIAS Praxisbeispiel - Tagesrange"
+      ],
+      "timing_note": "Kleineres Begleitmodul (~25 L laut Webinar). Inhaltliche Überschneidung mit Charakteristiken 16/17/18 (Inside/Outside Day).",
+      "is_interchange_note": ""
+    },
+    {
+      "id": "n_bias_marktphaenomene",
+      "label": "Marktphänomene & fundamentale Einflüsse (~25 L)",
+      "track": "track_bias",
+      "phase": "BIAS Mastery",
+      "order": 4,
+      "tier": "beide",
+      "is_interchange": false,
+      "purpose": "Wie fundamentale Ereignisse Volatilität, Orderflow und Liquidität verändern - aus Bias-Sicht. Reaktionsstärke statt News-Inhalt; Saisonalität und typische News-Charakteristiken.",
+      "outcome": "Gewichtet News nach Stärke (3-/2-Sterne), schätzt Volatilität/Orderbuch-Dichte rund um Events ein und bildet/managt Bias vor/während/nach News.",
+      "how_to_start": "Mit '001 Einführung - Fundamentale Ereignisse'; Wirtschaftskalender (investing.com) als Werkzeug.",
+      "prerequisites": "Volatilität/Orderflow/Liquidität-Grundverständnis.",
+      "lesson_count": "ca. 20-25 Lektionen (Reihe 001-020)",
+      "key_topics": [
+        "FOMC / FED Zinsentscheid / Statement / Minutes",
+        "NFP, CPI/Core CPI, PPI, Jobless Claims, Michigan",
+        "News-Stärken & Gewichtung",
+        "Bias vor/während/nach News",
+        "Earnings (Charakteristik 31)",
+        "Makro-Ereignisse (Zölle)"
+      ],
+      "recommended_tutorials": [
+        "investing.com Wirtschaftskalender",
+        "BIAS Praxisbeispiel - Marktphänomene & fundamentale Ereignisse"
+      ],
+      "timing_note": "Kleineres Begleitmodul (~25 L). Überschneidet sich stark mit Charakteristiken 19-23, 31. Laut Webinar-Reihenfolge teils VOR der Tagesrange.",
+      "is_interchange_note": ""
+    },
+    {
+      "id": "n_bias_charakteristiken",
+      "label": "BIAS-Charakteristiken (Herzstück, >100 / 150-200 L, 1-34)",
+      "track": "track_bias",
+      "phase": "BIAS Mastery",
+      "order": 5,
+      "tier": "beide",
+      "is_interchange": false,
+      "purpose": "Wiederkehrende Verhaltensmuster des Marktes (KEINE Kerzenmuster), richtungsneutral. Auf Basis der Charakteristik wird die Bias gesetzt/bestätigt/validiert/invalidiert/geswitcht. Das 'ultimative Filter-Feature' / Playbook. Schema je Charakteristik: Beschreibung → Bias-Implikation → Beispiel(e).",
+      "outcome": "Kann das Marktumfeld objektiv über 34+ Charakteristiken einordnen und daraus Timing, Erwartung und Positioning ableiten statt nach Meinung handeln.",
+      "how_to_start": "Nach Grundlagen + BIAS-System. Start mit 001-003 (Was/Warum/Wie). Dann massiv Praxis.",
+      "prerequisites": "Grundlagen-Analyse, TradingView-Technik, BIAS-System.",
+      "lesson_count": ">100 (Einführung) bzw. 150-200 (Webinar); Lektionen mind. bis 105",
+      "key_topics": [
+        "1 Niedrige Volatilität nach Abgriff",
+        "2 Exhaustion",
+        "3 Doppel-Balance",
+        "4 80-20-Regel",
+        "5 Struktur (HL/LH)",
+        "6 Bruch & Retest",
+        "7 Fehlschlag Location-Bruch (Fakeout)",
+        "8 V-Reversal",
+        "9 Abnutzung Location",
+        "10 Klebender Markt",
+        "11 Stabilisierung höhere Preise",
+        "12 Doji-Opening",
+        "13 Trendiger Premarket",
+        "14 Munition leer",
+        "15 Kein Respekt vor Location",
+        "16 Künstlich gehaltene Phasen",
+        "17 Inside Day",
+        "18 Outside Day",
+        "19 Große News (FOMC/CPI/NFP)",
+        "20 All-Time-High",
+        "21 Makro-Ereignisse (Zölle)",
+        "22 Sommerzeit",
+        "23 Winterzeit",
+        "27 Handelssessions",
+        "28 Intraday-Konsolidierungen",
+        "29 Psychologische Levels",
+        "30 Fakeouts",
+        "31 Earnings (NVIDIA)",
+        "34 Gaps"
+      ],
+      "recommended_tutorials": [
+        "BIAS Webinar (April/Mai 2026)",
+        "Praxisbeispiele Alex Waldbauer"
+      ],
+      "timing_note": "Größtes Modul (25-30h). UNSICHER: Charakteristiken 24, 25, 26, 32, 33 existieren per Nummernlogik, Namen nicht in Travis verifiziert. Höchste bestätigte = 34 (Gaps, Lektion 105). Modul wird 'fortlaufend ergänzt'.",
+      "is_interchange_note": ""
+    },
+    {
+      "id": "n_bias_loop",
+      "label": "Festigung & Research-Loop (bis erste Evaluation)",
+      "track": "track_bias",
+      "phase": "BIAS Mastery",
+      "order": 6,
+      "tier": "beide",
+      "is_interchange": true,
+      "purpose": "Steuert den Fortschritt zum profitablen Trader: BIAS 2x + Praxis 2x → Research-Phase (Festigung) → Loop wiederholen bis sicher für erste Evaluation. Ziel: Schritt zwischen 'Sehen und Umsetzen' wegbekommen (intuitives Handeln, 'in the Zone').",
+      "outcome": "Intuitives Wissen was im Markt zu tun ist; Bereitschaft für die erste Evaluation; replizierbarer/skalierbarer Skill.",
+      "how_to_start": "Nach 2x BIAS + 2x Praxis erste Research-Runde; tägliche Analyse mit denselben Fragen (Wer dominiert? Woher/wohin? Balance? nächste Schlüsselzone?).",
+      "prerequisites": "BIAS Mastery + Praxisteil (je 2x).",
+      "lesson_count": "Modul '2.x Die Phasen der Ausbildung'",
+      "key_topics": [
+        "Festigung über Research",
+        "Tradingjournal / Nachbereitung",
+        "Replay-Research (TradingView/Bookmap/ATAS)",
+        "Loop bis erste Evaluation",
+        "in the Zone",
+        "Replay → Demo → Micro → Live",
+        "keine Proportionalität Lernzeit↔Performance"
+      ],
+      "recommended_tutorials": [
+        "Replay TradingView",
+        "Bookmap Replay",
+        "5. Entwicklung Tradingsetup"
+      ],
+      "timing_note": "Umsteigestation: Setup-Entwicklung dauert mehrere Monate. Von hier öffnet sich die Vertiefung in Orderflow Mastery sowie der Mastermind-Tier. NICHT vorschnell in die nächste Evaluation springen.",
+      "is_interchange_note": "BIAS Mastery → Orderflow Mastery (Vertiefung) und → Mastermind (Tier-Upgrade)"
+    },
+    {
+      "id": "n_of_dach",
+      "label": "Orderflow Mastery - Dachmodul (9 Tage, 40-45h)",
+      "track": "track_orderflow",
+      "phase": "Orderflow Mastery",
+      "order": 1,
+      "tier": "Orderflow Mastery",
+      "is_interchange": false,
+      "purpose": "Ursprünglicher intensiver Orderflow-Workshop von Kaan Aslan: ALLE Inhalte/Techniken seines eigenen Scalping-Handels. In der neuen Welt durch ~100+ kurze Lektionen mit Prüfungen ersetzt/ergänzt.",
+      "outcome": "Marktverständnis auf anderes Level; einmal alles gehört, erste Notizen bevor man im Detail vertieft.",
+      "how_to_start": "NICHT als Erstes. Empfehlung: erst strukturierte Welt, dann Orderflow Mastery als Vertiefung. (Alternativ einmal als Vorab-Hören genannt - inkonsistent.)",
+      "prerequisites": "Marktverständnis (Spielfeldanalyse/Struktur/Sessions).",
+      "lesson_count": "9 Workshop-Tage, ca. 40-45 Stunden",
+      "key_topics": [
+        "Orderflow-Definition & Bestandteile",
+        "Velocity / Auktionsgeschwindigkeit",
+        "Liquidität / Auktionsqualität / Absorption",
+        "Delta / CumDelta",
+        "Volumenprofil / Cluster",
+        "Setups & Management",
+        "Bookmap & Footprint Research"
+      ],
+      "recommended_tutorials": [
+        "Handelsverlauf-Research mit der Wall",
+        "Bookmap-Research-Tutorials"
+      ],
+      "timing_note": "Aufzeichnung (kein Live mehr). Travis enthält KEINE Tag-für-Tag-Agenda; die folgenden Blöcke A-H sind thematisch rekonstruiert, NICHT 1:1 = Workshop-Tag. Archiv-Herkunft: alte Orderflow-Mastery-Ausbildung, in die neue Welt re-strukturiert.",
+      "is_interchange_note": ""
+    },
+    {
+      "id": "n_of_grundlagen",
+      "label": "Orderflow - Grundlagen & Bestandteile (Block A+B)",
+      "track": "track_orderflow",
+      "phase": "Orderflow Mastery",
+      "order": 2,
+      "tier": "Orderflow Mastery",
+      "is_interchange": false,
+      "purpose": "Was ist Orderflow (Kaans 'Secret') und aus welchen Parametern man ihn liest. Zentraler Theorie-Block.",
+      "outcome": "Versteht Orderflow als alle Kauf-/Verkaufsaktivitäten (Limit/Market Orders, Geschwindigkeit, Veränderung/Stornierung) und kann die Parameter im Tool identifizieren.",
+      "how_to_start": "Lektionsreihe 1-3 (Einführung/Was ist/Warum essenziell), dann '4. Die Bestandteile des Orderflows'.",
+      "prerequisites": "Marktstruktur-Grundlagen.",
+      "lesson_count": "mehrteilige Einführungs-/Bestandteile-Lektionen",
+      "key_topics": [
+        "Definition & Wichtigkeit",
+        "Limit vs. Market Orders",
+        "Liquidität (sichtbar/unsichtbar, Buy/Sell Stops)",
+        "Volumencluster",
+        "Stacked Imbalances",
+        "Auktionsqualität (One-Way/Two-Way)",
+        "Market Maker",
+        "Korrelationen",
+        "Tickchart-Konsolidierung",
+        "Velocity, Volumen & Delta"
+      ],
+      "recommended_tutorials": [],
+      "timing_note": "Theorie-Schwerpunkt; Voraussetzung für alle Setups. Block A (Grundlagen) + Block B (Bestandteile).",
+      "is_interchange_note": ""
+    },
+    {
+      "id": "n_of_velocity_delta",
+      "label": "Orderflow - Velocity & Delta/CumDelta (Block C+D)",
+      "track": "track_orderflow",
+      "phase": "Orderflow Mastery",
+      "order": 3,
+      "tier": "Orderflow Mastery",
+      "is_interchange": false,
+      "purpose": "Velocity (Auktionsgeschwindigkeit) und Delta/CumDelta (nur Market Orders / aggressive Teilnehmer) als Kern-Lesegrößen des Orderflows.",
+      "outcome": "Liest Geschwindigkeitsveränderungen (Ausgleichswahrscheinlichkeit), erkennt Markt-vs-CumDelta-Divergenzen (Absorption) und nutzt beides für Confirmation/Ausstiege.",
+      "how_to_start": "Velocity-Research (Bookmap Replay); CumDelta-Research VOR One-Way-Auction-Research (explizite Reihenfolge).",
+      "prerequisites": "Block B (Auktionsqualität).",
+      "lesson_count": "Velocity mehrere + Delta ca. 10 Lektionen",
+      "key_topics": [
+        "Velocity = Auktionsgeschwindigkeit",
+        "One-Way (schnell/wenig Vol) vs. Two-Way (langsam/High Vol)",
+        "schlechte Auktionsqualität wird ausgeglichen",
+        "Delta = nur Market Orders",
+        "CumDelta & Divergenzen",
+        "Druckmessung",
+        "Stacked Imbalances im Footprint",
+        "Big-Trades-Indikator"
+      ],
+      "recommended_tutorials": [],
+      "timing_note": "Block C (Velocity) + Block D (Delta). CumDelta-Research VOR One-Way-Auction-Research.",
+      "is_interchange_note": ""
+    },
+    {
+      "id": "n_of_tools",
+      "label": "Orderflow - Volumenprofil, Bookmap & Footprint (Block E)",
+      "track": "track_orderflow",
+      "phase": "Orderflow Mastery",
+      "order": 4,
+      "tier": "Orderflow Mastery",
+      "is_interchange": false,
+      "purpose": "Werkzeuge zum Lesen des 'geprinteten' Orderflows: Footprint-Chart, Bookmap (Heatmap/Bubbles), Volumenprofil, Cluster. 'Werde Meister EINES Tools.'",
+      "outcome": "Kann Cluster, High/Low Volume Nodes, Liquiditäten, Absorptionen und Auktionsqualität sauber identifizieren.",
+      "how_to_start": "Tool-Wahl (Footprint oder Bookmap); Augenschulung zuerst, schrittweise Einstellungen.",
+      "prerequisites": "Block B.",
+      "lesson_count": "viele Praxis-/Research-Lektionen",
+      "key_topics": [
+        "Footprint lesen (Ablehnungen, Absorptionen, Retests, Fakeouts)",
+        "Bookmap (Heatmap, Bubbles, Liquiditäten, Korrelationen, CumDelta)",
+        "Volumencluster",
+        "High/Low Volume Node / POC",
+        "Volumenverlagerung",
+        "Hardware-Empfehlung (2 Monitore)"
+      ],
+      "recommended_tutorials": [
+        "Handelsverlauf-Research mit der Wall (Random-Tag-Methode)",
+        "Bookmap Replay für Velocity"
+      ],
+      "timing_note": "Block E - Werkzeug-Block, läuft parallel zu allen Setups.",
+      "is_interchange_note": ""
+    },
+    {
+      "id": "n_of_setups",
+      "label": "Orderflow - Die 8 Handelsansätze / Setups (Block F)",
+      "track": "track_orderflow",
+      "phase": "Orderflow Mastery",
+      "order": 5,
+      "tier": "beide",
+      "is_interchange": false,
+      "purpose": "Kernfaktor des Deals: konkrete, logikbasierte Handelsansätze, die in nahezu jeder Marktphase funktionieren und alle kombinierbar sind.",
+      "outcome": "Kann replizierbare Setups handeln; pro Setup Handouts mit Einstiegskriterien. Anfänger: nur Struktur + Absorption, max. 2-3 Setups, je min. 1 Monat testen.",
+      "how_to_start": "(1) Orderflow in Entstehung erkennen, (2) Setup identifizieren, (3) umsetzen.",
+      "prerequisites": "Blöcke A-E.",
+      "lesson_count": "8 Handelsansätze, je Einleitung + Research/Praxis",
+      "key_topics": [
+        "1 Struktursetup",
+        "2 Absorptionssetup",
+        "3 VWAP-Setup",
+        "4 Front Run",
+        "5 Stop Run",
+        "6 Hit and Run",
+        "7 Konsolidierung/Tickchart",
+        "8 Divergenz (Markt vs. CumDelta)",
+        "alle kombinierbar"
+      ],
+      "recommended_tutorials": [
+        "Absorptionssetup-Research (Bookmap/Footprint)",
+        "Liquidity Game der Institutionen"
+      ],
+      "timing_note": "Block F. Reihenfolge in neuer Welt: erst Orderflow-Modul, dann Management, dann Handelsansätze. UNSICHER: Travis nennt nie alle 8 in einer Liste - Zuordnung plausibel, nicht 1:1 verbürgt.",
+      "is_interchange_note": ""
+    },
+    {
+      "id": "n_of_management",
+      "label": "Orderflow - Management (Trade/Money/Risk) (Block G)",
+      "track": "track_orderflow",
+      "phase": "Orderflow Mastery",
+      "order": 6,
+      "tier": "beide",
+      "is_interchange": false,
+      "purpose": "Das Beste aus jedem Trade holen: Gewinne maximieren, Verluste minimieren. Eng mit Orderflow verknüpft ('geprinteter Orderflow' verbessert Management).",
+      "outcome": "Kennt die Managementarten; Perfektion kommt erst im aktiven Handel.",
+      "how_to_start": "Nach dem Orderflow-Block; ca. 1 Woche einplanen.",
+      "prerequisites": "Orderflow-Modul.",
+      "lesson_count": "ca. 7 Lektionen + 7 Prüfungen (neue Welt)",
+      "key_topics": [
+        "Fixes Management (Follow/Kill)",
+        "Aktives/Dynamisches Management",
+        "UPX-Management",
+        "Money Management",
+        "Risk Management",
+        "Trade-Teilen anhand Velocity"
+      ],
+      "recommended_tutorials": [],
+      "timing_note": "Block G. Empfohlene Reihenfolge: Orderflow → Management → Handelsansätze.",
+      "is_interchange_note": ""
+    },
+    {
+      "id": "n_of_praxis",
+      "label": "Orderflow - Praxis, Research & Disziplin-Challenge (Block H)",
+      "track": "track_orderflow",
+      "phase": "Orderflow Mastery",
+      "order": 7,
+      "tier": "beide",
+      "is_interchange": false,
+      "purpose": "Verinnerlichung durch massenhaftes Research und diszipliniertes Umsetzen der Setups im echten Markt.",
+      "outcome": "Setups sitzen 'bis es zum Hals raushängt'; Reduktion von Overtrading.",
+      "how_to_start": "Pro Setup so viele Marktbeispiele wie möglich; Disziplin-Challenge: 1 Trade/Tag über 10 Handelstage (bei Overtrading 3 Wochen).",
+      "prerequisites": "Blöcke A-G.",
+      "lesson_count": "laufende Praxislektionen + Challenge",
+      "key_topics": [
+        "1-Trade-pro-Tag-Challenge",
+        "3-4 Strategien ausdefinieren",
+        "Routine / gleichbleibende Qualität",
+        "Handelsverlauf-Research (Random-Tag)",
+        "Workbooks (~50 Seiten Bookmap-Screenshots)"
+      ],
+      "recommended_tutorials": [],
+      "timing_note": "Block H - abschließende/begleitende Umsetzungsphase. Mastermind plant zusätzliche ~3-4h Orderflow-Vertiefung (Umsetzungsgrad unklar).",
+      "is_interchange_note": ""
+    },
+    {
+      "id": "n_mm_hub",
+      "label": "Mastermind-Reiter (Hub) & Mentoring-Konzept",
+      "track": "track_mastermind",
+      "phase": "Mastermind",
+      "order": 1,
+      "tier": "Mastermind",
+      "is_interchange": true,
+      "purpose": "Eigener Reiter, der alle exklusiven Mastermind-Inhalte bündelt: automatisiertes Mentoring, Exercises, Aufzeichnungen FAQ Mastermind, Live Trading Mastermind, Special Events, persönliche Betreuung. Für Academy unsichtbar.",
+      "outcome": "Versteht das (vollautomatisierte) Mentoring: ganzes Konzept durchgehen → alles <10/10 wiederholen → Runden bis 100% → Performance-Kontrolle mit personalisierten Aufgaben.",
+      "how_to_start": "Reiter erscheint automatisch bei Mastermind-Mitgliedschaft. Onboarding-Lektion 'MENTORING KONZEPT MASTERMIND'.",
+      "prerequisites": "Aktive Mastermind- (oder Excellence-) Mitgliedschaft. Läuft sie aus, verschwindet der Reiter inkl. Aufzeichnungen.",
+      "lesson_count": "Strukturpunkt + Onboarding-Lektion(en)",
+      "key_topics": [
+        "Automatisiertes Mentoring",
+        "Exercises (>120 Research-Aufgaben)",
+        "Mentoring-Runden bis 10/10",
+        "personalisierte Aufgaben (Mindset/Orderflow/Analyse)",
+        "Antwort <24h (oft <5h) [UNSICHER]",
+        "begrenzte Plätze",
+        "Zugang endet bei Auslaufen"
+      ],
+      "recommended_tutorials": [
+        "ONBOARDING - MENTORING KONZEPT MASTERMIND"
+      ],
+      "timing_note": "Umsteigestation: Tier-Upgrade nach solider BIAS-/Praxis-Basis. UNSICHER: '120 Research-Aufgaben' und '24h/<5h Antwortgarantie' nur aus ask-Zusammenfassung, nicht hart belegt.",
+      "is_interchange_note": "Eintritt in den Mastermind-Tier (aus BIAS Mastery / Orderflow Mastery)"
+    },
+    {
+      "id": "n_mm_livetrading",
+      "label": "Live Trading Mastermind & Trader Weeks",
+      "track": "track_mastermind",
+      "phase": "Mastermind",
+      "order": 2,
+      "tier": "Mastermind",
+      "is_interchange": false,
+      "purpose": "Exklusive Live-Trading-Sessions: Kaan/Team tradet live vor den Teilnehmern, um Theorie maximal in Praxis umzusetzen. Inkl. Trader Weeks (5 Tage am Stück).",
+      "outcome": "Man folgt den Gedankengängen eines profitablen Traders live (Entry, Stop, TP), verbessert eigene Trade-Findung und überträgt Theorie in Praxis.",
+      "how_to_start": "Eigener Mastermind-Reiter / Events; per Zoom beitreten oder Aufzeichnung.",
+      "prerequisites": "Aktive Mastermind-Mitgliedschaft.",
+      "lesson_count": "laufende Serie ('Livetrading vom [Datum] 2026.mp4')",
+      "key_topics": [
+        "gemeinsame Analyse & Locations",
+        "Live-Trade-Findung & Tracking",
+        "Live-Q&A",
+        "Orderflow (CumDelta, Absorption, Footprint, Bookmap)",
+        "Voice-Over Trade-Nachbesprechungen",
+        "Trader Week (5 Tage)"
+      ],
+      "recommended_tutorials": [
+        "Trade Tracer (Nachbereitung)",
+        "Replay-Modus"
+      ],
+      "timing_note": "Dauer 10 Min-3 Std. Vormittags ~8:30-10:00 (ruhig, viel Q&A), US-Session nachmittags/abends (~15:00/18:30/19:00, oft Freitag). Trainer: Kaan, Kian, Alex, Dominik. Uhrzeiten teils aus alter Welt, im Fluss.",
+      "is_interchange_note": ""
+    },
+    {
+      "id": "n_mm_faq",
+      "label": "FAQ Mastermind (Open Floor)",
+      "track": "track_mastermind",
+      "phase": "Mastermind",
+      "order": 3,
+      "tier": "Mastermind",
+      "is_interchange": false,
+      "purpose": "Exklusive FAQ-Sessions nur für Mastermind, ungefiltert ('kein Blatt vor dem Mund'). Ziel: Knoten lösen, damit Teilnehmer eigenständig Geld verdienen.",
+      "outcome": "Teilnehmer können eigenständig analysieren/traden; oft mehr Learnings als ein klassisches Live Trading.",
+      "how_to_start": "Mastermind-Reiter → FAQ-Webinar beitreten oder Aufzeichnung.",
+      "prerequisites": "Mastermind-Mitgliedschaft.",
+      "lesson_count": "laufend ('FAQ/Mastermind FAQ Open Floor [Datum].mp4')",
+      "key_topics": [
+        "Open-Floor-Fragerunde",
+        "Erwartungshaltung & aktives Management",
+        "Scalping / übergeordneter Kontext",
+        "Liquidität/Bookmap/CumDelta",
+        "Trading in the Zone / Psychologie",
+        "individuelle Fragen"
+      ],
+      "recommended_tutorials": [],
+      "timing_note": "Häufig am selben Tag nach einem Live Trading. Tiefer als das offene FAQ (Dominik). Wünsche im Mastermind-Chat.",
+      "is_interchange_note": ""
+    },
+    {
+      "id": "n_mm_specialevents",
+      "label": "Special Events & Workshops (Mastermind)",
+      "track": "track_mastermind",
+      "phase": "Mastermind",
+      "order": 4,
+      "tier": "Mastermind",
+      "is_interchange": false,
+      "purpose": "Zusätzliche exklusive Events/Workshops (>10 geplant, je min. ~3h) zu Spezialthemen über das Standardcurriculum hinaus, teils mit Gästen aus der Traivend-Family.",
+      "outcome": "Vertieftes, fokussiertes Spezialwissen, das im normalen Curriculum nicht in der Tiefe vorkommt.",
+      "how_to_start": "Ankündigung im Mastermind-Ankündigungschannel; per Zoom; Aufzeichnung in 'Special Events'.",
+      "prerequisites": "Meist Mastermind; einzelne (z.B. Mindset, Bookmap) für alle.",
+      "lesson_count": "unregelmäßig; >10 Workshops je ~3-6h",
+      "key_topics": [
+        "Makroökonomie-Workshop (~6h, >3.000 EUR)",
+        "Footprint-Workshop",
+        "Bookmap-Workshop (auch YouTube, für alle)",
+        "Struktur-Workshop",
+        "Mindset-Workshop (für alle geplant)",
+        "Orderflow/Handelsansätze-Workshop (~3-4h)",
+        "Marktcharakteristik-Workshop",
+        "Gäste (Patrick/Marco)"
+      ],
+      "recommended_tutorials": [],
+      "timing_note": "Keine feste Frequenz - spontan/themenbezogen. Trade-Tracer-Inhalte wurden in den Trade-Tracer-Bereich ausgelagert.",
+      "is_interchange_note": ""
+    },
+    {
+      "id": "n_mm_webinare",
+      "label": "Wöchentliche Webinare (für alle): BIAS Research, Bookmap, FAQ, Psychologie",
+      "track": "track_mastermind",
+      "phase": "Grundlagen Analyse",
+      "order": 5,
+      "tier": "beide",
+      "is_interchange": false,
+      "purpose": "Wiederkehrendes Live-Programm für ALLE (nicht nur Mastermind): wöchentlicher Marktausblick, Orderflow-Praxis, offene Fragerunden und Mindset.",
+      "outcome": "Laufende Tagesvorbereitung (BIAS-Richtung/Zonen), praktische Bookmap-Analyse, geklärte offene Fragen und psychologische Festigung.",
+      "how_to_start": "Events-Reiter / Dashboard; Beitreten-Button + Zoom-Registrierung; sonst Aufzeichnung.",
+      "prerequisites": "Keine harten (für alle); Mastermind hat erweiterte Varianten.",
+      "lesson_count": "wöchentlich, fortlaufend",
+      "key_topics": [
+        "BIAS Research Webinar (SONNTAG, ersetzt Spielfeldanalyse): Handelsverlauf, Top-Down, Wochen-BIAS + Weekly Recap & Report (ATR/News)",
+        "Bookmap-Webinar (MONTAG 14:00, auch YouTube)",
+        "FAQ-Webinar Dominik (Ziel MITTWOCH 19:00, temporär DONNERSTAG)",
+        "Trading-Psychologie/Mindset (MITTWOCH 19:00, Alena, mehrteilig)",
+        "Mittwochs-Zwischenanalyse (geplant, rotierend)"
+      ],
+      "recommended_tutorials": [
+        "Tutorial Top Down Analyse",
+        "Trading-Psychologie Webinar Part 1-3"
+      ],
+      "timing_note": "Cadence ~mind. 4 Webinare/Monat. Live empfohlen, Aufzeichnungen mehrfach anschauen. UNSICHER: Wochentage/Uhrzeiten im Fluss (FAQ Mittwoch↔Donnerstag wegen Psychologie-Kollision; ~19:00 vs. 20:00).",
+      "is_interchange_note": ""
+    },
+    {
+      "id": "n_mm_excellence",
+      "label": "Excellence Mastermind (1:1 mit Kaan)",
+      "track": "track_mastermind",
+      "phase": "Mastermind",
+      "order": 6,
+      "tier": "Mastermind",
+      "is_interchange": false,
+      "purpose": "Höchste Stufe: persönliche 1:1-Betreuung direkt durch Kaan (vs. automatisiertes Mentoring der normalen Mastermind). Eigener Punkt 'Persönliche Betreuung' im Mastermind-Reiter.",
+      "outcome": "Direkter persönlicher Feinschliff durch Kaan; höchste Betreuungsintensität.",
+      "how_to_start": "Über 'Persönliche Betreuung' im Mastermind-Reiter; Calls buchbar (auch Alex/Kian/Justus).",
+      "prerequisites": "Excellence-Mastermind-Mitgliedschaft (begrenzte Premium-Stufe).",
+      "lesson_count": "Betreuungsformat (keine festen Lektionen)",
+      "key_topics": [
+        "1:1 mit Kaan",
+        "persönlicher Feinschliff",
+        "Call-Buchung",
+        "Abgrenzung zu automatisiertem Mentoring",
+        "begrenzte Plätze"
+      ],
+      "recommended_tutorials": [],
+      "timing_note": "UI früher 'Mentoring vs. Mastermind' verwirrend → umbenannt in 'Persönliche Betreuung'. Tier-Logik: BIAS Mastery < Orderflow Mastery < Mastermind < Excellence Mastermind. UNSICHER: Abgrenzung automatisiert vs. persönlich in Transkripten teils widersprüchlich.",
+      "is_interchange_note": ""
+    },
+    {
+      "id": "n_tut_ueberblick",
+      "label": "Tutorials-Überblick (140+, erweiternde Welt)",
+      "track": "track_tutorials",
+      "phase": "Tutorials",
+      "order": 1,
+      "tier": "beide",
+      "is_interchange": false,
+      "purpose": "Sammelbereich von 140+ Tutorials ZUSÄTZLICH zu den ~450 Kern-Lektionen. Wöchentlich wachsend (Community/Discord-gesteuert), lebenslanger Zugang.",
+      "outcome": "Tieferes Marktverständnis und praktische Umsetzungskompetenz; Anpassung des Wissens an aktuelle Marktphasen.",
+      "how_to_start": "Erst die strukturierte Grund-Ausbildungswelt (mit Prüfungen), dann/parallel die Tutorials (kein Pflicht-Pfad).",
+      "prerequisites": "Grundlagen + relevantes Kernmodul empfohlen.",
+      "lesson_count": "140+ Tutorials, kontinuierlich wachsend",
+      "key_topics": [
+        "wöchentliche Ergänzungen",
+        "Community-/Discord-Vorschläge",
+        "marktaktuelle Themen",
+        "lebenslanger Zugang",
+        "5 empfohlene Einstiegs-Tutorials (Titel UNBELEGT)",
+        "Skill zu Performance (6-teilig, 'ganz wichtig')"
+      ],
+      "recommended_tutorials": [
+        "Skill zu Performance (Part 1-6)",
+        "Tutorials Orderflow Videoreihe"
+      ],
+      "timing_note": "Nach/parallel zur Grund-Ausbildungswelt. UNSICHER: konkrete Titel der '5 Einstiegs-Tutorials' nicht namentlich belegt; vollständige Tutorial-Liste nicht abrufbar.",
+      "is_interchange_note": ""
+    },
+    {
+      "id": "n_tut_technik",
+      "label": "Software-/Technik-Tutorials (TradingView, ATAS, Bookmap, Footprint, Broker/Prop)",
+      "track": "track_tutorials",
+      "phase": "Tutorials",
+      "order": 2,
+      "tier": "beide",
+      "is_interchange": false,
+      "purpose": "Schritt-für-Schritt Einrichtung von Software & Konten: TradingView, ATAS (~4h-Workshop), Bookmap/Footprint, Datenfeed, Broker/Prop-Firm-Verbindungen.",
+      "outcome": "Komplettes Trading-Setup eigenständig einrichten (Charts, Datenfeed, Broker/Prop-Konto, Orderflow-Tools).",
+      "how_to_start": "'Jeden Klick gemeinsam durchgehen' - 1:1 Anleitung; Tools schrittweise einstellen.",
+      "prerequisites": "Keine; Einsteiger-tauglich.",
+      "lesson_count": "mehrere Tutorials + ATAS-Workshop (~4h)",
+      "key_topics": [
+        "TradingView-Modul (1:1)",
+        "ATAS einrichten + Templates",
+        "Bookmap (Workspace, CumDelta, Liquidität)",
+        "Footprint Settings (Bid x Ask, Imbalance, Cluster)",
+        "Datenfeed/Rithmic/CME Level-2",
+        "Broker (Stage5)",
+        "Prop/Tradovate (Apex, TTP, My Funded Futures, Trading Pit)"
+      ],
+      "recommended_tutorials": [
+        "Bookmap-Tutorials",
+        "Cum-Delta-Tutorials",
+        "Datenfeed verbinden"
+      ],
+      "timing_note": "Technik-Tutorials früh (Voraussetzung für Praxis). Footprint-Workshop für Mastermind: Team selbst unsicher.",
+      "is_interchange_note": ""
+    },
+    {
+      "id": "n_tut_setups_research",
+      "label": "Setup-, Research-, Backtesting- & Performance-Tutorials",
+      "track": "track_tutorials",
+      "phase": "Tutorials",
+      "order": 3,
+      "tier": "beide",
+      "is_interchange": false,
+      "purpose": "Praxis-Tutorials zu konkreten Setups/Entries, Research-Methodik, Backtesting/Journaling (Trade Tracer) und Wissens-in-Performance-Umwandlung.",
+      "outcome": "Setups erkennen/handeln, strukturiert researchen, Ansätze backtesten, eigenes Journal führen und Skill in echte Performance umwandeln.",
+      "how_to_start": "Setup-Tutorial wählen, 15 Beispiele/Setup üben, auf 2 Setups fokussieren; Wochen-Research-Routine; Trade-Tracer-Account.",
+      "prerequisites": "Handelsansätze-Modul; Analyse-/Orderflow-Grundlagen.",
+      "lesson_count": "zahlreiche Tutorials je Kategorie",
+      "key_topics": [
+        "Struktursetups / Liquidity Scalping / Range / Velocity-Cluster",
+        "Absorption / Konsolidierungs-Retest / Fakeout / Silver Bullet / Kombinationssetups",
+        "Research-Listen & Live-Markt-Research",
+        "Backtesting (Tabelle, TradingView Replay)",
+        "Trade Tracer (Auto-Import, Tags, Statistik, AI-Mentor, Challenges)",
+        "Skill zu Performance (6 Parts)"
+      ],
+      "recommended_tutorials": [
+        "Fakeout-Setup-Research",
+        "Trade-Tracer-Webinar (~1h44)"
+      ],
+      "timing_note": "Handouts pro Setup; auf favorisierte Setups spezialisieren. Trade Tracer von Stefan, eigener Bereich.",
+      "is_interchange_note": ""
+    },
+    {
+      "id": "n_tut_psycho_mgmt",
+      "label": "Psychologie-, Management-, Steuer- & Skalierungs-Tutorials",
+      "track": "track_tutorials",
+      "phase": "Tutorials",
+      "order": 4,
+      "tier": "beide",
+      "is_interchange": false,
+      "purpose": "Begleitende Tutorials zu Mindset/Psychologie, Risiko-/Money-/Trade-Management, Steuern und Skalierung. Plus Exercises (nur Mastermind) und Voice Overs.",
+      "outcome": "Emotionale Kontrolle/Disziplin, Risiko unter Kontrolle, steuerliche Orientierung und saubere Skalierungslogik.",
+      "how_to_start": "Mindset-/Management-Tutorials begleitend zur Praxis; Steuer-/Skalierungs-Tutorials nach Bedarf.",
+      "prerequisites": "Management-Grundlagen im Kernmodul; Skalierung erst bei konstanter Performance.",
+      "lesson_count": "mehrere Tutorials, fortlaufend ergänzt",
+      "key_topics": [
+        "Emotionskontrolle / Disziplin / Verlustakzeptanz",
+        "Wake Up Call Part 4",
+        "Risk/Money/Trade Management",
+        "Breakeven-SL / Daily Loss Limit",
+        "Steuern",
+        "Skalierung Micro→Mini",
+        "Exercises (Mastermind)",
+        "Voice Overs"
+      ],
+      "recommended_tutorials": [
+        "Skill zu Performance (Psychologie-Parts)",
+        "Overtrading-Webinar"
+      ],
+      "timing_note": "Begleitend. Skalierung erst bei konstanter Statistik. Makroökonomie-Workshop-Umfang unspezifiziert.",
+      "is_interchange_note": ""
+    },
+    {
+      "id": "n_archiv_grundausbildung",
+      "label": "Alte Welt: Grundausbildung (~450 L) & Module",
+      "track": "track_archiv",
+      "phase": "Alt",
+      "order": 1,
+      "tier": "beide",
+      "is_interchange": false,
+      "purpose": "Ursprüngliche Traivend-Grundausbildung (~447/450/480 'knapp 500' Lektionen): Börsen-/Fundamentales + Charttechnisches Grundverständnis, Technik (ATAS/Bookmap), Spielfeldanalyse, BAS/Bias, Sessions, Korrelation, Mindset, Management, Setups, Orderflow, Research, Routine, Fortgeschrittenes Fundament.",
+      "outcome": "Vollständiges Trading-Wissen der alten Welt - inhaltlich in die neue strukturierte Welt re-strukturiert.",
+      "how_to_start": "Historischer Pfad. In der neuen Welt durch kurze Lektionen mit Prüfungen ersetzt; Aufzeichnungen bleiben verfügbar.",
+      "prerequisites": "Onboarding (alt).",
+      "lesson_count": "~450 Lektionen Grundausbildung",
+      "key_topics": [
+        "Börsen-/Fundamentales Grundverständnis (Modul 1)",
+        "Charttechnik (Modul 2)",
+        "Technik/Software ATAS & Bookmap",
+        "Spielfeldanalyse",
+        "BAS-System / Bias (~20-23 L)",
+        "Handelssessions / Zyklen",
+        "Korrelationsmodul",
+        "Mindset (alt)",
+        "Money/Risk/Trade Management (7 L + 7 Prüfungen)",
+        "8 Setups (Struktur, Tick-Konsolidierung, VF, Liquidity-Scalping, Absorption, Divergenz, Fakeout, Korrelation + Front/Stop/Hit-and-Run)",
+        "Orderflow Master",
+        "Research-Modul",
+        "Routine-Modul",
+        "Fortgeschrittenes Fundament",
+        "Steuermodul",
+        "Neues BAS-Basis-Modul (Update 15. Sept., ~300 Erklär-Lektionen)"
+      ],
+      "recommended_tutorials": [
+        "Orderflow Master Tutorials",
+        "Spielfeldanalyse-Webinar"
+      ],
+      "timing_note": "ARCHIV: bevorzugt die neue Welt. Modul-Reihenfolge nicht vollständig belegt. UNSICHER: 'BAS' = 'Bias' (Aussprache verifizieren); 'ASAS' = ATAS (Software, kein eigenes Theorie-System); Lektionszahlen schwanken (Wachstum über Zeit).",
+      "is_interchange_note": ""
+    },
+    {
+      "id": "n_archiv_aufzeichnungen",
+      "label": "Alte Welt: Aufzeichnungen (SFA, Live Trading, FAQ, Bookmap) - bleiben für alle",
+      "track": "track_archiv",
+      "phase": "Alt",
+      "order": 2,
+      "tier": "beide",
+      "is_interchange": false,
+      "purpose": "Bestand an Orderflow-Mastery-Aufzeichnungen, der allen Teilnehmern erhalten bleibt (auch nach Downgrade): alte Spielfeldanalysen, Live Tradings, FAQs und Bookmap-Webinare.",
+      "outcome": "Verpasste/historische Inhalte können nachgeholt werden; praktische Vertiefung parallel zum strukturierten Lernen.",
+      "how_to_start": "Aufzeichnungsbereich (allgemeiner Bereich für alle; Mastermind-Bereich separat).",
+      "prerequisites": "Plattform-Zugang.",
+      "lesson_count": "großer Bestand laufender Aufzeichnungen",
+      "key_topics": [
+        "alte Spielfeldanalysen",
+        "Live Tradings",
+        "FAQ-Sessions",
+        "Bookmap-Webinare (auch YouTube)",
+        "Workbooks (50 Seiten, Bookmap-Screenshots)"
+      ],
+      "recommended_tutorials": [
+        "ONBOARDING - AUFZEICHNUNGEN"
+      ],
+      "timing_note": "ARCHIV/für alle. WARNUNG: Orderflow-Mastery-Downloads (Bookmap-Workbooks) sind ohne Grundlagenwissen unverständlich - erst nach den Grundlagen nutzen. Mastermind-Aufzeichnungen verschwinden bei Auslaufen.",
+      "is_interchange_note": ""
+    }
+  ],
+  "summary_markdown": "## Traivend Ausbildungswelt 2.0 — Master-Übersicht (Metro-Map)\n\nLernpfad vom Anfänger zum Profi-Trader. **Standard-Empfehlung:** strukturierte Welt zuerst (BIAS Mastery-Pfad), Orderflow Mastery danach als Vertiefung. Tier-Logik: **BIAS Mastery < Orderflow Mastery < Mastermind < Excellence Mastermind (1:1 Kaan)**. Lebenslanger Zugang, sequenzielles Prüfungs-Gating (15 Fragen/Modul: 5 leicht/5 mittel/5 schwer).\n\n---\n\n### 🟦 Linie 1 — Fundament & Onboarding *(beide)*\n- **Erster Login** — E-Mail + Temp-Passwort 'traivend' sofort ändern; Support: WhatsApp/Travis/Discord\n- **Onboarding-Modul (Punkt 0)** — Kaan-Begrüßung, Team, Dashboard, Aufzeichnungen, Events, Community, Downloads, Mentoring (~8-9 Lektionen)\n- **Prüfungssystem & Travis KI** — sequenzielles Gating, Travis (Antwort + Zeitstempel), Notizen, Gamification\n- **🔄 Phasen der Ausbildung** *(Umstieg)* — Hausbau-Analogie, Fundament→Festigung, Lern-Routine (15 Min Lektionen + 15 Min Research)\n\n### 🟦 Linie 2 — Grundverständnis (Basics) *(beide)*\n- **🔄 Grundverständnis-Modul (~70 L)** *(Umstieg → Analyse)* — charttechnisch + fundamental: Börse als Auktion, Kerzen, Futures/Broker/NQ-ES, Orderarten, Orderbuch/Bid-Ask, Volumen, Marktphasen, News-Reihe 001-020 (FOMC/CPI/NFP/PPI/Michigan). *Für Anfänger; Erfahrene überspringen.*\n\n### 🟪 Linie 3 — Grundlagen der Analyse (10 Module, feste Reihenfolge) *(beide)*\n1. **Marktphasen** — Trend (Imbalance) vs. Range (Balance)\n2. **Marktzyklen** — AMDC (Akkumulation/Manipulation/Distribution/Konsolidierung)\n3. **Price Action (~52 L)** — Marktstruktur, Two-Way/One-Way Auction, Rotations, Boden-/Deckenbildungen\n4. **Volumen** — TradingView-Volumenprofil, DVID, POC, Value Area, Volumenkompression\n5. **Timeframes** — Top-Down Daily→H4→H1→M15→M5 (Entry)\n6. **Fundamentale Ereignisse** — News-Reaktionsstärke, Sternkategorien\n7. **CRV** — Chance-Risiko-Verhältnis als Multiplikator *(Grundlagen-Lektionen nicht eindeutig belegt; einmal als „ACR\" verschrieben)*\n8. **Handelssessions** — Asia baut Struktur / EU Tendenz / US Bewegung\n9. **Kontextbestimmung (+ Gewichtung der Faktoren)** — alle Faktoren bündeln/gewichten\n10. **🔄 Unterschied SFA vs. BIAS** *(Umstieg → BIAS Mastery)* — WO vs. WIE; nur mit Bias profitabel möglich\n- **Technik-Modul / TradingView** — Setup, Workspaces, Pine Editor, Hotkeys (begleitend)\n\n### 🟪 Linie 4 — BIAS Mastery (Herzstück, ~250-280 L) *(beide)*\n- **Einführung & BIAS-System** — Trade Management, Bias-Puffer, Money/Risk\n- **Weiterführendes Price-Action-Modul (~78 L)** — Dominanz, Sammelzonen, POIs, Konsolidierungen\n- **Tagesrange (~25 L)** — ATR-Rahmen, Inside/Outside Days\n- **Marktphänomene & fundamentale Einflüsse (~25 L)** — FOMC/CPI/NFP, Saisonalität, Earnings\n- **BIAS-Charakteristiken (>100 / 150-200 L, größtes Modul, 25-30h)** — richtungsneutrale Verhaltensmuster #1-#34 (80-20-Regel, Bruch&Retest, Fakeouts, Inside/Outside Day, Sessions, Earnings, Gaps…). *#24-26, #32-33 nur per Nummernlogik, Namen unbelegt; höchste bestätigt = #34 Gaps.*\n- **🔄 Festigung & Research-Loop** *(Umstieg)* — 2x BIAS + 2x Praxis → Research → Loop bis erste Evaluation; Replay→Demo→Micro→Live; „in the Zone\". Öffnet Orderflow-Vertiefung + Mastermind.\n\n### 🟧 Linie 5 — Orderflow Mastery (Workshops, 9 Tage / 40-45h) *(Orderflow Mastery)*\n*Thematische Blöcke A-H rekonstruiert (Travis hat keine Tag-für-Tag-Agenda).*\n- **Dachmodul** — Kaans komplettes Scalping-System (Aufzeichnung; in neue Welt re-strukturiert)\n- **Grundlagen & Bestandteile (A+B)** — Limit/Market, Liquidität, Cluster, Stacked Imbalances, Auktionsqualität\n- **Velocity & Delta/CumDelta (C+D)** — Geschwindigkeit, Divergenzen, Absorption (*CumDelta-Research vor One-Way-Research*)\n- **Volumenprofil, Bookmap & Footprint (E)** — „Meister EINES Tools\"\n- **8 Handelsansätze (F)** — Struktur, Absorption, VWAP, Front/Stop/Hit-and-Run, Konsolidierung, Divergenz (*Anfänger: Struktur + Absorption*)\n- **Management (G)** — Fix/Aktiv/UPX, Money/Risk (~7 L + 7 Prüfungen)\n- **Praxis & Disziplin-Challenge (H)** — 1 Trade/Tag × 10 Tage, Research mit der Wall\n\n### 🟥 Linie 6 — Mastermind (Live / Webinare / Events) *(Mastermind / beide)*\n- **🔄 Mastermind-Hub & Mentoring** *(Umstieg/Tier-Upgrade)* — automatisiertes Mentoring, Exercises (>120 Aufgaben *[unbelegt]*), Runden bis 10/10; Zugang endet bei Auslaufen\n- **Live Trading Mastermind & Trader Weeks** — live mithandeln, Voice-Over-Nachbesprechungen, 5-Tage-Intensivwochen\n- **FAQ Mastermind (Open Floor)** — ungefiltert, tiefer als offenes FAQ\n- **Special Events & Workshops** — Makroökonomie (~6h), Footprint, Struktur, Mindset, Gäste (>10 Workshops)\n- **Wöchentliche Webinare (für alle)** — BIAS Research (So) · Bookmap (Mo 14:00, YouTube) · FAQ Dominik (Mi/Do 19:00) · Psychologie/Alena (Mi 19:00)\n- **Excellence Mastermind** — 1:1 mit Kaan, „Persönliche Betreuung\"\n\n### 🟨 Linie 7 — Tutorials & Erweiternde Welt (140+, wöchentlich wachsend) *(beide)*\n- **Überblick** — 140+ Tutorials zusätzlich zu ~450 Kern-Lektionen; „Skill zu Performance\" (6-teilig); Community-gesteuert\n- **Software/Technik** — TradingView, ATAS (~4h), Bookmap, Footprint, Broker/Prop (Apex/TTP/MFFU/Trading Pit)\n- **Setup/Research/Backtesting** — Setups, Research-Listen, Trade Tracer (Journal, AI-Mentor)\n- **Psychologie/Management/Steuer/Skalierung** — Mindset, Risk/Money, Steuern, Micro→Mini; Exercises (Mastermind), Voice Overs\n\n### ⬜ Linie 8 — Alte Welt (Archiv) *(beide)*\n- **Grundausbildung (~450 L)** — Fundamental/Charttechnik, BAS/Bias, Spielfeldanalyse, 8 Setups, Orderflow Master, Research, Routine, Steuermodul (*„BAS\"=Bias, „ASAS\"=ATAS-Software*)\n- **Aufzeichnungen (für alle)** — alte SFA, Live Tradings, FAQ, Bookmap-Webinare, Workbooks. *Bevorzuge neue Welt; Archiv-Herkunft vermerkt.*\n\n---\n**Dedupliziert:** Onboarding-Lektionen, Spielfeldanalyse/BIAS-Webinare, FAQ-/Live-Trading-Formate und Fundamentale-Ereignisse erscheinen mehrfach in den Quelldaten — hier je einmal als Station geführt (neue Welt bevorzugt, Archiv-Bezug in timing_note).",
+  "open_questions": [
+    "Was ist mit 'ASAS' konkret gemeint? Travis kennt den Begriff nicht — wahrscheinlich ATAS (Handelssoftware, oft 'Asas' ausgesprochen), möglicherweise auch 'Asia-Sessionen'. Bitte verifizieren.",
+    "Bestehensgrenze (Prozent) der Modul-Prüfungen wird in keinem Transkript genannt — nur 15 Fragen (5/5/5) und Prüfungszähler.",
+    "Price-Action-Lektionszahl: Launch-Webinar nennt 52, ein anderes Ergebnis 78 (vermutlich verwechselt mit dem separaten PA-Modul in der BIAS Mastery). Exakte Zahl unklar.",
+    "CRV (Modul 7): im Webinar als eigenes Modul angekündigt, aber KEINE eigenständigen durchnummerierten CRV-Grundlagenlektionen in Travis gefunden — evtl. noch nicht produziert oder in Trade-Management-Lektionen verteilt.",
+    "BIAS-Charakteristiken #24, #25, #26, #32, #33: Existenz per Nummernlogik sicher, aber Namen trotz gezielter Suche NICHT verifizierbar. Ob es >#34 gibt, ist offen ('fortlaufend ergänzt').",
+    "Die 8 Orderflow-Handelsansätze: Travis nennt nie alle 8 in EINER Liste mit genau dieser Zählung — Namens-Zuordnung plausibel, aber nicht 1:1 verbürgt.",
+    "Orderflow-Mastery-Reihenfolge widersprüchlich: 'NICHT zuerst, erst strukturierte Welt' vs. 'Orderflow Mastery als ersten Step zum einmal Hören'. Standard bleibt: strukturierte Welt zuerst.",
+    "Mastermind: '>120 Research-Aufgaben' und '24h/<5h Antwortgarantie' nur aus ask-Zusammenfassung, nicht durch wörtliches Transkript belegt.",
+    "Abgrenzung 'automatisiertes Mentoring' (Mastermind) vs. 'persönliche Betreuung' (Excellence) in Transkripten teils widersprüchlich.",
+    "Wochentage/Uhrzeiten der Live-Events im Fluss: FAQ Mittwoch↔Donnerstag (Kollision mit Psychologie-Webinar), ~19:00 vs. 20:00; SFA-Webinar teils Sonntag 18:00, einmal 'Samstag Mittag' erwähnt. Live-Trading-Slots variieren (Freitag, Vormittag 8:30-10:00, ~15:00 US-Open).",
+    "'BAS' (alte Welt) = 'Bias'? Travis interpretiert es so; Aussprache/Abkürzung vor Veröffentlichung verifizieren.",
+    "Alte-Welt-Modulreihenfolge nur teilweise belegt; Lektionszahlen schwanken (447/450/480/~500 — vermutlich Wachstum über die Zeit). 15.-Sept.-Update: '~300 Lektionen' vs. '5 Module' (wahrscheinlich 5 Module mit zusammen ~300 Lektionen).",
+    "Verhältnis 'BIAS Research Webinar' vs. 'Spielfeldanalyse-Webinar' vs. 'Weekly Recap': überlappen sich am Sonntag (teils dasselbe Event + schriftlicher Report) — Begriffe konsolidieren.",
+    "Konkrete Titel der '5 empfohlenen Einstiegs-Tutorials' und vollständige 140+-Tutorial-Liste nicht abrufbar (viele Segmente ohne video_name)."
+  ]
+}

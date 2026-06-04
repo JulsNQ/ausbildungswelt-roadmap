@@ -1,0 +1,200 @@
+{
+  "diag": {
+    "rootChildren": 1,
+    "rootHtmlLen": 78451,
+    "bodyScrollH": 1000,
+    "bodyScrollW": 1600,
+    "svgCount": 22,
+    "svgs": [
+      {
+        "viewBox": "0 0 24 24",
+        "wAttr": "24",
+        "hAttr": "24",
+        "rectW": 14,
+        "rectH": 14,
+        "styleMinW": ""
+      },
+      {
+        "viewBox": "0 0 24 24",
+        "wAttr": "24",
+        "hAttr": "24",
+        "rectW": 20,
+        "rectH": 20,
+        "styleMinW": ""
+      },
+      {
+        "viewBox": "0 0 24 24",
+        "wAttr": "24",
+        "hAttr": "24",
+        "rectW": 20,
+        "rectH": 20,
+        "styleMinW": ""
+      },
+      {
+        "viewBox": "0 0 24 24",
+        "wAttr": "24",
+        "hAttr": "24",
+        "rectW": 16,
+        "rectH": 16,
+        "styleMinW": ""
+      },
+      {
+        "viewBox": "0 0 24 24",
+        "wAttr": "24",
+        "hAttr": "24",
+        "rectW": 16,
+        "rectH": 16,
+        "styleMinW": ""
+      },
+      {
+        "viewBox": "0 0 24 24",
+        "wAttr": "24",
+        "hAttr": "24",
+        "rectW": 16,
+        "rectH": 16,
+        "styleMinW": ""
+      },
+      {
+        "viewBox": "0 0 1495 4210",
+        "wAttr": null,
+        "hAttr": null,
+        "rectW": 1230,
+        "rectH": 640,
+        "styleMinW": ""
+      },
+      {
+        "viewBox": "0 0 24 24",
+        "wAttr": "14",
+        "hAttr": "14",
+        "rectW": 1,
+        "rectH": 1,
+        "styleMinW": ""
+      },
+      {
+        "viewBox": "0 0 24 24",
+        "wAttr": "14",
+        "hAttr": "14",
+        "rectW": 1,
+        "rectH": 1,
+        "styleMinW": ""
+      },
+      {
+        "viewBox": "0 0 24 24",
+        "wAttr": "14",
+        "hAttr": "14",
+        "rectW": 1,
+        "rectH": 1,
+        "styleMinW": ""
+      },
+      {
+        "viewBox": "0 0 24 24",
+        "wAttr": "14",
+        "hAttr": "14",
+        "rectW": 1,
+        "rectH": 1,
+        "styleMinW": ""
+      },
+      {
+        "viewBox": "0 0 24 24",
+        "wAttr": "14",
+        "hAttr": "14",
+        "rectW": 1,
+        "rectH": 1,
+        "styleMinW": ""
+      },
+      {
+        "viewBox": "0 0 24 24",
+        "wAttr": "14",
+        "hAttr": "14",
+        "rectW": 1,
+        "rectH": 1,
+        "styleMinW": ""
+      },
+      {
+        "viewBox": "0 0 24 24",
+        "wAttr": "14",
+        "hAttr": "14",
+        "rectW": 1,
+        "rectH": 1,
+        "styleMinW": ""
+      },
+      {
+        "viewBox": "0 0 24 24",
+        "wAttr": "14",
+        "hAttr": "14",
+        "rectW": 1,
+        "rectH": 1,
+        "styleMinW": ""
+      },
+      {
+        "viewBox": "0 0 24 24",
+        "wAttr": "14",
+        "hAttr": "14",
+        "rectW": 1,
+        "rectH": 1,
+        "styleMinW": ""
+      },
+      {
+        "viewBox": "0 0 24 24",
+        "wAttr": "14",
+        "hAttr": "14",
+        "rectW": 1,
+        "rectH": 1,
+        "styleMinW": ""
+      },
+      {
+        "viewBox": "0 0 24 24",
+        "wAttr": "14",
+        "hAttr": "14",
+        "rectW": 1,
+        "rectH": 1,
+        "styleMinW": ""
+      },
+      {
+        "viewBox": "0 0 24 24",
+        "wAttr": "14",
+        "hAttr": "14",
+        "rectW": 1,
+        "rectH": 1,
+        "styleMinW": ""
+      },
+      {
+        "viewBox": "0 0 24 24",
+        "wAttr": "14",
+        "hAttr": "14",
+        "rectW": 1,
+        "rectH": 1,
+        "styleMinW": ""
+      },
+      {
+        "viewBox": "0 0 24 24",
+        "wAttr": "14",
+        "hAttr": "14",
+        "rectW": 1,
+        "rectH": 1,
+        "styleMinW": ""
+      },
+      {
+        "viewBox": "0 0 24 24",
+        "wAttr": "14",
+        "hAttr": "14",
+        "rectW": 1,
+        "rectH": 1,
+        "styleMinW": ""
+      }
+    ],
+    "nanAttrs": 0,
+    "nanSamples": [],
+    "circles": 48,
+    "paths": 95,
+    "texts": 150
+  },
+  "errors": [],
+  "failed": [],
+  "logs": [
+    "[debug] [vite] connecting...",
+    "[info] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold",
+    "[debug] [vite] connected.",
+    "[error] Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ]
+}

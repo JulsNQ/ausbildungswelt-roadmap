@@ -1,0 +1,1772 @@
+[
+  {
+    "label": "Onboarding",
+    "purpose": "Dich in der Ausbildungsplattform und Community orientieren, damit du weißt, wo du was findest und wer dein Ansprechpartner ist.",
+    "outcome": "Du kennst Team, Discord-Community, Mentoring/Mastermind und weißt, wie du strukturiert und konstant lernst.",
+    "how_to_start": "Allererstes Modul - einfach starten, kein Vorwissen nötig.",
+    "prerequisites": "Keine - das ist der absolute Einstieg, Pflicht für alle.",
+    "key_topics": [
+      "Team-Vorstellung",
+      "Aufbau der Plattform",
+      "Discord-Community",
+      "Mentoring & Mastermind",
+      "Support-System",
+      "Lernroutine: konstant dranbleiben"
+    ],
+    "recommended_tutorials": [
+      "ONBOARDING - EINFÜHRUNG",
+      "ONBOARDING - AUSBILDUNGEN"
+    ],
+    "timing_note": "Ganz am Anfang, vor allem anderen. Mit dieser Ausbildungswelt starten, nicht mit fortgeschrittenen Orderflow-Inhalten."
+  },
+  {
+    "label": "Charttechnisches Grundverständnis",
+    "purpose": "Verstehen, wie ein Chart aufgebaut ist und wie man die reine Kursbewegung über Kerzen liest.",
+    "outcome": "Du kannst einen Kerzenchart lesen: Open/High/Low/Close, bullische/bearische Kerzen, Körper und Dochte, Zeitbasierung.",
+    "how_to_start": "Direkt nach dem Onboarding; nebenbei einen nackten Kerzenchart ohne Indikatoren offen halten und mitvisualisieren.",
+    "prerequisites": "Onboarding abgeschlossen.",
+    "key_topics": [
+      "Was ist ein Chart",
+      "Aufbau einer Kerze (OHLC)",
+      "Bullish/Bearish Candles",
+      "Körper & Schatten/Dochte",
+      "zeitbasierte Charts (5M, Daily)",
+      "Bid/Ask & Volumen"
+    ],
+    "recommended_tutorials": [
+      "1. Aufbau einer Kerze",
+      "2.1 Die Phasen der Ausbildung - Die Charttechnik"
+    ],
+    "timing_note": "Gehört eng mit dem fundamentalen Grundverständnis zusammen - 'das eine funktioniert nicht ohne das andere'."
+  },
+  {
+    "label": "Fundamentales Grundverständnis",
+    "purpose": "Verstehen, was überhaupt gehandelt wird und wie die Märkte wirtschaftlich funktionieren.",
+    "outcome": "Du weißt, was Futures, Indizes (Nasdaq/S&P 500), Metalle und Rohstoffe sind, welche Rolle Broker spielen und wie Wirtschaftsdaten Volatilität erzeugen.",
+    "how_to_start": "Im Anschluss an die Charttechnik; die Theorie ist trocken, aber Pflichtfundament.",
+    "prerequisites": "Onboarding; idealerweise parallel zur Charttechnik.",
+    "key_topics": [
+      "Was sind Futures",
+      "Indizes (Nasdaq, S&P 500)",
+      "Metalle & Rohstoffe",
+      "Rolle von Brokern",
+      "Anlageklassen & Hedging",
+      "Wirtschaftsdaten & Volatilität"
+    ],
+    "recommended_tutorials": [
+      "Einleitung Grundlagen",
+      "1. Futures",
+      "Einleitung in das Modul Grundverständnis"
+    ],
+    "timing_note": "Bildet zusammen mit der Charttechnik das erste Fundament - beide ganz am Anfang."
+  },
+  {
+    "label": "Marktphasen und Marktzyklen",
+    "purpose": "Erkennen, in welcher Phase sich der Markt befindet (Trend vs. Range) und welchen Zyklus er durchläuft.",
+    "outcome": "Du unterscheidest Trend- von Rangephasen und liest den Zyklus Akkumulation → Manipulation → Distribution → Stabilisierung.",
+    "how_to_start": "Nach den Grundverständnis-Modulen; an echten Charts üben, die aktuelle Phase zu benennen.",
+    "prerequisites": "Charttechnisches und fundamentales Grundverständnis.",
+    "key_topics": [
+      "Trendphasen (Ungleichgewicht)",
+      "Rangephasen (Balance)",
+      "Akkumulation/Manipulation/Distribution",
+      "starke vs. schwache Trends",
+      "Kerzenkörper & Volumen als Hinweis",
+      "ca. 70% der Zeit Range"
+    ],
+    "recommended_tutorials": [
+      "001 – Einführung in Marktphasen und Marktzyklen",
+      "002 – Die unterschiedlichen Marktphasen"
+    ],
+    "timing_note": "Erstes Modul der Grundlagen-Analyse, baut direkt auf den Grundverständnis-Modulen auf."
+  },
+  {
+    "label": "Price Action",
+    "purpose": "Die reine Kursbewegung lesen lernen - wie Angebot und Nachfrage sichtbar werden.",
+    "outcome": "Du erkennst Marktstruktur, gute vs. schlechte Auktionen und leitest daraus Erwartungshaltung und Trendstärke ab.",
+    "how_to_start": "Nach den Marktphasen; das größte Grundlagen-Modul, daher in kurzen Lektionen über mehrere Tage.",
+    "prerequisites": "Marktphasen und Marktzyklen.",
+    "key_topics": [
+      "Struktur des Marktes",
+      "Charakteristik & Dynamik",
+      "Hochs/Tiefs richtig lesen",
+      "gute vs. schlechte Auktionen",
+      "Kontext & Erwartungshaltung",
+      "Price Action über alle Timeframes"
+    ],
+    "recommended_tutorials": [
+      "001 – Einführung in Marktstruktur und Preisbewegung",
+      "2. Trendmarkt, Price Action"
+    ],
+    "timing_note": "Kernmodul (umfangreich) - ohne solide Price Action funktionieren Kontext und Bias später nicht."
+  },
+  {
+    "label": "Volumen",
+    "purpose": "Volumen als Fußabdruck der großen Marktteilnehmer verstehen und für die Analyse nutzen.",
+    "outcome": "Du liest Volumenprofil, VPOC, Value Area und Volumenbergkanten und unterscheidest nachhaltige von nicht nachhaltigen Bewegungen.",
+    "how_to_start": "Nach der Price Action; Volumenprofil in den Chart legen und High-/Low-Volume-Bereiche markieren.",
+    "prerequisites": "Price Action.",
+    "key_topics": [
+      "Was ist Volumen",
+      "Volumenprofil (preisbasiert)",
+      "VPOC",
+      "Value Area (VAH/VAL)",
+      "High vs. Low Volume",
+      "Volumenbergkanten & Absorption"
+    ],
+    "recommended_tutorials": [
+      "001.1 – Was ist Volumen",
+      "010 – Das Prinzip der Volumenanalyse",
+      "001.3 – Warum ist Volumen so wichtig"
+    ],
+    "timing_note": "Volumen ergänzt Price Action - ersetzt sie nicht, sondern bestätigt sie."
+  },
+  {
+    "label": "Timeframes",
+    "purpose": "Verstehen, welche Zeiteinheiten es gibt und wie man sie in einer Top-Down-Analyse kombiniert.",
+    "outcome": "Du machst Multi-Timeframe-Analyse: höhere TF (Daily/4H) für die Richtung, kleinere TF (5M/1M) für den Einstieg.",
+    "how_to_start": "Kurzes Modul nach Volumen; an einem Markt vom Daily herunter bis zum Entry-Chart durchgehen.",
+    "prerequisites": "Price Action und Volumen.",
+    "key_topics": [
+      "verfügbare Timeframes",
+      "Top-Down/Multi-Timeframe-Analyse",
+      "höherer TF = stärker",
+      "Bias auf höherem TF",
+      "Entry auf kleinem TF",
+      "Puzzlestücke zusammenfügen"
+    ],
+    "recommended_tutorials": [
+      "001 – Einführung in Timeframes",
+      "4. Timeframes und Tradingstile"
+    ],
+    "timing_note": "Kurzes Modul (6 Lektionen), verbindet die vorherigen Analyse-Bausteine."
+  },
+  {
+    "label": "Fundamentale Ereignisse",
+    "purpose": "News und Wirtschaftsdaten einordnen, um nicht überrascht zu werden - nicht um auf News zu traden.",
+    "outcome": "Du kennst CPI, NFP, FOMC & Co., ihre Stärke-Stufen und passt Risiko und Erwartung rund um News an.",
+    "how_to_start": "Nach den Timeframes; Wirtschaftskalender (z.B. investing.com) öffnen und Termine der Woche markieren.",
+    "prerequisites": "Grundlagen-Analyse-Module bis Timeframes.",
+    "key_topics": [
+      "fundamentale Ereignisse erkennen",
+      "CPI/NFP/FOMC/PPI",
+      "Markt vor/während/nach News",
+      "Stärke-Stufen (1-3 Sterne)",
+      "Risikomanagement um News",
+      "Wirtschaftskalender nutzen"
+    ],
+    "recommended_tutorials": [
+      "001 – Einführung – Fundamentale Ereignisse",
+      "002 Fundamentale Ereignisse - Wie beeinflussen sie den Markt"
+    ],
+    "timing_note": "Du bist kein News-Trader - Ziel ist Vorbereitung, nicht das Handeln der News selbst."
+  },
+  {
+    "label": "Average True Range",
+    "purpose": "Die durchschnittliche Tagesbewegung (Volatilität) eines Marktes messen und als Referenz nutzen.",
+    "outcome": "Du berechnest die ATR (z.B. 3-Tages-Schnitt), erkennst Erschöpfungszonen und setzt realistische Stops und Ziele.",
+    "how_to_start": "Nach den fundamentalen Ereignissen; ATR für deinen Markt berechnen und mit der gelaufenen Tagesstrecke abgleichen.",
+    "prerequisites": "Grundlagen-Analyse bis Timeframes.",
+    "key_topics": [
+      "Was ist die ATR",
+      "Volatilität, nicht Richtung",
+      "3-Tages-Berechnung in Ticks",
+      "ca. 60% der ATR als sicheres Maß",
+      "Erschöpfung/Korrekturwahrscheinlichkeit",
+      "Inside/Outside Days"
+    ],
+    "recommended_tutorials": [
+      "001 – Average True Range",
+      "002 – ATR – Nutzen",
+      "005 – ATR – Erwartungshaltung"
+    ],
+    "timing_note": "Wird oft zusammen mit Tagesrange/Volatilität betrachtet und mit Bias kombiniert."
+  },
+  {
+    "label": "Handelssessions",
+    "purpose": "Verstehen, wann welche Session aktiv ist und wie sie den Markt und das Timing prägen.",
+    "outcome": "Du ordnest Asia-, EU/London- und US-Session ein und weißt, wann Liquidität und Volatilität am höchsten sind.",
+    "how_to_start": "Nach der ATR; die Session-Zeiten (deutsche Zeit) im Chart markieren und das Verhalten je Session beobachten.",
+    "prerequisites": "Grundlagen-Analyse bis ATR.",
+    "key_topics": [
+      "Asia-Session (ruhig, baut Struktur)",
+      "EU/London (Weckruf, Tendenz)",
+      "US/Cash Open (höchste Volatilität)",
+      "Killzones & Öffnungszeiten",
+      "Session-Übergänge für Timing",
+      "session-angepasstes Risiko"
+    ],
+    "recommended_tutorials": [
+      "001 – Einführung in die Handelssession",
+      "003 – Welche gibt es",
+      "005 – Asia Session"
+    ],
+    "timing_note": "Merksatz: Asia baut die Struktur, EU bestimmt die Tendenz, US macht die endgültige Bewegung."
+  },
+  {
+    "label": "Kontext Bestimmung",
+    "purpose": "Alle Analyse-Bausteine zu einem logischen Gesamtbild zusammenführen - dem Kompass für jede Entscheidung.",
+    "outcome": "Du bestimmst den übergeordneten Kontext aus Struktur, Volumen, Liquidität, Sessions, ATR und News und leitest Erwartungshaltung & sinnvolle Setups ab.",
+    "how_to_start": "Nach den Sessions; im Daily/4H das Big Picture lesen und herunterbrechen auf die aktuelle Lage.",
+    "prerequisites": "Alle vorherigen Grundlagen-Analyse-Module.",
+    "key_topics": [
+      "Markt logisch einordnen",
+      "Big-Picture-Analyse (Daily/4H)",
+      "Trend- vs. Rangephase",
+      "Volumen & Liquidität",
+      "Tageszustand/ATR & Sessions",
+      "Kontext für Stop/Take-Profit"
+    ],
+    "recommended_tutorials": [
+      "001 Kontextbestimmung",
+      "007 – Kontextbestimmung – Schluss"
+    ],
+    "timing_note": "Kurzes, aber zentrales Synthese-Modul - 'je klarer der Kontext, desto besser die Entscheidungen'."
+  },
+  {
+    "label": "Unterschied zwischen SFA & BIAS",
+    "purpose": "Klären, wie sich Spielfeldanalyse (wo wir spielen) und Bias (wie wir spielen) unterscheiden und ergänzen.",
+    "outcome": "Du weißt, dass die SFA den Wochenrahmen liefert und die Bias den täglichen Plan präzisiert - und in welcher Reihenfolge du sie lernst.",
+    "how_to_start": "Kurzes Einzel-Lektions-Modul; einfach anschauen, bevor du in Spielfeldanalyse bzw. den Bias-Weg gehst.",
+    "prerequisites": "Kontext Bestimmung.",
+    "key_topics": [
+      "SFA = Wochenausblick/grober Rahmen",
+      "Bias = täglicher Handelsplan",
+      "größere vs. kleinere Zonen",
+      "SFA sonntags, Bias täglich",
+      "Bias allein bereits profitabel",
+      "Reihenfolge: erst Bias, dann SFA"
+    ],
+    "recommended_tutorials": [
+      "001 – Unterschied zwischen SFA und Bias"
+    ],
+    "timing_note": "Sehr kurz (1 Lektion); Empfehlung: zuerst Bias fokussieren, SFA nach ersten Erfolgen (2-3 Payouts)."
+  },
+  {
+    "label": "Spielfeldanalyse",
+    "purpose": "Den wöchentlichen Marktrahmen erstellen - wie eine Karte, die Orientierung vor dem Handeln gibt.",
+    "outcome": "Du erstellst sonntags einen Wochenausblick mit Marktphase, Volumenzonen und mehreren Szenarien (inkl. Favorit).",
+    "how_to_start": "Nach dem SFA-vs-Bias-Modul; jeden Sonntag die übergeordnete Marktphase und Volumenanomalien einzeichnen.",
+    "prerequisites": "Volumen, Marktphasen, Kontext und das SFA/Bias-Abgrenzungsmodul.",
+    "key_topics": [
+      "Spielfeld als Karte/Orientierung",
+      "Wochenausblick am Sonntag",
+      "übergeordnete Marktphase",
+      "Volumenprofil-Anomalien & Bergkanten",
+      "akzeptierte vs. abgelehnte Zonen",
+      "mehrere Szenarien + Favorit"
+    ],
+    "recommended_tutorials": [
+      "009 – Bedeutung für Bias & Spielfeldanalyse"
+    ],
+    "timing_note": "Umfangreiches Modul (49 Lektionen); wird wöchentlich (sonntags) angewendet, nicht täglich."
+  },
+  {
+    "label": "Technische Basis",
+    "purpose": "Das technische Grund-Setup für Trading aufsetzen (Hardware, Software-Anforderungen, Einrichtung).",
+    "outcome": "Du kennst die Mindestanforderungen und richtest dein System passend zu deinem Weg (Bias vs. Orderflow) ein.",
+    "how_to_start": "Parallel zur Spielfeldanalyse; mit dem starten, was dein gewählter Weg tatsächlich braucht.",
+    "prerequisites": "Grundverständnis-Module; Entscheidung für deinen Weg hilfreich.",
+    "key_topics": [
+      "technische Mindestanforderungen",
+      "Hardware (RAM, GPU, Budget-PC)",
+      "Internet/Leitung",
+      "TradingView vs. Orderflow-Plattformen",
+      "Setup-Einrichtung",
+      "benötigte Timeframes"
+    ],
+    "recommended_tutorials": [
+      "Einleitung Technik",
+      "006 Was benötigt man technisch für die Bias",
+      "Technische Mindestanforderung"
+    ],
+    "timing_note": "Praktisches Setup-Modul - so weit aufsetzen, wie es dein aktueller Lernstand verlangt."
+  },
+  {
+    "label": "Datenfeed",
+    "purpose": "Verstehen, warum man Echtzeit-Marktdaten braucht und welchen Datenfeed man wählt.",
+    "outcome": "Du weißt, welchen Feed (z.B. Rithmic vs. CQG) du für Charting bzw. Orderflow/Footprint brauchst und wie du ihn beziehst.",
+    "how_to_start": "Zusammen mit der technischen Basis; Datenfeed am besten direkt über den Broker einrichten.",
+    "prerequisites": "Technische Basis; Klarheit über den eigenen Weg (Charting vs. Orderflow).",
+    "key_topics": [
+      "Was ist ein Datenfeed",
+      "Echtzeit- & Level-2-Daten (CME)",
+      "Rithmic vs. CQG",
+      "Feed für Footprint/Orderflow",
+      "Gebühren pro Ausführung",
+      "Bezug über Broker (z.B. AMP)"
+    ],
+    "recommended_tutorials": [
+      "5. Die Datenfeed Auswahl"
+    ],
+    "timing_note": "Für reines Bias/Charting reicht weniger; voller Level-2-Feed erst nötig, wenn Orderflow/Footprint ansteht."
+  },
+  {
+    "label": "Plattformen",
+    "purpose": "Die passende Trading- und Charting-Plattform auswählen und bedienen lernen.",
+    "outcome": "Du startest mit TradingView für die Basis und kennst ATAS/Bookmap als fortgeschrittene Orderflow-Plattformen.",
+    "how_to_start": "Mit TradingView beginnen, weil es am einfachsten zu bedienen ist; Orderflow-Plattformen erst später.",
+    "prerequisites": "Technische Basis und Datenfeed.",
+    "key_topics": [
+      "TradingView (Einsteiger)",
+      "Shortcuts & Zeichentools",
+      "ATAS & Bookmap (fortgeschritten)",
+      "Plattform-Anforderungen",
+      "Bookmap optional für Bias",
+      "Plattform passend zum Weg"
+    ],
+    "recommended_tutorials": [
+      "Einleitung Technik",
+      "006 Was benötigt man technisch für die Bias"
+    ],
+    "timing_note": "Klare Empfehlung: mit TradingView starten, fortgeschrittene Plattformen erst beim Orderflow."
+  },
+  {
+    "label": "Einführung Research",
+    "purpose": "Verstehen, was Research im Trading ist und warum es dich sicherer und emotionsloser macht.",
+    "outcome": "Du kennst den Unterschied zwischen Research (Ideen entwickeln) und Backtesting (Ideen validieren) und weißt, wie du systematisch arbeitest.",
+    "how_to_start": "Ganz am Ende der Ausbildung, wenn alle Inhalte sitzen; mit sauberem Trading-Journal als Basis starten.",
+    "prerequisites": "Komplettes Fundament und der gewählte Weg (Scalping/Intraday/Bias) abgeschlossen.",
+    "key_topics": [
+      "Was ist Research",
+      "Research vs. Backtesting",
+      "Trading-Journal pflegen",
+      "Marktdynamiken verinnerlichen",
+      "ehrliche, realistische Szenarien",
+      "fortlaufender Prozess"
+    ],
+    "recommended_tutorials": [
+      "2.5 Die Phasen der Ausbildung - Die Festigung - Phasen & Research"
+    ],
+    "timing_note": "Finale Phase, ganz am Ende - die gemeinsame Researchwelt für alle Wege."
+  },
+  {
+    "label": "Research Orderflow",
+    "purpose": "Die eigene Orderflow-Wahrnehmung durch systematische Beobachtung schärfen.",
+    "outcome": "Du sammelst und kategorisierst Orderflow-Beobachtungen, um Muster in Bewegungen und Konsolidierungen sicher zu erkennen.",
+    "how_to_start": "In der Finalphase; einen eigenen Research-Ordner anlegen und täglich auffällige Orderflow-Verläufe festhalten.",
+    "prerequisites": "Orderflow-Grundlagen aus dem jeweiligen Weg.",
+    "key_topics": [
+      "organisierte Datensammlung",
+      "tägliche Marktanalyse",
+      "Cluster & Anomalien",
+      "Liquiditätslevel",
+      "Velocity-Muster",
+      "Gesamtpaket statt Einzelzahlen"
+    ],
+    "recommended_tutorials": [],
+    "timing_note": "Teil der Researchwelt ganz am Ende; aufbauend auf den Orderflow-Modulen."
+  },
+  {
+    "label": "Research im FPC",
+    "purpose": "Footprint-Chart-Muster gezielt erforschen, um tief in einzelne Kerzen hineinzusehen.",
+    "outcome": "Du analysierst Imbalances, finished/unfinished Auctions und Bid/Ask-Verhältnisse und legst eine eigene FPC-Research-Bibliothek an.",
+    "how_to_start": "In der Finalphase; mehrere Handelstage in den Footprint laden und markante Tage detailliert auswerten.",
+    "prerequisites": "Footprint-Grundlagen (FPC) und Research Orderflow.",
+    "key_topics": [
+      "Research-Ordner für FPC",
+      "in Kerzen hineinzoomen",
+      "Imbalances & Stacked Imbalances",
+      "finished/unfinished Auctions",
+      "Bid/Ask-Volumenverhältnis",
+      "Volumenkompression"
+    ],
+    "recommended_tutorials": [
+      "13.4 Der Footprintchart - Die Einleitung Processing"
+    ],
+    "timing_note": "Finalphase; der Footprint wird von unten links nach oben rechts gelesen."
+  },
+  {
+    "label": "Research der Struktur",
+    "purpose": "Marktstruktur über historische Daten testen, um die Logik dahinter zu festigen.",
+    "outcome": "Du erkennst, wie Strukturpunkte und Phasen sich verhalten, und verkürzt den Weg zwischen Sehen und Umsetzen.",
+    "how_to_start": "In der Finalphase; per Replay-Trading (z.B. TradingView) Support/Widerstand und Absorptionen durchgehen.",
+    "prerequisites": "Price Action, Volumen, Kontext.",
+    "key_topics": [
+      "Strukturpunkte testen",
+      "Replay-Trading",
+      "Support/Widerstand",
+      "Absorption an Bergkanten",
+      "Phasen-Spezifität",
+      "intuitives Erkennen"
+    ],
+    "recommended_tutorials": [
+      "2.5 Die Phasen der Ausbildung - Die Festigung - Phasen & Research"
+    ],
+    "timing_note": "Finalphase; kontinuierlicher, mehrmonatiger Prozess."
+  },
+  {
+    "label": "Research der Handelsansätze",
+    "purpose": "Die eigenen Setups über verschiedene Marktphasen hinweg validieren.",
+    "outcome": "Du testest Setups umfassend, erkennst, in welchen Phasen sie funktionieren, und verwirfst, was nicht trägt.",
+    "how_to_start": "In der Finalphase; Ziel des Setups definieren (Scalping/Intraday/Swing) und über viele Tage durchtesten.",
+    "prerequisites": "Handelsansätze/Setups aus dem gewählten Weg.",
+    "key_topics": [
+      "Zieldefinition des Setups",
+      "umfangreiches Testen",
+      "Marktphasen-Spezifität",
+      "Regelwerk entwickeln",
+      "realistische Erwartung (vieles scheitert)",
+      "längster Teil der Setup-Erstellung"
+    ],
+    "recommended_tutorials": [
+      "Entwicklung Tradingsetup",
+      "2.5 Die Phasen der Ausbildung - Die Festigung"
+    ],
+    "timing_note": "Finalphase; rechne damit, dass viele Setups nicht oder nur in bestimmten Phasen funktionieren."
+  },
+  {
+    "label": "Research des Managements",
+    "purpose": "Das eigene Trademanagement (Stops, Ziele, Position) datenbasiert überprüfen und verbessern.",
+    "outcome": "Du validierst dein Management über Statistik und Replay und passt es an die Marktlogik an.",
+    "how_to_start": "In der Finalphase; an historischen Trades durchspielen, wie unterschiedliches Management das Ergebnis verändert hätte.",
+    "prerequisites": "Management-Module des gewählten Weges; ATR-Verständnis.",
+    "key_topics": [
+      "Management statistisch testen",
+      "Stop-Loss-Logik",
+      "Take-Profit-Strecken",
+      "Replay-Auswertung",
+      "Anpassung an Marktphase",
+      "mind. 30 Min. tägliche Festigung"
+    ],
+    "recommended_tutorials": [
+      "2.5 Die Phasen der Ausbildung - Die Festigung - Phasen & Research"
+    ],
+    "timing_note": "Finalphase; tägliche, kontinuierliche Festigung ist entscheidend."
+  },
+  {
+    "label": "Research der Bias",
+    "purpose": "Die eigene Bias-Treffsicherheit durch systematisches Research erhöhen.",
+    "outcome": "Du erstellst replizierbare Bias-Analysen und beantwortest konsistent die Kernfragen zu Herkunft, Phase und Position des Marktes.",
+    "how_to_start": "In der Finalphase; täglich eine vollständige Bias-Analyse erstellen und gegen das tatsächliche Ergebnis prüfen.",
+    "prerequisites": "Bias-Grundlagen; Volumen, Struktur, Kontext.",
+    "key_topics": [
+      "Bias-Treffsicherheit erforschen",
+      "Volumenverlagerung & Cashflow",
+      "Marktstruktur & Kontext",
+      "die 4 Kernfragen",
+      "replizierbare Analysen",
+      "Bias mit Setups kombinieren"
+    ],
+    "recommended_tutorials": [
+      "002 Einführung in die Bias - Was ist die Bias"
+    ],
+    "timing_note": "Finalphase; 'die Bias ist umso klarer, je mehr du researchst'."
+  },
+  {
+    "label": "Zusatzmodul – Erweiterte Inhalte",
+    "purpose": "Vertiefende Zusatzinhalte und Spezialthemen, die über den Kern-Research hinausgehen.",
+    "outcome": "Du ergänzt dein Wissen um erweiterte Themen und schließt verbleibende Lücken vor dem Abschluss.",
+    "how_to_start": "Am Ende der Researchwelt; gezielt die Themen vertiefen, die für deinen Weg relevant sind.",
+    "prerequisites": "Die vorherigen Research-Module.",
+    "key_topics": [
+      "erweiterte/vertiefende Inhalte",
+      "Spezialthemen",
+      "Lückenschluss",
+      "individuelle Vertiefung"
+    ],
+    "recommended_tutorials": [],
+    "timing_note": "Optionales/ergänzendes Modul in der finalen Phase, kurz vor dem Abschluss."
+  },
+  {
+    "label": "Abschluss – Meine Worte an dich",
+    "purpose": "Persönliche Abschlussworte als Motivation und Orientierung für den weiteren Weg.",
+    "outcome": "Du gehst mit klarer Haltung in die eigenständige Umsetzung: kontinuierlich dranbleiben, Research nie aufhören.",
+    "how_to_start": "Ganz am Ende der Researchwelt anschauen, bevor du in die volle Eigenständigkeit gehst.",
+    "prerequisites": "Alle Research-Module.",
+    "key_topics": [
+      "persönliche Abschlussworte",
+      "Motivation & Haltung",
+      "Eigenständigkeit",
+      "kontinuierliches Research",
+      "Disziplin & Durchhaltevermögen"
+    ],
+    "recommended_tutorials": [],
+    "timing_note": "Vorletztes Modul der Finalphase - emotionaler Abschluss vor dem finalen Abschluss."
+  },
+  {
+    "label": "Finaler Abschluss der Ausbildung",
+    "purpose": "Der formale Abschluss der gesamten Ausbildung und Übergang in die eigenständige Trading-Praxis.",
+    "outcome": "Du hast alle Welten durchlaufen und bist bereit, eigenständig und diszipliniert mit deiner Edge zu traden.",
+    "how_to_start": "Als allerletztes Modul, nachdem alle vorherigen Inhalte und das Research abgeschlossen sind.",
+    "prerequisites": "Komplette Ausbildung inkl. Fundament, gewähltem Weg und Researchwelt.",
+    "key_topics": [
+      "formaler Abschluss",
+      "Zusammenführung aller Welten",
+      "Übergang in die Praxis",
+      "eigenständiges Trading",
+      "langfristige Disziplin"
+    ],
+    "recommended_tutorials": [],
+    "timing_note": "Das allerletzte Modul der gesamten Ausbildung - der gemeinsame Endpunkt aller Wege."
+  },
+  {
+    "label": "Trademanagement",
+    "purpose": "Lernen, wie man einen laufenden Trade fuehrt und kontrolliert - vom Einstieg bis zum Ausstieg. Trademanagement ist einer der entscheidenden Kernfaktoren fuer profitables Trading.",
+    "outcome": "Du kannst zwischen passivem Management (Fill or Kill) und aktivem Management unterscheiden und Stops nachziehen sowie Teilgewinne sinnvoll mitnehmen.",
+    "how_to_start": "Direkt nach dem gemeinsamen Fundament starten - es bildet die Vorbereitung fuer die gesamte Scalping-Welt.",
+    "prerequisites": "Abschluss des Gemeinsamen Fundaments (Price Action, Volumen, Marktphasen).",
+    "key_topics": [
+      "Passives Management (Fill or Kill)",
+      "Aktives Management",
+      "Stops nachziehen",
+      "Teilgewinnmitnahmen",
+      "Take-Profit-Ziele vordefinieren",
+      "Anpassung an Marktphase"
+    ],
+    "recommended_tutorials": [
+      "Einfuehrung Trademanagement",
+      "Aktives vs. passives Management"
+    ],
+    "timing_note": "Erstes Kapitel der Scalping-Welt - vor dem Orderflow durcharbeiten."
+  },
+  {
+    "label": "Risikomanagement",
+    "purpose": "Das Risiko pro Trade und pro Session so steuern, dass ein einzelner Trade oder eine Pechstraehne nie das Konto zerstoert.",
+    "outcome": "Du kannst Verlustlimits festlegen und so handeln, dass auch nach mehreren Fehltrades dein Konto intakt bleibt.",
+    "how_to_start": "Nach dem Trademanagement-Modul durcharbeiten.",
+    "prerequisites": "Modul Trademanagement.",
+    "key_topics": [
+      "Unterschied Money Management vs. Risikomanagement",
+      "Risiko pro Trade",
+      "Tages- und Wochenverlustlimits",
+      "Kontogroesse",
+      "Umgang mit unvorhersehbaren News-Bewegungen"
+    ],
+    "recommended_tutorials": [
+      "Money Management vs. Risikomanagement",
+      "Verlustlimits definieren"
+    ],
+    "timing_note": "Direkt nach Trademanagement, da beide eng zusammengehoeren."
+  },
+  {
+    "label": "Intraday Management",
+    "purpose": "Das Management speziell fuer laengere Intraday-Trades verstehen, bei denen Positionen ueber Stunden gehalten werden.",
+    "outcome": "Du kannst einen Intraday-Trade ueber den Tag begleiten und das Management an Marktphasen anpassen.",
+    "how_to_start": "Nach Risikomanagement; baut auf den allgemeinen Management-Prinzipien auf.",
+    "prerequisites": "Module Trademanagement und Risikomanagement.",
+    "key_topics": [
+      "Halten ueber Stunden",
+      "Anpassung an Marktphasen",
+      "Imbalance-Phasen",
+      "Stop-Anpassung im Trade",
+      "Teilverkaeufe ueber den Tag"
+    ],
+    "recommended_tutorials": [
+      "Intraday-Management Grundlagen"
+    ],
+    "timing_note": "Teil des Vorbereitungs-Kapitels Management."
+  },
+  {
+    "label": "Scalping Management",
+    "purpose": "Die Besonderheiten des Managements beim Scalping verstehen - kleine Stops, hoehere Positionsgroesse und schnelle Entscheidungen.",
+    "outcome": "Du kannst Scalping-Trades mit kleinen CRVs ueber Trefferquote und Profit Factor managen und erkennst, wann ein Scalp zum Intraday-Trade wird.",
+    "how_to_start": "Nach dem Intraday-Management als Abschluss des Management-Kapitels.",
+    "prerequisites": "Vorherige Management-Module.",
+    "key_topics": [
+      "Niedrigere CRVs akzeptieren",
+      "Kleinere Stops, hoehere Groesse",
+      "Trefferquote & Profit Factor",
+      "Mehrere kleine Gewinnmitnahmen",
+      "Max. 5-6 Trades pro Tag",
+      "Scalp wird zu Intraday"
+    ],
+    "recommended_tutorials": [
+      "Scalping-Management Besonderheiten"
+    ],
+    "timing_note": "Letztes Modul der Management-Vorbereitung."
+  },
+  {
+    "label": "FPC Grundlagen",
+    "purpose": "Einstieg in den Footprint Chart (FPC) und das grundlegende Setup, bevor der eigentliche Orderflow gelesen wird.",
+    "outcome": "Du kennst Aufbau und Bestandteile des Footprint Charts und kannst die Darstellung lesen.",
+    "how_to_start": "Erstes Modul des Orderflow-Kapitels 'THE SECRET'.",
+    "prerequisites": "Management-Kapitel abgeschlossen.",
+    "key_topics": [
+      "Footprint Chart Aufbau",
+      "Bid-Ask-Volumen",
+      "Das grosse Ganze betrachten",
+      "Chart-Einstellungen",
+      "Lesbarkeit des FPC"
+    ],
+    "recommended_tutorials": [
+      "Einfuehrung Footprint Chart"
+    ],
+    "timing_note": "Auftakt des Orderflow-Kapitels - vor Delta und Setups."
+  },
+  {
+    "label": "Grundlagen vom Orderflow",
+    "purpose": "Verstehen, was Orderflow ist - der Kernpunkt des kurzfristigen Handelns, der zeigt, was in Echtzeit hinter den Kursen passiert.",
+    "outcome": "Du verstehst Kauf- und Verkaufsentscheidungen in Echtzeit und warum Orderflow als Kaan Aslans 'Secret' gilt.",
+    "how_to_start": "Direkt nach den FPC-Grundlagen.",
+    "prerequisites": "FPC Grundlagen.",
+    "key_topics": [
+      "Was hinter dem Markt passiert",
+      "Echtzeit-Kauf/Verkauf",
+      "Bestandteile des Orderflows",
+      "Market Maker & Liquiditaet",
+      "Orderflow als Puzzle"
+    ],
+    "recommended_tutorials": [
+      "Einfuehrung in den Orderflow"
+    ],
+    "timing_note": "Herzstueck des Kapitels 'THE SECRET - Der Orderflow'."
+  },
+  {
+    "label": "Algos",
+    "purpose": "Verstehen, wie algorithmische Marktteilnehmer (z.B. Mean-Reversion-Algos, Market Maker) den Orderflow beeinflussen.",
+    "outcome": "Du erkennst typisches Algo-Verhalten und kannst es im Orderflow einordnen.",
+    "how_to_start": "Nach den Orderflow-Grundlagen.",
+    "prerequisites": "Grundlagen vom Orderflow.",
+    "key_topics": [
+      "Mean-Reversion-Algorithmen",
+      "Algos in Trendbewegungen",
+      "Market Maker & Spread",
+      "Liquiditaetsbereitstellung",
+      "Algo-Verhalten erkennen"
+    ],
+    "recommended_tutorials": [
+      "Algos im Markt"
+    ],
+    "timing_note": "Teil des Orderflow-Kapitels."
+  },
+  {
+    "label": "Auktionsqualität / -geschwindigkeit",
+    "purpose": "Bewerten, wie gesund eine Preisbewegung ist (Qualitaet) und wie schnell Orders gehandelt werden (Geschwindigkeit/Velocity).",
+    "outcome": "Du kannst One-Way- von Two-Way-Auktionen unterscheiden und die Velocity fuer Ein-/Ausstieg und Positionsgroesse nutzen.",
+    "how_to_start": "Nach den Algos-Grundlagen.",
+    "prerequisites": "Grundlagen vom Orderflow.",
+    "key_topics": [
+      "One Way vs. Two Way Auction",
+      "Auktionsgeschwindigkeit (Velocity)",
+      "Gesunde vs. ungesunde Bewegung",
+      "Velocity im Kontext",
+      "Einfluss auf Positionsgroesse"
+    ],
+    "recommended_tutorials": [
+      "Auktionsgeschwindigkeit - Definition",
+      "Auktionsqualitaet - Anwendung in der Praxis"
+    ],
+    "timing_note": "Zentrales Orderflow-Konzept; mehrere Praxis-Videos."
+  },
+  {
+    "label": "FPC (Footprint Chart)",
+    "purpose": "Vertiefen, wie man das Bid-Ask-Volumen auf einzelnen Preisleveln liest und daraus Marktteilnehmer-Verhalten ableitet.",
+    "outcome": "Du kannst gehandeltes Volumen pro Kerze und Preis interpretieren und Absorptionen sowie Imbalances im FPC erkennen.",
+    "how_to_start": "Nach Auktionsqualitaet, baut auf FPC Grundlagen auf.",
+    "prerequisites": "FPC Grundlagen, Grundlagen vom Orderflow.",
+    "key_topics": [
+      "Bid-Ask-Volumen pro Level",
+      "Volumen pro Kerze",
+      "Absorptionen lesen",
+      "Imbalances im FPC",
+      "Das grosse Ganze"
+    ],
+    "recommended_tutorials": [
+      "Footprint Chart im Detail lesen"
+    ],
+    "timing_note": "Praxisteil des Orderflow-Kapitels."
+  },
+  {
+    "label": "Delta / Cum-Delta",
+    "purpose": "Verstehen, was Delta (Differenz aus Market-Kauf- und Verkaufsorders) und kumulatives Delta aussagen.",
+    "outcome": "Du kannst Delta-Werte berechnen, Divergenzen erkennen und passive Marktteilnehmer identifizieren.",
+    "how_to_start": "Nach dem FPC-Modul.",
+    "prerequisites": "FPC (Footprint Chart).",
+    "key_topics": [
+      "Delta-Definition",
+      "Nullpunkt als Schwelle",
+      "Kumulatives Delta (Cum-Delta)",
+      "Delta-Divergenzen",
+      "Passive Marktteilnehmer erkennen"
+    ],
+    "recommended_tutorials": [
+      "Delta - die Definition",
+      "Cum-Delta in der Praxis"
+    ],
+    "timing_note": "Folgt direkt auf das FPC-Modul."
+  },
+  {
+    "label": "Price Action (Orderflow)",
+    "purpose": "Price Action als Resultat des Orderflows lesen und damit die aktuelle Marktphase bestimmen.",
+    "outcome": "Du kannst Price Action ueber alle Zeiteinheiten bis zum Mikro-Kontext (Tick Charts, Bookmap) im Orderflow deuten.",
+    "how_to_start": "Nach dem Delta-Modul.",
+    "prerequisites": "Delta / Cum-Delta, FPC.",
+    "key_topics": [
+      "Price Action als Orderflow-Resultat",
+      "Marktphasen erkennen",
+      "Alle Zeiteinheiten",
+      "Mikro-Kontext (Tick/Bookmap)",
+      "Absorption am Higher Low",
+      "Trendumkehr-Signale"
+    ],
+    "recommended_tutorials": [
+      "Trendmarkt - Price Action",
+      "Price Action im Orderflow lesen"
+    ],
+    "timing_note": "Verbindet klassische Price Action mit dem Orderflow."
+  },
+  {
+    "label": "Liquidität (Spoofing/Flipping)",
+    "purpose": "Verstehen, wie Liquiditaet im Markt genutzt und manipuliert wird (Spoofing) und wie die Folgebewegung (Flipping) aussieht.",
+    "outcome": "Du erkennst Spoofing/Flipping und kannst Liquiditaet als Frontrun-Ziel oder Support/Resistance einordnen.",
+    "how_to_start": "Nach Price Action im Orderflow.",
+    "prerequisites": "Grundlagen vom Orderflow, Delta.",
+    "key_topics": [
+      "Liquiditaet als Frontrun-Ziel",
+      "Hit-and-Run / Imbalance-Start",
+      "Spoofing (verboten, aber taeglich)",
+      "Flipping als Folgebewegung",
+      "Support/Resistance aus Liquiditaet"
+    ],
+    "recommended_tutorials": [
+      "Spoofing & Flipping - die Definition"
+    ],
+    "timing_note": "Fortgeschrittenes Orderflow-Thema."
+  },
+  {
+    "label": "Korrelation",
+    "purpose": "Orderflow-Events aus einem Markt auf einen korrelierten Markt uebertragen (z.B. ES auf NASDAQ).",
+    "outcome": "Du kannst positive und negative Korrelationen nutzen, um zu beurteilen, wie sinnvoll der Orderflow in einem Markt ist.",
+    "how_to_start": "Nach dem Liquiditaets-Modul.",
+    "prerequisites": "Grundlagen vom Orderflow.",
+    "key_topics": [
+      "Events von Markt 1 auf Markt 2",
+      "ES & NASDAQ",
+      "Positive vs. negative Korrelation",
+      "ueber-/normalproportional",
+      "Korrelationssetup im Alltag"
+    ],
+    "recommended_tutorials": [
+      "Korrelationssetup - Die Einleitung"
+    ],
+    "timing_note": "Eigenstaendiges Setup-Thema im Orderflow-Kapitel."
+  },
+  {
+    "label": "Anomalien",
+    "purpose": "Abweichungen vom normalen Marktverhalten als Handelssignale erkennen.",
+    "outcome": "Du kannst Anomalien nutzen, um einen Trade zu managen, einzugehen oder zu beenden.",
+    "how_to_start": "Nach dem Korrelations-Modul.",
+    "prerequisites": "Solides Orderflow-Verstaendnis (Delta, Price Action).",
+    "key_topics": [
+      "Abweichung vom Normalverhalten",
+      "Anomalie als Signal",
+      "Trade-Management aus Anomalien",
+      "Ein-/Ausstieg aus Anomalien"
+    ],
+    "recommended_tutorials": [
+      "Anomalien im Orderflow"
+    ],
+    "timing_note": "Vertiefendes Orderflow-Thema."
+  },
+  {
+    "label": "Indikatoren",
+    "purpose": "Visuelle Hilfen kennenlernen, die den Orderflow und das Marktteilnehmerverhalten leichter erkennbar machen (z.B. VWAP, Volumen-Tools).",
+    "outcome": "Du kannst Orderflow-Indikatoren als Bestaetigung und in Kombi-Setups (z.B. mit VWAP) einsetzen.",
+    "how_to_start": "Nach den Kern-Orderflow-Modulen.",
+    "prerequisites": "Grundlagen vom Orderflow, FPC.",
+    "key_topics": [
+      "VWAP-Kombination",
+      "Volumendaten visualisieren",
+      "Heatmap-Analyse",
+      "Orderbuch-Analyse",
+      "Indikatoren als visuelle Hilfe"
+    ],
+    "recommended_tutorials": [
+      "Indikatoren im Orderflow-Handel"
+    ],
+    "timing_note": "Ergaenzt die Orderflow-Lesefaehigkeit."
+  },
+  {
+    "label": "Erweiterte Marktmechanismen",
+    "purpose": "Fortgeschrittene Mechanismen wie Absorptionen, Liquiditaetsanalyse, Heatmaps und Fair Value Gaps verstehen.",
+    "outcome": "Du kannst komplexe Orderflow-Situationen lesen und unsichtbare Liquiditaet sowie Absorptionen fuer Entscheidungen nutzen.",
+    "how_to_start": "Als Abschluss-Vertiefung des Orderflow-Kapitels.",
+    "prerequisites": "Alle vorherigen Orderflow-Module.",
+    "key_topics": [
+      "Absorptionen",
+      "Unsichtbare Liquiditaet",
+      "Delta-Analyse",
+      "Heatmap-Analyse",
+      "Fair Value Gaps als Einstieg",
+      "Trendumkehr-Wahrscheinlichkeit"
+    ],
+    "recommended_tutorials": [
+      "Erweiterte Marktmechanismen im Orderflow"
+    ],
+    "timing_note": "Letztes Modul des Orderflow-Kapitels."
+  },
+  {
+    "label": "Marktcharakteristiken und Logiken",
+    "purpose": "Eine tiefe Marktlogik aufbauen - verstehen, wer sich positioniert, wer verteidigt und was wirklich passiert.",
+    "outcome": "Du triffst Handelsentscheidungen nur bei eindeutigen Signalen, gestuetzt auf eine nachvollziehbare Marktlogik.",
+    "how_to_start": "Erstes Modul des Kapitels 'Fortgeschrittenes Fundament' nach dem Orderflow.",
+    "prerequisites": "Orderflow-Kapitel abgeschlossen.",
+    "key_topics": [
+      "Tiefe Marktlogik",
+      "Wer positioniert/verteidigt sich",
+      "Eindeutige Signale",
+      "Marktcharakteristiken",
+      "Logik vor Aktion"
+    ],
+    "recommended_tutorials": [
+      "Einfuehrung zum fortgeschrittenen Fundament"
+    ],
+    "timing_note": "Leitet das fortgeschrittene Fundament ein."
+  },
+  {
+    "label": "Die entscheidenden Kernfaktoren",
+    "purpose": "Die Kernfaktoren des Handels zusammenfuehren, die ueber Erfolg oder Misserfolg entscheiden (Logik, Velocity, Delta, Struktur, Volumen).",
+    "outcome": "Du kannst die Kernfaktoren als zusammenhaengendes Puzzle bewerten, statt isoliert auf einen Parameter zu setzen.",
+    "how_to_start": "Nach den Marktcharakteristiken.",
+    "prerequisites": "Marktcharakteristiken und Logiken, Orderflow-Wissen.",
+    "key_topics": [
+      "Velocity + Delta + Struktur + Volumen",
+      "Kernfaktoren als Puzzle",
+      "Nachvollziehbare Logik",
+      "Entscheidung bei eindeutigen Signalen"
+    ],
+    "recommended_tutorials": [
+      "FAQ: Die 4 Kernfaktoren meines Handels"
+    ],
+    "timing_note": "Bündelt das bisherige Wissen vor dem Setup-Modul."
+  },
+  {
+    "label": "Was ist ein Trading-Setup?",
+    "purpose": "Definieren, was ein Trading-Setup ist - ein Regelwerk aus mehreren Parametern fuer Handelsentscheidungen.",
+    "outcome": "Du verstehst, dass ein Setup Ein-/Ausstieg und Risiko ueber mehrere Parameter definiert und flexibel an Marktphasen anpassbar sein muss.",
+    "how_to_start": "Nach den Kernfaktoren.",
+    "prerequisites": "Die entscheidenden Kernfaktoren.",
+    "key_topics": [
+      "Regelwerk fuer Entscheidungen",
+      "Mehrere Parameter statt einer",
+      "Ein-/Ausstieg & Risiko definieren",
+      "Resonanz aller Entscheidungen",
+      "Flexibilitaet & Anpassung"
+    ],
+    "recommended_tutorials": [
+      "Was ist ein Tradingsetup",
+      "Entwicklung Tradingsetup"
+    ],
+    "timing_note": "Grundlagenmodul vor dem Orderflow Workshop."
+  },
+  {
+    "label": "Orderflow Workshop",
+    "purpose": "Das gesamte Orderflow-Wissen praktisch in einem Workshop anwenden und das Lesen von Price Action im Orderflow ueben.",
+    "outcome": "Du kannst die Feinheiten des Orderflow-Lesens praktisch umsetzen und das Gelernte am Markt anwenden.",
+    "how_to_start": "Als praktischer Abschluss des fortgeschrittenen Fundaments.",
+    "prerequisites": "Alle Orderflow- und Setup-Module.",
+    "key_topics": [
+      "Praktische Orderflow-Anwendung",
+      "Price Action im Orderflow",
+      "Live-Beispiele",
+      "Setup-Lesen in Echtzeit"
+    ],
+    "recommended_tutorials": [
+      "Footprint-Workshop",
+      "Orderflow Workshop Aufzeichnung"
+    ],
+    "timing_note": "Workshop-Format - oft als Aufzeichnung verfuegbar."
+  },
+  {
+    "label": "Handelsansätze – Scalping (10 Setups)",
+    "purpose": "Konkrete Scalping-Setups lernen, die miteinander kombinierbar sind, um die eigene Edge aufzubauen.",
+    "outcome": "Du kennst die Scalping-Setups (z.B. Absorption, Divergenz, TCK, Struktursystem, FVG, Delta Reload) und kannst sie kombinieren.",
+    "how_to_start": "Erstes Modul des Kapitels 'Findung der Edge'.",
+    "prerequisites": "Fortgeschrittenes Fundament abgeschlossen.",
+    "key_topics": [
+      "Absorption",
+      "Divergenz",
+      "Tickchart-Konsolidierung (TCK)",
+      "Struktur- & Fakeout-System",
+      "Fair Value Gap / Engulfing EMA",
+      "Delta Reload"
+    ],
+    "recommended_tutorials": [
+      "Scalping-Handelsansaetze Uebersicht"
+    ],
+    "timing_note": "Mind. 30 Beispiele pro Setup im Replay durcharbeiten."
+  },
+  {
+    "label": "Live Markt Analyse",
+    "purpose": "Die gelernten Setups und den Orderflow live am Markt analysieren und beobachten.",
+    "outcome": "Du kannst Setups in Echtzeit erkennen und die Marktanalyse selbststaendig durchfuehren.",
+    "how_to_start": "Begleitend zu den Scalping-Setups anschauen.",
+    "prerequisites": "Handelsansaetze Scalping.",
+    "key_topics": [
+      "Echtzeit-Analyse",
+      "Setup-Erkennung live",
+      "Orderflow live lesen",
+      "Marktphasen live"
+    ],
+    "recommended_tutorials": [
+      "Live Markt Analyse Aufzeichnungen"
+    ],
+    "timing_note": "Live-Sessions; auch als Aufzeichnung verfuegbar."
+  },
+  {
+    "label": "Edge Schmiede",
+    "purpose": "Aus den Setups die eigene, persoenliche Edge schmieden und auf wenige, beherrschbare Setups fokussieren.",
+    "outcome": "Du waehlst 2 Setups aus und setzt sie ueber mindestens einen Monat konsistent um, bevor du etwas aenderst.",
+    "how_to_start": "Nach dem Durcharbeiten der Setups und der Live-Analyse.",
+    "prerequisites": "Handelsansaetze Scalping, Live Markt Analyse.",
+    "key_topics": [
+      "Fokus auf 2 Setups",
+      "Persoenlicher Handelsstil",
+      "Mind. 1 Monat testen",
+      "Setups kombinieren",
+      "Konsistenz vor Aenderung"
+    ],
+    "recommended_tutorials": [
+      "Edge Schmiede - eigene Edge finden"
+    ],
+    "timing_note": "Kernschritt zur eigenen Strategie."
+  },
+  {
+    "label": "Tradingplan",
+    "purpose": "Einen klaren, schriftlichen Tradingplan erstellen, der Regeln, Setups, Risiko und Sessions festhaelt.",
+    "outcome": "Du hast einen verbindlichen Tradingplan, den du diszipliniert befolgst und gegen den du dich reflektierst.",
+    "how_to_start": "Nach der Edge Schmiede, sobald die Setups feststehen.",
+    "prerequisites": "Edge Schmiede.",
+    "key_topics": [
+      "Regelwerk festhalten",
+      "Setups & Sessions",
+      "Risikoregeln",
+      "Disziplin & Reflexion",
+      "Anpassung an den Markt"
+    ],
+    "recommended_tutorials": [
+      "Tradingplan erstellen"
+    ],
+    "timing_note": "Schriftlicher Plan vor dem Echtgeld."
+  },
+  {
+    "label": "Researchmodul",
+    "purpose": "Den mehrmonatigen Research-Prozess lernen, mit dem man Setups per Backtesting und Replay validiert.",
+    "outcome": "Du kannst genug Daten sammeln (100-200+ Beispiele pro Setup), um nachhaltige Profitabilitaet zu belegen und Setups fein zu justieren.",
+    "how_to_start": "Begleitend zur Edge Schmiede und zum Tradingplan.",
+    "prerequisites": "Handelsansaetze Scalping.",
+    "key_topics": [
+      "Backtesting & Replay-Modus",
+      "100-200+ Beispiele pro Setup",
+      "Datenbasis fuer Nachhaltigkeit",
+      "Fein-Justierung",
+      "Wahrscheinlichkeiten maximieren"
+    ],
+    "recommended_tutorials": [
+      "Research-Prozess fuer Setups"
+    ],
+    "timing_note": "Laengster Teil der Ausbildung - dauert mehrere Monate."
+  },
+  {
+    "label": "Die Tradingpsychologie (Kaan)",
+    "purpose": "Die mentale Seite des Tradings verstehen - man tradet seine Persoenlichkeit, und Inkonsistenz liegt meist 'zwischen den Ohren'.",
+    "outcome": "Du synchronisierst dein 'System im Kopf' mit deinem System auf dem Papier und verbindest TA, Risiko und Emotionen.",
+    "how_to_start": "Begleitend zur Edge-Findung; psychologisch parallel durcharbeiten.",
+    "prerequisites": "Keine harten Voraussetzungen - parallel empfohlen.",
+    "key_topics": [
+      "Man tradet seine Persoenlichkeit",
+      "System im Kopf vs. auf Papier",
+      "3 Saeulen: TA, Risiko, Emotionen",
+      "Buchgrundlagen (Douglas, Tender)",
+      "Konsistenz"
+    ],
+    "recommended_tutorials": [
+      "Trading-Psychologie Webinar Part 1-4"
+    ],
+    "timing_note": "Webinarreihe (Kaan & Alex) - als Aufzeichnung verfuegbar."
+  },
+  {
+    "label": "Alex Psycho",
+    "purpose": "Vertiefende Psychologie-Inhalte von Alex - praktische Erfahrungen zu Mindset, Selbstreflexion und Disziplin.",
+    "outcome": "Du erkennst eigene psychologische Muster und kannst mit Selbstreflexion und einem Trading-Journal gegensteuern.",
+    "how_to_start": "Im Anschluss an Kaans Psychologie-Modul.",
+    "prerequisites": "Die Tradingpsychologie (Kaan) empfohlen.",
+    "key_topics": [
+      "Mindset & Selbstreflexion",
+      "Disziplin vs. Motivation",
+      "Trading-Journal",
+      "Praxis statt Theorie",
+      "Emotionssteuerung"
+    ],
+    "recommended_tutorials": [
+      "Alex Psychologie-Webinare"
+    ],
+    "timing_note": "Ergaenzt Kaans Psychologie; Webinar/Aufzeichnung."
+  },
+  {
+    "label": "Wake-Up-Calls",
+    "purpose": "Motivierende Webinare, die nach Pausen die Community wachruetteln und Mindset-Themen behandeln.",
+    "outcome": "Du holst dir neue Motivation und Disziplin-Impulse aus echten Trainer-Erfahrungen.",
+    "how_to_start": "Bei Bedarf zur Motivation anschauen - keine feste Reihenfolge.",
+    "prerequisites": "Keine.",
+    "key_topics": [
+      "Mindset & Motivation",
+      "Selbstreflexion",
+      "Disziplin",
+      "Praxiserfahrungen der Trainer"
+    ],
+    "recommended_tutorials": [
+      "Wake Up Call Part 1-4"
+    ],
+    "timing_note": "Lockere Webinar-Reihe; als Aufzeichnung jederzeit abrufbar."
+  },
+  {
+    "label": "Overtrading Webinar",
+    "purpose": "Overtrading verstehen und vermeiden - den 'Geisteszustand, in dem man sich selbst nicht mehr kontrolliert'.",
+    "outcome": "Du erkennst Overtrading-Symptome fruehzeitig und steuerst mit Regeln und Journal dagegen.",
+    "how_to_start": "Spaetestens vor dem Echtgeld-Uebergang anschauen.",
+    "prerequisites": "Keine harten - Psychologie-Module empfohlen.",
+    "key_topics": [
+      "Overtrading-Definition",
+      "Symptome (Groesse erhoehen, kleine Stops)",
+      "Impulsives Ein-/Aussteigen",
+      "Trading-Journal",
+      "Strikte Regeln"
+    ],
+    "recommended_tutorials": [
+      "Overtrading Webinar (ca. 1h 40m)"
+    ],
+    "timing_note": "Webinar-Aufzeichnung; vor Echtgeld besonders wichtig."
+  },
+  {
+    "label": "Umsetzung ins Echtgeld – EK",
+    "purpose": "Den Uebergang ins Echtgeld mit eigenem Kapital (EK) verstehen - mit mehr Flexibilitaet, aber hoeherer emotionaler Belastung.",
+    "outcome": "Du weisst, wie du ein Eigenkapitalkonto (ggf. mit GmbH-Struktur) aufbaust und Kosten absetzt.",
+    "how_to_start": "Erst nachdem Edge, Tradingplan und Psychologie stehen.",
+    "prerequisites": "Tradingplan, Research, Psychologie-Module.",
+    "key_topics": [
+      "Eigenkapital-Trading",
+      "Hoehere emotionale Belastung",
+      "GmbH-Struktur",
+      "Kosten absetzen",
+      "Demo bringt nur begrenzt weiter"
+    ],
+    "recommended_tutorials": [
+      "Uebergang Demo zu Echtgeld",
+      "Eigenkapital vs. Fremdkapital"
+    ],
+    "timing_note": "Kapitel 'Echtgeld & Skalierung'; EK meist nach FK-Erfolg."
+  },
+  {
+    "label": "Umsetzung ins Echtgeld – FK",
+    "purpose": "Den empfohlenen Einstieg ins Echtgeld ueber Fremdkapital (Prop-Firmen) verstehen - geringeres eigenes Risiko, klare Regeln.",
+    "outcome": "Du kennst Prop-Firmen-Regeln (z.B. keine Overnight-Positionen) und planst, bis zu konstanten 20-25k Gewinnen aus FK zu traden.",
+    "how_to_start": "Empfohlener erster Echtgeld-Schritt nach kurzer Demo-Phase.",
+    "prerequisites": "Tradingplan, Research, Psychologie-Module.",
+    "key_topics": [
+      "Fremdkapital / Prop-Firmen",
+      "Strenge Regeln (keine Overnights)",
+      "Weniger emotionaler Stress",
+      "Evaluations-Accounts",
+      "20-25k als Ziel vor EK"
+    ],
+    "recommended_tutorials": [
+      "Echtgeld ueber Prop-Firmen",
+      "Mastermind FAQ Dominik"
+    ],
+    "timing_note": "FK vor EK empfohlen; nicht zu lange im Demo bleiben."
+  },
+  {
+    "label": "Die Skalierung",
+    "purpose": "Lernen, wie man Kontogroesse und Positionsgroesse nach konstanter Profitabilitaet schrittweise hochskaliert.",
+    "outcome": "Du kannst dein Trading kontrolliert vergroessern, ohne Risikomanagement und Disziplin zu verlieren.",
+    "how_to_start": "Letztes Modul - erst wenn konstant profitabel im Echtgeld.",
+    "prerequisites": "Echtgeld-Module (EK/FK), konstante Profitabilitaet.",
+    "key_topics": [
+      "Positionsgroesse erhoehen",
+      "Konto skalieren",
+      "Risiko mitskalieren",
+      "Emotionale Herausforderung",
+      "Schrittweises Vorgehen"
+    ],
+    "recommended_tutorials": [
+      "Skalierung des Kontos"
+    ],
+    "timing_note": "Abschluss der Scalping-Welt; vor der finalen Researchwelt."
+  },
+  {
+    "label": "Einführung",
+    "purpose": "Gibt dir den Überblick über die Intraday-Welt und zeigt, wie du zu jeder Zeit alles aus einem Chart lesen kannst. Ideal für Trader, die Flexibilität und Individualität brauchen.",
+    "outcome": "Du verstehst den Aufbau der Intraday-Welt, für wen Intraday geeignet ist und wie du strukturiert mit der Chartanalyse aus Price Action plus Volumen startest.",
+    "how_to_start": "Direkt nach Freischaltung der Intraday-Welt (ca. ab dem fortgeschrittenen Fundament im Scalping-Bereich) als erstes Modul ansehen.",
+    "prerequisites": "Gemeinsames Fundament bzw. die Scalping-Grundlagen bis zum fortgeschrittenen Fundament (ca. Punkt 8).",
+    "key_topics": [
+      "Was ist Intraday-Trading",
+      "Kontextbestimmung (Intraday, erweitert, übergeordnet)",
+      "Price Action + Volumen kombiniert",
+      "Für wen Intraday geeignet ist",
+      "Weniger stressig als Scalping",
+      "Lifetime-Zugang & freie Lerngeschwindigkeit"
+    ],
+    "recommended_tutorials": [
+      "Zuerst Einführung, danach Smart Money Concept"
+    ],
+    "timing_note": "Erstes Modul der Intraday-Welt; wird nach den gemeinsamen Grundlagen freigeschaltet."
+  },
+  {
+    "label": "Smart Money Concept",
+    "purpose": "Vermittelt, wie institutionelle Marktteilnehmer (Smart Money) ihr Geld in den Markt legen und herausziehen, damit du dich mit ihnen statt gegen sie positionierst.",
+    "outcome": "Du erkennst Marktmanipulation, Stop Hunts und Liquiditätsabgriffe und kannst Orderblocks, Fair Value Gaps und Supply/Demand-Zonen im Kontext lesen.",
+    "how_to_start": "Nach der Einführung; baue zunächst das Verständnis für Liquidität und institutionelles Verhalten auf, bevor du einzelne Tools handelst.",
+    "prerequisites": "Modul Einführung der Intraday-Welt und Price-Action-Grundlagen.",
+    "key_topics": [
+      "Institutionelles Verhalten / Smart vs. Dump Money",
+      "Orderblocks & Breaker Blocks",
+      "Fair Value Gaps",
+      "Supply & Demand Zonen",
+      "Liquidität & Stop Hunting",
+      "SMC nie isoliert anwenden"
+    ],
+    "recommended_tutorials": [
+      "46. Smart Money Concept - die Definition",
+      "49. Smart Money Concept - Die Zusammenfassung"
+    ],
+    "timing_note": "SMC bildet die theoretische Basis für Dominik's Edge im zweiten Kapitel."
+  },
+  {
+    "label": "Bias (Intraday)",
+    "purpose": "Hilft dir, die Markttendenz für den aktuellen Handelstag zu bestimmen, damit du mit der richtigen Erwartungshaltung und nicht blind handelst.",
+    "outcome": "Du kannst aus Vortagen, Volumen-Position und jüngster Vergangenheit eine fundierte Long-/Short-/Range-Erwartung für den Tag ableiten.",
+    "how_to_start": "Beginne mit der Position des Kurses zum Hauptvolumen des Vortags und betrachte die letzten 3-6 Handelstage.",
+    "prerequisites": "Verständnis von Price Action, Volumenprofil und Marktphasen aus dem Fundament.",
+    "key_topics": [
+      "Daily/Intraday-Bias als Markttendenz",
+      "Position zum Vortags-Hauptvolumen",
+      "Betrachtungszeitraum (3-6 Tage)",
+      "Fortsetzung vs. Korrektur",
+      "Inside Days & 50:50-Situationen meiden",
+      "Realistische Bewegungserwartung"
+    ],
+    "recommended_tutorials": [
+      "12 - Die Interpretation - Intraday Bias",
+      "053 Bias Charakteristik 17 - Inside Day"
+    ],
+    "timing_note": "Nach dem SMC-Modul; liefert den täglichen Richtungsrahmen für die Handelssysteme."
+  },
+  {
+    "label": "Edge Schmiede",
+    "purpose": "Unterstützt dich dabei, deinen eigenen, nachhaltigen Marktvorteil (Trading-Edge) auf Basis deiner Persönlichkeit zu entwickeln und zu verfeinern.",
+    "outcome": "Du verstehst, warum eine eigene Edge entscheidend ist, und beginnst, deinen individuellen Handelsstil systematisch herauszuarbeiten.",
+    "how_to_start": "Mit Selbstreflexion über Risikobereitschaft, Emotionen und Zeitbudget starten - du tradest dich selbst, nicht jemand anderen.",
+    "prerequisites": "Grundverständnis von Bias und Smart Money Concept der Intraday-Welt.",
+    "key_topics": [
+      "Trading-Edge = Trading-Persönlichkeit",
+      "Selbstreflexion & Risikoprofil",
+      "Nachhaltiger statt kurzfristiger Vorteil",
+      "Spezialisierung wählen",
+      "Strukturierte tägliche Analyse",
+      "Prozess über Monate/Jahre"
+    ],
+    "recommended_tutorials": [],
+    "timing_note": "Begleitendes Modul; die Edge entwickelt sich über Monate, nicht in einer Sitzung."
+  },
+  {
+    "label": "Handelssysteme",
+    "purpose": "Stellt die konkreten Intraday-Setups bereit, mit denen du Bias und SMC in handelbare Einstiege übersetzt.",
+    "outcome": "Du kennst mehrere strukturierte Setups und kannst je nach Marktsituation das passende auswählen und sauber traden.",
+    "how_to_start": "Wähle nach gefestigter Bias zunächst ein bis zwei Setups und übe diese, bevor du das Repertoire erweiterst.",
+    "prerequisites": "Module Bias (Intraday) und Smart Money Concept.",
+    "key_topics": [
+      "Klassensystem & Struktursystem",
+      "Extrempunkt-Fakeout-System",
+      "Fair-Value-Gap-Setup",
+      "Stacked Imbalances",
+      "H1-Ablehnung / Engulfing EMA",
+      "Delta Reload"
+    ],
+    "recommended_tutorials": [],
+    "timing_note": "Nach Bias und Edge Schmiede; bildet zusammen mit dem Management die praktische Umsetzung."
+  },
+  {
+    "label": "Indikatoren",
+    "purpose": "Erklärt die Intraday-relevanten Indikatoren wie ATR, VWAP und Volumenprofil als Hilfsmittel für realistische Erwartungen und Entries.",
+    "outcome": "Du nutzt ATR für realistische Tagesbewegung, VWAP als Fair-Value- und Reaktionspunkt sowie Delta/Volumen zur Bestätigung.",
+    "how_to_start": "Beginne mit der ATR zur Einordnung der Tagesdynamik und ergänze schrittweise VWAP und Volumen-Tools.",
+    "prerequisites": "Average-True-Range- und Volumen-Grundlagen aus dem Fundament.",
+    "key_topics": [
+      "ATR (Pre-Market, US, gesamt)",
+      "VWAP als Fair Value & Bias-Hilfe",
+      "Delta / Cum-Delta",
+      "Inside/Outside Days",
+      "Volumenprofil & Naked Points",
+      "Realistische Erwartungshaltung"
+    ],
+    "recommended_tutorials": [
+      "73.3 Indikatoren im Orderflow Handel - VWAP Indikator"
+    ],
+    "timing_note": "Begleitend zu den Handelssystemen; Indikatoren immer im Kontext, nie isoliert."
+  },
+  {
+    "label": "Management",
+    "purpose": "Behandelt Trade- und Risikomanagement speziell für Intraday, wo Stop-Losses größer und Positionsgrößen kleiner sind als beim Scalping.",
+    "outcome": "Du kannst Trades aktiv managen, Stops nachziehen und dein Risiko an die größeren Intraday-Strecken anpassen.",
+    "how_to_start": "Definiere dein Risk-Money pro Trade und plane wegen größerer SLs von Beginn an kleinere Positionsgrößen ein.",
+    "prerequisites": "Risikomanagement-Grundlagen sowie das Modul Handelssysteme.",
+    "key_topics": [
+      "Größere Stop-Losses, kleinere Size",
+      "Dynamisches SL-Nachziehen",
+      "Multi-Timeframe-Management (10s / Tick-Charts)",
+      "Delta-Monitoring im Trade",
+      "Längere Strecken mitnehmen",
+      "Risk-Money in Gesamtkonzept einbetten"
+    ],
+    "recommended_tutorials": [
+      "FAQ Aufzeichnung vom 03.02.2026 (Erwartungshaltung, Management)"
+    ],
+    "timing_note": "Eng verzahnt mit den Handelssystemen; vor dem Echtgeld-Einsatz festigen."
+  },
+  {
+    "label": "Marktzyklen und Handelssessions",
+    "purpose": "Zeigt, wie sich der Markt in wiederkehrenden Zyklen verhält und wie Asia-, EU/London- und US-Session den Handelstag strukturieren.",
+    "outcome": "Du weißt, welche Session welche Leistung bringt und kannst Setups, Erwartungen und Risiko sessionabhängig timen.",
+    "how_to_start": "Ordne deine Analyse nach dem Merksatz: Asia baut die Struktur, EU bestimmt die Tendenz, US macht die endgültige Bewegung.",
+    "prerequisites": "Modul Handelssessions aus dem Fundament.",
+    "key_topics": [
+      "Marktzyklen als wiederkehrende Muster",
+      "Asia: Struktur, ruhig/rangelastig",
+      "EU/London: Tendenz, mehr Volatilität",
+      "US: höchste Velocity, Cash-Open",
+      "Liquiditäts- & Volatilitätsprofile je Session",
+      "Akkumulation über Session-Ranges"
+    ],
+    "recommended_tutorials": [
+      "001 – Einführung in die Handelssession",
+      "029 – Zusammenfassung",
+      "005 – Marktzyklen"
+    ],
+    "timing_note": "Liefert das zeitliche Timing-Gerüst für Bias und Setups."
+  },
+  {
+    "label": "Mindset",
+    "purpose": "Vermittelt die mentale Grundhaltung für Intraday: Geduld, Disziplin und realistische Erwartungen, weil Setups oft lange auf sich warten lassen.",
+    "outcome": "Du gehst mit der mentalen Belastung um, handelst rational statt impulsiv und weißt, ob Intraday zu deinem Charakter passt.",
+    "how_to_start": "Akzeptiere, dass Disziplin (auch ohne Motivation) und Geduld vor und im Trade die Basis sind, und prüfe ehrlich deinen Charaktertyp.",
+    "prerequisites": "Keine festen; idealerweise erste Praxiserfahrung mit den Handelssystemen.",
+    "key_topics": [
+      "Geduld vor und im Trade",
+      "Disziplin über Motivation",
+      "Rationale statt impulsive Entscheidungen",
+      "Für wen Intraday (un)geeignet ist",
+      "Realistische Erwartungshaltung",
+      "Umgang mit Verlustphasen"
+    ],
+    "recommended_tutorials": [
+      "4. Motivation - Selbstdisziplin, Lernbereitschaft und Durchhaltevermögen"
+    ],
+    "timing_note": "Begleitend über die gesamte Intraday-Welt relevant."
+  },
+  {
+    "label": "Abschluss Intraday-Welt",
+    "purpose": "Fasst die Inhalte der Intraday-Welt zusammen und hilft dir zu entscheiden, welchen Trading-Stil du bevorzugst.",
+    "outcome": "Du hast einen klaren Überblick über das Gelernte und kannst zwischen reinem Intraday, Scalping oder einer Kombination wählen.",
+    "how_to_start": "Reflektiere am Ende, welcher Stil zu deiner Persönlichkeit passt, bevor du in Dominik's Edge oder Echtgeld weitergehst.",
+    "prerequisites": "Alle vorherigen Module der Intraday-Welt.",
+    "key_topics": [
+      "Zusammenfassung der Intraday-Welt",
+      "Stil-Entscheidung (Intraday/Scalping/Mix)",
+      "Spezialisierungswege",
+      "Übergang zu Dominik's Edge"
+    ],
+    "recommended_tutorials": [],
+    "timing_note": "Letztes Modul des ersten Kapitels, vor dem Vertiefungskapitel Dominik's Edge."
+  },
+  {
+    "label": "Einführung Dominiks Edge",
+    "purpose": "Stellt Dominik's Edge als vereinfachte, passive SMC-Variante mit Fokus auf höhere Zeitebenen vor - ideal, wenn dir reiner Orderflow zu komplex ist.",
+    "outcome": "Du verstehst die Kernidee und Bausteine von Dominik's Edge (FVG, iFVG, Orderblocks) und wie sie sich vom klassischen SMC unterscheidet.",
+    "how_to_start": "Nach Abschluss der Intraday-Welt starten; zuerst die Higher-Timeframe-Logik und Kernbegriffe verinnerlichen.",
+    "prerequisites": "Modul Smart Money Concept und Abschluss Intraday-Welt.",
+    "key_topics": [
+      "Dominik's Edge als passive Methode",
+      "Fokus auf höhere Zeitebenen",
+      "Vereinfachtes SMC",
+      "FVG, iFVG, Orderblocks",
+      "Geeignet bei zu komplexem Orderflow",
+      "SMC nur als Ergänzung"
+    ],
+    "recommended_tutorials": [],
+    "timing_note": "Eröffnet das zweite Kapitel Smart Money Concept – Dominik's Edge."
+  },
+  {
+    "label": "Orderblöcke",
+    "purpose": "Erklärt Orderblocks als Preisbereiche, in denen Institutionen große Mengen an Orders platzieren - sichtbare Akkumulationszonen vor starken Bewegungen.",
+    "outcome": "Du kannst Orderblocks im Chart identifizieren, einzeichnen und im Kontext als institutionelle Reaktionszonen einordnen.",
+    "how_to_start": "Suche Bereiche mit mehreren Kerzen im selben Preisbereich, gefolgt von einer starken Imbalance, und zeichne sie ein.",
+    "prerequisites": "Einführung Dominiks Edge und SMC-Grundverständnis.",
+    "key_topics": [
+      "Definition Orderblock",
+      "Akkumulation vor starker Bewegung",
+      "Imbalance nach dem Block",
+      "Abdruck eines Big-Player-Algos",
+      "Nie blind handeln",
+      "Kombination mit anderen Faktoren"
+    ],
+    "recommended_tutorials": [],
+    "timing_note": "Direkt nach der Einführung Dominiks Edge; Basis für Breakerblöcke."
+  },
+  {
+    "label": "Breakerblöcke",
+    "purpose": "Zeigt Breaker Blocks als durchgehandelte Orderblocks, die nach einem Kerzenschluss über/unter dem Block zu Umkehrzonen werden.",
+    "outcome": "Du erkennst, wann ein Orderblock zum Breaker Block wird, und nutzt diese Zonen zur Identifikation von Preisumkehrungen.",
+    "how_to_start": "Beobachte, ob der Markt über oder unter einen eingezeichneten Orderblock schließt - dann entsteht der Breaker Block.",
+    "prerequisites": "Modul Orderblöcke.",
+    "key_topics": [
+      "Definition Breaker Block",
+      "Durchhandeln eines Orderblocks",
+      "Kerzenschluss als Bestätigung",
+      "Preisumkehr identifizieren",
+      "Kontextabhängige Nutzung",
+      "Kombination mit Liquidität & FVG"
+    ],
+    "recommended_tutorials": [],
+    "timing_note": "Baut direkt auf dem Orderblock-Modul auf."
+  },
+  {
+    "label": "FVG & iFVG",
+    "purpose": "Behandelt Fair Value Gaps als inakzeptierte Low-Volume-Preisbereiche und inverse FVGs als durchgehandelte, polaritätsgewechselte Gaps.",
+    "outcome": "Du erkennst relevante FVGs/iFVGs, beurteilst, ob sie verteidigt werden, und handelst sie nur im passenden Kontext.",
+    "how_to_start": "Identifiziere FVGs über die Drei-Kerzen-Regel und filtere konsequent die irrelevanten Gaps heraus.",
+    "prerequisites": "Einführung Dominiks Edge und Orderblock-Verständnis.",
+    "key_topics": [
+      "FVG = inakzeptierter Low-Volume-Bereich",
+      "Drei-Kerzen-Regel",
+      "iFVG durch Durchhandeln",
+      "Die meisten FVGs sind irrelevant",
+      "Verteidigt vs. nicht verteidigt",
+      "Markt will sauber laufen (Ausgleich)"
+    ],
+    "recommended_tutorials": [
+      "1. Was sind FVG´s",
+      "FAQ Dominik - Aktueller Markteinblick"
+    ],
+    "timing_note": "Kernbaustein von Dominik's Edge; nach Order-/Breakerblöcken."
+  },
+  {
+    "label": "Liquidität",
+    "purpose": "Erklärt Liquidität als angesammelte Orders kleinerer Trader, die Institutionen über Stop Hunts und Liquidity Grabs gezielt abgreifen.",
+    "outcome": "Du erkennst Buy-Side- und Sell-Side-Liquidität, verstehst Liquiditätsabgriffe als Entry-Bestätigung und vermeidest typische Stop-Loss-Fallen.",
+    "how_to_start": "Markiere Liquidität über Highs (Buy-Side) und unter Lows (Sell-Side) und achte auf den Abgriff vor der eigentlichen Bewegung.",
+    "prerequisites": "Smart-Money-Concept-Grundlagen und Module Orderblöcke/FVG.",
+    "key_topics": [
+      "Buy-Side vs. Sell-Side Liquidität",
+      "Dump Money / angesammelte Orders",
+      "Stop Hunts & Liquidity Grabs",
+      "Abgriff als Entry-Bestätigung",
+      "Stops nicht unter offensichtliche Schatten",
+      "Bewegung startet nach dem Grab"
+    ],
+    "recommended_tutorials": [
+      "46. Smart Money Concept - die Definition"
+    ],
+    "timing_note": "Zentrales Konzept; verbindet Orderblöcke, FVGs und Setups."
+  },
+  {
+    "label": "Data High / Low",
+    "purpose": "Behandelt Data Highs/Lows als Hochs und Tiefs schneller Newsbewegungen, die als Magnetpunkte für spätere Ausgleichsbewegungen dienen.",
+    "outcome": "Du erkennst News-getriebene Data Highs/Lows und nutzt sie als Ziel- und Magnetlevel, die oft am selben Tag abgehandelt werden.",
+    "how_to_start": "Markiere markante Hochs/Tiefs aus volumenarmen Newsbewegungen und erwarte deren Ausgleich, meist am selben Tag.",
+    "prerequisites": "Module Liquidität und FVG sowie Verständnis fundamentaler Ereignisse.",
+    "key_topics": [
+      "Data High/Low aus Newsbewegungen",
+      "Volumenarme, schlechte Auktion",
+      "Magnetpunkte für Ausgleich",
+      "Meist Ausgleich am selben Tag",
+      "Bei extremen News länger",
+      "Nur in Kombination handeln"
+    ],
+    "recommended_tutorials": [
+      "Data High&Low (Dominik Fischer)"
+    ],
+    "timing_note": "Nach dem Liquiditäts-Modul; ergänzt News-Kontext im Intraday."
+  },
+  {
+    "label": "VWAP",
+    "purpose": "Stellt den VWAP als dynamischen Fair-Value-Indikator und institutionellen Key-Point vor, auf den viele Algorithmen reagieren.",
+    "outcome": "Du nutzt den VWAP zur Bias-Bestätigung sowie als Reaktions-, Stop- und Zielpunkt im Intraday-Trading.",
+    "how_to_start": "Beobachte, ob der Kurs über (bullish) oder unter (bearish) dem VWAP liegt, und achte auf Reaktionen am VWAP.",
+    "prerequisites": "Volumen-Grundlagen und Modul Indikatoren.",
+    "key_topics": [
+      "VWAP als Fair Value / Volumengewichtung",
+      "Über/unter VWAP für Bias",
+      "Institutioneller Reaktionspunkt",
+      "Algorithmen am VWAP",
+      "VWAP als Stop & Ziel",
+      "Kombination mit Struktur & Volumen"
+    ],
+    "recommended_tutorials": [
+      "73.3 Indikatoren im Orderflow Handel - VWAP Indikator",
+      "5. Basic Indikatoren - Der VWAP"
+    ],
+    "timing_note": "Vertieft den VWAP aus dem Indikatoren-Modul speziell für Dominik's Edge."
+  },
+  {
+    "label": "SMT",
+    "purpose": "Erklärt die Smart Money Technique (SMT) als Divergenz zwischen korrelierten Märkten wie NQ und ES zur zusätzlichen Bestätigung.",
+    "outcome": "Du erkennst SMT-Divergenzen, wenn ein Index ein Extrem nimmt und der andere nicht, und nutzt sie als Kauf-/Verkaufssignal-Bestätigung.",
+    "how_to_start": "Beobachte zwei korrelierte Charts (z.B. NQ und ES) parallel und achte auf Divergenzen an Hochs/Tiefs.",
+    "prerequisites": "Module Liquidität, FVG und VWAP sowie Verständnis von Korrelation.",
+    "key_topics": [
+      "SMT = Smart Money Technique/Divergenz",
+      "Korrelation NQ vs. ES",
+      "Ein Markt nimmt Extrem, anderer nicht",
+      "SMT oben = Verkäufer, unten = Käufer",
+      "Nur als Zusatzbestätigung",
+      "Re-Entry-Hinweise via MNQ/NQ"
+    ],
+    "recommended_tutorials": [
+      "1. Divergenzsetup - Die Einleitung",
+      "Tradeeklärung MNQ - 30.03.2026"
+    ],
+    "timing_note": "Fortgeschrittenes Bestätigungstool gegen Ende von Dominik's Edge."
+  },
+  {
+    "label": "Abschluss Dominik's Edge",
+    "purpose": "Fasst Dominik's Edge zusammen und zeigt, wie du alle Bausteine (FVG, iFVG, Orderblocks, Liquidität, VWAP, SMT) im Chart zu einem Bild kombinierst.",
+    "outcome": "Du kannst die Einzelkonzepte von Dominik's Edge integriert anwenden und weißt, wie du danach in Echtgeld und Spezialisierung weitergehst.",
+    "how_to_start": "Übe die Zusammenführung aller Tools an realen Charts und entscheide, ob du Dominik's Edge als Hauptstil oder als Ergänzung nutzt.",
+    "prerequisites": "Alle vorherigen Module von Dominik's Edge.",
+    "key_topics": [
+      "Zusammenführung aller SMC-Tools",
+      "Puzzle aus FVG, OB, Liquidität, VWAP, SMT",
+      "Nie isolierte Anwendung",
+      "Stil-Entscheidung",
+      "Übergang zu Echtgeld/Spezialisierung"
+    ],
+    "recommended_tutorials": [],
+    "timing_note": "Letztes Modul der Intraday-Welt; danach geht es Richtung Echtgeld bzw. Researchwelt."
+  },
+  {
+    "label": "Technik (TradingView)",
+    "purpose": "Bringt dir das technische Werkzeug bei: Wie du TradingView richtig einrichtest und bedienst, damit du sauber für die Bias-Analyse arbeiten kannst.",
+    "outcome": "Du kannst dein Chart-Setup aufsetzen, Tools/Indikatoren bedienen und bist technisch bereit für das eigentliche Bias-Training.",
+    "how_to_start": "Direkt zu Beginn der Bias-Welt durchgehen, da es die technische Grundlage für alle weiteren Module legt.",
+    "prerequisites": "Keine besonderen Voraussetzungen, ein TradingView-Account genügt.",
+    "key_topics": [
+      "TradingView-Setup",
+      "Chart-Einstellungen",
+      "Werkzeuge & Zeichentools",
+      "Indikatoren einbinden",
+      "Arbeits-Layout für Bias"
+    ],
+    "recommended_tutorials": [],
+    "timing_note": "Als erstes Modul der Bias-Welt anschauen; reine Aufzeichnung, kein Live-Termin nötig."
+  },
+  {
+    "label": "Price Action (BIAS)",
+    "purpose": "Lehrt das Lesen der übergeordneten Marktstruktur per Price Action, um zu bestimmen, wo der Markt herkommt und in welcher Phase er sich befindet.",
+    "outcome": "Du erkennst die Marktphase und die Position in der übergeordneten Struktur und kannst daraus eine Long-, Short- oder Range-Tendenz ableiten.",
+    "how_to_start": "Nach dem Technik-Modul beginnen, da Price Action das strukturelle Rückgrat der Bias-Analyse ist.",
+    "prerequisites": "Technik (TradingView) abgeschlossen; charttechnisches Grundverständnis hilfreich.",
+    "key_topics": [
+      "Marktstruktur lesen",
+      "Marktphasen",
+      "Übergeordnete Struktur",
+      "Trend vs. Range",
+      "Strukturpunkte"
+    ],
+    "recommended_tutorials": [],
+    "timing_note": "Umfangreiches Modul (78 Lektionen) - in Ruhe und in Reihenfolge durcharbeiten. Aufzeichnung."
+  },
+  {
+    "label": "Volumen (BIAS)",
+    "purpose": "Zeigt, wie du über Volumenprofil und VWAP erkennst, wo fair gehandelt wurde und wohin sich das Handelsinteresse verlagert.",
+    "outcome": "Du kannst akzeptierte vs. nicht-akzeptierte Preisbereiche unterscheiden und über Volumenverlagerung/VWAP eine bullische oder bärische Tendenz bestimmen.",
+    "how_to_start": "Im Anschluss an Price Action starten, um die Strukturanalyse mit Volumen zu untermauern.",
+    "prerequisites": "Price Action (BIAS) abgeschlossen.",
+    "key_topics": [
+      "Volumenprofil",
+      "Preisakzeptanz vs. -inakzeptanz",
+      "VWAP",
+      "Volumenbergkanten",
+      "Volumenverlagerung & -kompression",
+      "Auktionsqualität"
+    ],
+    "recommended_tutorials": [],
+    "timing_note": "Aufzeichnung; eng mit dem Handelssessions-Modul verzahnt anwenden."
+  },
+  {
+    "label": "Handelssessions (BIAS)",
+    "purpose": "Erklärt den zeitlichen Kontext: Wie Asia-, EU- und US-Session aufeinander aufbauen und den Tages-Bias prägen.",
+    "outcome": "Du kannst Bewegungen ihrer Session zuordnen, deren Tragfähigkeit bewerten und erkennen, wann die US-Session den Bias bestätigt oder kippt.",
+    "how_to_start": "Nach dem Volumen-Modul; betrachte Sessions immer als Ganzes, nicht isoliert.",
+    "prerequisites": "Volumen (BIAS) und Price Action (BIAS) empfohlen.",
+    "key_topics": [
+      "Asia/EU/US-Session",
+      "Session-Flow",
+      "Sessions als Strukturgeber",
+      "Bias-Switch in US-Session",
+      "Range- vs. Trend-Session"
+    ],
+    "recommended_tutorials": [],
+    "timing_note": "Aufzeichnung; die Session-Logik zeigt sich besonders gut in den Mastermind-Live-Tradings."
+  },
+  {
+    "label": "Tagesrange",
+    "purpose": "Vermittelt, wie viel Bewegung an einem typischen Tag realistisch ist und wie Inside/Outside Days die Erwartung formen.",
+    "outcome": "Du kannst über ATR und Vortagesrange einschätzen, ob der Markt ruhig oder aktiv ist und wie hoch die Ausbruchs- bzw. Korrekturwahrscheinlichkeit ist.",
+    "how_to_start": "Begleitend zur Sessions-Analyse durchgehen, um Bewegungspotenzial pro Tag einzuordnen.",
+    "prerequisites": "Average True Range aus dem Fundament hilfreich.",
+    "key_topics": [
+      "Average True Range (ATR)",
+      "Inside Day",
+      "Outside Day",
+      "Volatilitätseinschätzung",
+      "Akkumulation vs. Preisfindung"
+    ],
+    "recommended_tutorials": [],
+    "timing_note": "Kurzes Modul (17 Lektionen); Aufzeichnung."
+  },
+  {
+    "label": "Marktphänomene & fundamentale Ereignisse",
+    "purpose": "Ordnet makroökonomische Umstände und besondere Marktphänomene (z.B. saisonale Effekte) in die Bias-Bestimmung ein.",
+    "outcome": "Du berücksichtigst fundamentale Ereignisse und wiederkehrende Phänomene, um deine Tages-Erwartung realistisch zu kalibrieren.",
+    "how_to_start": "Nach den Kern-Analysemodulen durchgehen, um den fundamentalen Rahmen zu ergänzen.",
+    "prerequisites": "Grundlegende Bias-Module empfohlen.",
+    "key_topics": [
+      "Makroökonomische Umstände",
+      "Fundamentale Ereignisse",
+      "Saisonale Marktphänomene",
+      "Erwartungshaltung",
+      "Kontext-Einordnung"
+    ],
+    "recommended_tutorials": [],
+    "timing_note": "Kompaktes Modul (8 Lektionen); Aufzeichnung."
+  },
+  {
+    "label": "Bias-Charakteristiken",
+    "purpose": "Das Herzstück der Ausbildung: wiederkehrende, richtungsneutrale Verhaltensmuster des Marktes und ihre Bias-Implikation.",
+    "outcome": "Du erkennst dutzende Markt-Charakteristiken (z.B. Stabilisierung auf höheren Preisen, niedrige Volatilität nach Abgriff) und leitest daraus objektiv die wahrscheinliche Richtung ab.",
+    "how_to_start": "Erst nach den Analysemodulen starten, da hier alles zusammenläuft; mit den ersten Charakteristiken beginnen und progressiv aufbauen.",
+    "prerequisites": "Price Action, Volumen und Sessions (BIAS) abgeschlossen.",
+    "key_topics": [
+      "Trendig vs. rangig",
+      "Impulsiv vs. kontrolliert",
+      "Stabilisierung über Strukturpunkt",
+      "Höhere Tiefs / Kaufdruck",
+      "Volatilität nach Liquiditätsabgriff",
+      "Bias-Implikation pro Muster"
+    ],
+    "recommended_tutorials": [],
+    "timing_note": "Größtes Modul (140 Lektionen / 100+ Lektionen Kern) - nimm dir viel Zeit. Aufzeichnung."
+  },
+  {
+    "label": "Locations, Key Levels & Alarme",
+    "purpose": "Definiert die entscheidenden Preisbereiche (Locations), die stärksten davon (Key Levels) und wie du Alarme dafür setzt.",
+    "outcome": "Du markierst relevante Reaktions- und Entscheidungszonen, erkennst Reaktionen vs. Bias-Switches an Key Levels und wirst per Alarm rechtzeitig informiert.",
+    "how_to_start": "Parallel zu den Charakteristiken einsetzen, um die Bias an konkreten Preiszonen festzumachen.",
+    "prerequisites": "Volumen und Price Action (BIAS) empfohlen.",
+    "key_topics": [
+      "Locations",
+      "Key Levels",
+      "Reaktion vs. Bias-Switch",
+      "Alte vs. neue Akzeptanz",
+      "Alarme setzen",
+      "Zusammenspiel mit Bias"
+    ],
+    "recommended_tutorials": [],
+    "timing_note": "Aufzeichnung; mehrere Praxisbeispiele zum Locations-Bestimmen enthalten."
+  },
+  {
+    "label": "Gewichtung & Vorgewichtung der Faktoren",
+    "purpose": "Lehrt, wie du die einzelnen Bias-Faktoren gewichtest und vorgewichtest, damit am Ende eine klare Richtung entsteht.",
+    "outcome": "Du kannst Faktoren priorisieren und erkennst: Wird eine Seite unwahrscheinlicher, spricht das automatisch für die Gegenseite - so vermeidest du 50:50-Situationen.",
+    "how_to_start": "Nach den Charakteristiken und Locations durchgehen, um die Einzelteile zu einer Entscheidung zu bündeln.",
+    "prerequisites": "Bias-Charakteristiken und Locations/Key Levels empfohlen.",
+    "key_topics": [
+      "Faktor-Gewichtung",
+      "Vorgewichtung",
+      "Trend- vs. Range- vs. Gegen-Bias",
+      "Wahrscheinlichkeitsverschiebung",
+      "50:50 vermeiden"
+    ],
+    "recommended_tutorials": [],
+    "timing_note": "Kompaktes Modul (14 Lektionen); Aufzeichnung."
+  },
+  {
+    "label": "Das Bias-System v1",
+    "purpose": "Die erste, strukturierte Systemversion, die alle Bausteine in einen festen Analyse-Ablauf gießt.",
+    "outcome": "Du kannst eine Bias nach einem festen, replizierbaren Schema erstellen, statt intuitiv zu raten.",
+    "how_to_start": "Nach Gewichtung durchgehen; v1 als Grundgerüst verstehen, bevor du zu v2 gehst.",
+    "prerequisites": "Alle vorherigen Bias-Analysemodule.",
+    "key_topics": [
+      "Strukturierter Analyse-Ablauf",
+      "Signalkette Location→Kontext→Richtung",
+      "Replizierbarkeit",
+      "Trade Management Basis"
+    ],
+    "recommended_tutorials": [],
+    "timing_note": "Aufzeichnung; Grundlage für die spätere v2."
+  },
+  {
+    "label": "Praxisteil der Bias-Analyse",
+    "purpose": "Übt die tägliche Bias-Routine an echten Marktbeispielen, damit Theorie zur Gewohnheit wird.",
+    "outcome": "Du beherrschst die tägliche Vorbereitung (Wo kommt der Markt her? Welche Phase? Welche Locations?) und triffst diszipliniert vor dem Trading deine Einschätzung.",
+    "how_to_start": "Begleitend zu Bias-System v1 üben; mehrere Durchläufe machen, bevor du live anwendest.",
+    "prerequisites": "Bias-System v1 empfohlen.",
+    "key_topics": [
+      "Tägliche Routine & Disziplin",
+      "Marktherkunft bestimmen",
+      "Locations bestimmen",
+      "High-Volume-Beispiele",
+      "Wegweiser-Funktion der Bias"
+    ],
+    "recommended_tutorials": [],
+    "timing_note": "Aufzeichnung; viele Praxisbeispiele - aktiv mitanalysieren statt nur zuschauen."
+  },
+  {
+    "label": "Das Bias-System v2",
+    "purpose": "Die überarbeitete, fortgeschrittene Systemversion mit verfeinertem Ablauf und Trade-Management-Komponenten.",
+    "outcome": "Du wendest die aktuellste, ausgereifteste Form des Bias-Systems an - inklusive Buffer-Methode und Money-/Risk-Management.",
+    "how_to_start": "Nach v1 und ausreichend Praxis durchgehen; v2 baut direkt auf v1 auf.",
+    "prerequisites": "Bias-System v1 und Praxisteil empfohlen.",
+    "key_topics": [
+      "Verfeinerter Analyse-Ablauf",
+      "Buffer-Methode",
+      "Money- & Risk-Management",
+      "Compounding",
+      "Trade Management"
+    ],
+    "recommended_tutorials": [],
+    "timing_note": "Umfangreiches Modul (54 Lektionen); Aufzeichnung."
+  },
+  {
+    "label": "Anwendung des Bias-Systems in der Praxis",
+    "purpose": "Integriert das fertige Bias-System in den täglichen Live-Handel und verbindet es mit Handelsansätzen.",
+    "outcome": "Du kannst deine tägliche Bias erstellen und sie zielgerichtet in echte Trade-Entscheidungen übersetzen, um Gewinne zu maximieren und Verluste zu begrenzen.",
+    "how_to_start": "Erst nach genügend Übung mit v2 in den Live-Handel überführen, um Verunsicherung zu vermeiden.",
+    "prerequisites": "Bias-System v2 abgeschlossen.",
+    "key_topics": [
+      "Integration in den Handel",
+      "Kombination mit Setups",
+      "Replizierbare Analyse",
+      "Live-Anwendung",
+      "Disziplinierte Umsetzung"
+    ],
+    "recommended_tutorials": [],
+    "timing_note": "Aufzeichnung; ideal ergänzt durch die Mastermind-Live-Tradings."
+  },
+  {
+    "label": "Schluss",
+    "purpose": "Schließt die Bias-Ausbildung ab und ordnet das Gelernte in den weiteren Trading-Weg ein.",
+    "outcome": "Du hast einen klaren Überblick über das gesamte Bias-Konzept und weißt, wie du es eigenständig und replizierbar über Jahre anwendest.",
+    "how_to_start": "Als letztes Modul der Bias-Welt nach der praktischen Anwendung anschauen.",
+    "prerequisites": "Alle vorherigen Bias-Module.",
+    "key_topics": [
+      "Zusammenfassung",
+      "Nächste Schritte",
+      "Langfristige Anwendung",
+      "Replizierbarkeit"
+    ],
+    "recommended_tutorials": [],
+    "timing_note": "Abschlussmodul; Aufzeichnung."
+  },
+  {
+    "label": "Sonntags-Sonderwebinare",
+    "purpose": "Sonntägliche Sonder-Webinare der Mastermind, die aktuelle Themen, Marktvorbereitung oder Schwerpunkt-Inhalte vertiefen.",
+    "outcome": "Du startest mit frischem Marktverständnis und vertieftem Wissen in die neue Handelswoche.",
+    "how_to_start": "Termine im Mastermind-Ankündigungskanal/Kalender prüfen und per Zoom registrieren.",
+    "prerequisites": "Mastermind-Zugang.",
+    "key_topics": [
+      "Sonntags-Webinare",
+      "Wochenvorbereitung",
+      "Schwerpunktthemen",
+      "Marktausblick"
+    ],
+    "recommended_tutorials": [],
+    "timing_note": "Sonntags; live über Zoom oder als Aufzeichnung im Mastermind-Bereich - live empfehlenswert für Fragen."
+  },
+  {
+    "label": "Wöchentliche Live-Tradings",
+    "purpose": "Regelmäßige Live-Trading-Sessions, in denen Kaan/das Team Theorie in Echtzeit am Markt umsetzen.",
+    "outcome": "Du siehst die Bias- und Marktanalyse live in Aktion und hebst dein Marktverständnis durch direkte Fachfragen auf das nächste Level.",
+    "how_to_start": "Termine im Mastermind-Kalender prüfen und live per Zoom dazuschalten.",
+    "prerequisites": "Mastermind-Zugang; Bias-Grundlagen helfen beim Mitverfolgen.",
+    "key_topics": [
+      "Live-Marktanalyse",
+      "Echtzeit-Umsetzung",
+      "Fachfragen stellen",
+      "Footprint-/Analyse-Chart",
+      "Theorie in Praxis"
+    ],
+    "recommended_tutorials": [],
+    "timing_note": "Live-Teilnahme ausdrücklich empfohlen (Fragen direkt möglich); Aufzeichnungen vorhanden, aber live bringt am meisten."
+  },
+  {
+    "label": "FAQ-Calls / Open Floor",
+    "purpose": "Offene Frage-Antwort-Calls (Open Floor), in denen alle Fragen rund um die Ausbildung geklärt werden.",
+    "outcome": "Du bekommst deine individuellen Fragen direkt beantwortet und räumst Verständnislücken aus.",
+    "how_to_start": "Open-Floor-Termin (i.d.R. monatlich) im Ankündigungskanal abpassen und mit eigenen Fragen erscheinen.",
+    "prerequisites": "Mastermind-Zugang.",
+    "key_topics": [
+      "FAQ-Webinare",
+      "Open Floor",
+      "Offene Q&A",
+      "Individuelle Fragen",
+      "Mentorcall"
+    ],
+    "recommended_tutorials": [],
+    "timing_note": "Open Floor meist einmal monatlich; live teilnehmen ist sinnvoll, um eigene Fragen zu stellen - sonst Aufzeichnung."
+  },
+  {
+    "label": "Special Events",
+    "purpose": "Besondere, unregelmäßige Mastermind-Events zu Sonderthemen, Tools oder spontanen Trainings.",
+    "outcome": "Du erhältst Zusatzwissen und Impulse über den Standard-Lehrplan hinaus.",
+    "how_to_start": "Im Mastermind-Ankündigungskanal nach angekündigten Special Events Ausschau halten.",
+    "prerequisites": "Mastermind-Zugang.",
+    "key_topics": [
+      "Sonder-Events",
+      "Spontane Trainings",
+      "Tool-/Bookmap-Webinare",
+      "Zusatzthemen"
+    ],
+    "recommended_tutorials": [],
+    "timing_note": "Termine flexibel und spontan - Kalender im Auge behalten; teils nur live, Aufzeichnungen je nach Event."
+  },
+  {
+    "label": "Footprint-Workshop",
+    "purpose": "Workshop rund um den Footprint-Chart, in dem das Lesen von Orderflow am Footprint geübt wird.",
+    "outcome": "Du lernst, einen Footprint-Chart neben dem Analyse-Chart zu nutzen und Orderflow-Signale für deine Entscheidungen zu lesen.",
+    "how_to_start": "Ankündigung des Footprint-Workshops im Mastermind-Bereich abwarten und teilnehmen.",
+    "prerequisites": "Mastermind-Zugang; Grundverständnis von Volumen hilfreich.",
+    "key_topics": [
+      "Footprint-Chart",
+      "Orderflow lesen",
+      "Footprint + Analyse-Chart",
+      "Live-Footprint-Trading"
+    ],
+    "recommended_tutorials": [],
+    "timing_note": "Findet teils im Rahmen eines Freitags-Footprint-Live-Tradings statt; live empfehlenswert, Aufzeichnung im Mastermind-Bereich."
+  },
+  {
+    "label": "Live Trading Mastermind",
+    "purpose": "Exklusive, teils spontane Live-Trainings (auch abends), um maximal Theorie in Praxis umzusetzen.",
+    "outcome": "Du sammelst intensive Praxis-Eindrücke in Echtzeit und schärfst deine Umsetzung gemeinsam mit dem Team.",
+    "how_to_start": "Nur für Mastermind-Mitglieder - Termine/Spontan-Sessions im Ankündigungskanal verfolgen.",
+    "prerequisites": "Mastermind-Zugang.",
+    "key_topics": [
+      "Exklusive Live-Trainings",
+      "Spontane Abend-Sessions",
+      "Theorie in Praxis",
+      "Eigener Aufzeichnungsbereich"
+    ],
+    "recommended_tutorials": [],
+    "timing_note": "Spontane Termine, auch abends; live ideal, alle Sessions werden aufgezeichnet."
+  },
+  {
+    "label": "Excellence 1:1 (Kaan)",
+    "purpose": "Persönliches 1:1-Mentoring direkt mit Kaan zur Ausbildung zum hauptberuflichen Trader.",
+    "outcome": "Du bekommst individuelles, auf dich zugeschnittenes Mentoring mit personalisierten Aufgaben und persönlicher Performance-Kontrolle.",
+    "how_to_start": "Plätze sind stark begrenzt - bei Verfügbarkeit über die Mastermind anfragen; richtet sich an Trader mit hauptberuflichem Ziel.",
+    "prerequisites": "Fortgeschrittener Stand und Mastermind-Zugang; Plätze begrenzt.",
+    "key_topics": [
+      "1:1-Mentoring mit Kaan",
+      "Personalisierte Aufgaben (Mindset/Orderflow/Analyse)",
+      "Performance-Kontrolle",
+      "Hauptberufliches Trading",
+      "Feinschliff der Edge"
+    ],
+    "recommended_tutorials": [],
+    "timing_note": "Noch nicht verfügbar (coming) - begrenzte Plätze, Qualität über Quantität; rein persönliche Termine, keine Aufzeichnung."
+  }
+]

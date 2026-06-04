@@ -1,0 +1,94 @@
+<h2>Wie soll der „Baum" aussehen?</h2>
+<p class="subtitle">3 Metaphern für die verzweigte Roadmap zum Durchwandern. Welche fühlt sich richtig an? (Farben = Platzhalter, kommen aus euren echten Tokens.)</p>
+
+<style>
+  .sk{background:#0f1115}
+  .node{fill:#15181e;stroke:#2a2f3a;stroke-width:1.5}
+  .node.on{stroke:#F5821F;stroke-width:2.5}
+  .node.lock{stroke:#3a3f4a;stroke-dasharray:4 3}
+  .ln{stroke:#3a3f4a;stroke-width:3;fill:none}
+  .ln.act{stroke:#F5821F}
+  .lbl{fill:#cbd2dd;font:600 9px Inter,sans-serif}
+  .lblo{fill:#F5C518;font:700 8px Inter,sans-serif;letter-spacing:.08em}
+  .cap{font:600 10px Inter}
+  .cards .card-image{padding:0;background:#0f1115;display:flex;align-items:center;justify-content:center;min-height:220px}
+</style>
+
+<div class="cards">
+
+  <!-- A: SKILL TREE -->
+  <div class="card" data-choice="tree" onclick="toggleSelect(this)">
+    <div class="card-image">
+      <svg viewBox="0 0 260 220" class="sk" width="100%" height="220">
+        <path class="ln act" d="M130 28 V70"/>
+        <path class="ln act" d="M130 70 H70 M130 70 H190 M130 70 V110"/>
+        <path class="ln" d="M70 110 V150 M190 110 V150 M130 150 V190"/>
+        <path class="ln" d="M70 110 H40 M190 110 H220"/>
+        <circle class="node on" cx="130" cy="22" r="14"/>
+        <circle class="node on" cx="70" cy="110" r="12"/>
+        <circle class="node on" cx="190" cy="110" r="12"/>
+        <circle class="node" cx="130" cy="130" r="12"/>
+        <circle class="node lock" cx="40" cy="110" r="9"/>
+        <circle class="node lock" cx="220" cy="110" r="9"/>
+        <circle class="node lock" cx="70" cy="165" r="10"/>
+        <circle class="node lock" cx="190" cy="165" r="10"/>
+        <circle class="node lock" cx="130" cy="200" r="10"/>
+        <text class="lblo" x="100" y="18">START</text>
+      </svg>
+    </div>
+    <div class="card-body">
+      <h3>A · Skill-Tree</h3>
+      <p>Wie im Game: ein Stamm, der sich nach unten in Äste teilt. Mastermind = eigene Äste. Sehr „Fortschritt freischalten".</p>
+    </div>
+  </div>
+
+  <!-- B: ADVENTURE / JOURNEY MAP -->
+  <div class="card" data-choice="journey" onclick="toggleSelect(this)">
+    <div class="card-image">
+      <svg viewBox="0 0 260 220" class="sk" width="100%" height="220">
+        <path class="ln act" d="M30 195 C 80 195 60 140 110 140 S 150 90 200 90"/>
+        <path class="ln" d="M200 90 C 240 90 230 50 200 40 S 130 30 120 30"/>
+        <circle class="node on" cx="30" cy="195" r="13"/>
+        <circle class="node on" cx="110" cy="140" r="12"/>
+        <circle class="node on" cx="200" cy="90" r="12"/>
+        <circle class="node lock" cx="200" cy="40" r="10"/>
+        <circle class="node lock" cx="120" cy="30" r="10"/>
+        <path class="ln" d="M110 140 L150 168" stroke-dasharray="3 3"/>
+        <circle class="node lock" cx="158" cy="172" r="8"/>
+        <text class="lblo" x="14" y="178">DU</text>
+      </svg>
+    </div>
+    <div class="card-body">
+      <h3>B · Abenteuer-Karte</h3>
+      <p>Geschwungener Weg wie eine Spiel-Landkarte (Candy-Crush-Style). Man „läuft" Station für Station, Abzweige = Vertiefung. Passt zu Leaflet.</p>
+    </div>
+  </div>
+
+  <!-- C: METRO MAP -->
+  <div class="card" data-choice="metro" onclick="toggleSelect(this)">
+    <div class="card-image">
+      <svg viewBox="0 0 260 220" class="sk" width="100%" height="220">
+        <path class="ln act" d="M25 60 H150 L200 110"/>
+        <path class="ln" d="M25 110 H120 L150 60" stroke="#7a5cff"/>
+        <path class="ln" d="M120 110 L160 150 H230" stroke="#3ddc84"/>
+        <circle class="node on" cx="25" cy="60" r="9"/>
+        <circle class="node on" cx="80" cy="60" r="9"/>
+        <circle class="node on" cx="150" cy="60" r="9"/>
+        <circle class="node" cx="120" cy="110" r="9"/>
+        <circle class="node lock" cx="200" cy="110" r="9"/>
+        <circle class="node lock" cx="160" cy="150" r="8"/>
+        <circle class="node lock" cx="230" cy="150" r="8"/>
+        <text class="lblo" x="20" y="46">FUNDAMENT</text>
+        <text class="lbl" x="158" y="58" fill="#7a5cff">BIAS</text>
+        <text class="lbl" x="170" y="168" fill="#3ddc84">MASTERMIND</text>
+      </svg>
+    </div>
+    <div class="card-body">
+      <h3>C · Metro-/Linienplan</h3>
+      <p>Wie ein U-Bahn-Plan: jede Linie = ein Lern-Track (Fundament, BIAS, Mastermind), Umsteige-Stationen verbinden sie. Sehr übersichtlich bei vielen Modulen.</p>
+    </div>
+  </div>
+
+</div>
+
+<p class="subtitle" style="margin-top:18px">Tipp: A wirkt am meisten wie „Baum mit Abzweigen", B am verspieltesten zum Durchwandern, C am übersichtlichsten bei 500+ Lektionen. Man kann sie auch kombinieren (z. B. Karte als Übersicht, Baum pro Modul).</p>

@@ -1,0 +1,93 @@
+<h2>Vorgeschlagene Roadmap-Struktur</h2>
+<p class="subtitle">Aus Travis rekonstruiert (neue Ausbildungswelt). Stimmt Reihenfolge & Gruppierung? Farben/Design sind noch Platzhalter (kommen aus deinen HTML-Downloads).</p>
+
+<style>
+  .rm-wrap{display:flex;gap:32px;align-items:flex-start;flex-wrap:wrap}
+  .rm-path{position:relative;flex:1;min-width:320px;padding-left:46px}
+  .rm-path:before{content:"";position:absolute;left:18px;top:14px;bottom:14px;width:4px;
+    background:linear-gradient(180deg,#F5821F 0%,#F5821F 60%,#3a3f4a 60%,#3a3f4a 100%);border-radius:4px}
+  .rm-node{position:relative;margin:0 0 22px 0;background:#15181e;border:1px solid #2a2f3a;
+    border-radius:14px;padding:14px 16px}
+  .rm-node:before{content:"";position:absolute;left:-37px;top:18px;width:20px;height:20px;border-radius:50%;
+    background:#0f1115;border:4px solid #F5821F;box-shadow:0 0 0 4px rgba(245,130,31,.15)}
+  .rm-node.done:before{background:#F5821F}
+  .rm-node.locked:before{border-color:#3a3f4a;box-shadow:none}
+  .rm-phase{font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:#F5C518;font-weight:700;margin-bottom:4px}
+  .rm-title{font-size:17px;font-weight:700;color:#fff;margin:0 0 4px}
+  .rm-desc{font-size:13px;color:#9aa3b2;margin:0}
+  .rm-count{display:inline-block;margin-top:8px;font-size:11px;color:#cbd2dd;background:#22272f;
+    border:1px solid #333a46;border-radius:99px;padding:2px 10px}
+  .rm-branch{flex:0 0 290px;min-width:260px;background:#141017;border:1px solid #4a2f1a;border-radius:16px;padding:18px}
+  .rm-branch h3{color:#F5821F;font-size:14px;letter-spacing:.1em;text-transform:uppercase;margin:0 0 4px}
+  .rm-branch .sub{font-size:12px;color:#9aa3b2;margin:0 0 14px}
+  .rm-ext{background:#1b1620;border:1px solid #3a2a44;border-radius:10px;padding:10px 12px;margin-bottom:10px}
+  .rm-ext .t{font-weight:700;color:#e9ddf5;font-size:13px}
+  .rm-ext .d{font-size:11px;color:#9a8fb0;margin-top:2px}
+  .rm-lock{font-size:10px;color:#c9a3f5;border:1px solid #5a3f7a;border-radius:99px;padding:1px 8px;float:right}
+  .rm-wa{margin-top:14px;background:#10241a;border:1px solid #1f5a3a;border-radius:12px;padding:12px}
+  .rm-wa .t{color:#3ddc84;font-weight:700;font-size:13px}
+  .rm-wa .d{font-size:11px;color:#8fbfa6;margin-top:2px}
+</style>
+
+<div class="rm-wrap">
+  <div class="rm-path">
+    <div class="rm-node done">
+      <div class="rm-phase">Phase 1 · Fundament</div>
+      <div class="rm-title">Grundverständnis</div>
+      <p class="rm-desc">Kerzen, Börse, Future-Kontrakte, Wirtschafts­grundlagen, News-Kategorien. Für komplette Anfänger.</p>
+      <span class="rm-count">~70 Lektionen</span>
+    </div>
+    <div class="rm-node">
+      <div class="rm-phase">Phase 2 · Grundlagen der Analyse</div>
+      <div class="rm-title">10 Analyse-Module</div>
+      <p class="rm-desc">Marktphasen · Marktzyklen · Price Action · Volumen · Timeframes · Fundamentale Ereignisse · CRV · Handelssessions · Kontextbestimmung · Spielfeldanalyse vs. BIAS.</p>
+      <span class="rm-count">10 Module · u.a. Price Action 52 L</span>
+    </div>
+    <div class="rm-node">
+      <div class="rm-phase">Phase 3 · Herzstück</div>
+      <div class="rm-title">BIAS Mastery</div>
+      <p class="rm-desc">Tagesrange · Marktphänomene & fundamentale Einflüsse · BIAS-Charakteristiken (großer Praxisteil) · weiterführende Price Action.</p>
+      <span class="rm-count">150–200 Lektionen</span>
+    </div>
+    <div class="rm-node locked">
+      <div class="rm-phase">Phase 4 · Anwendung</div>
+      <div class="rm-title">Orderflow Mastery (Workshops)</div>
+      <p class="rm-desc">9 Workshop-Tage, 40–45h. Kaans kompletter Handelsansatz in der Tiefe.</p>
+      <span class="rm-count">40–45 Stunden</span>
+    </div>
+    <div class="rm-node locked">
+      <div class="rm-phase">Phase 5 · Laufend</div>
+      <div class="rm-title">Erweiternde Ausbildungswelt</div>
+      <p class="rm-desc">Wöchentlich neue Inhalte, Spielfeldanalysen, Live-Tradings, FAQs.</p>
+      <span class="rm-count">fortlaufend</span>
+    </div>
+  </div>
+
+  <div class="rm-branch">
+    <h3>Mastermind-Erweiterung</h3>
+    <p class="sub">Schaltet zusätzliche Knoten frei (baut auf Orderflow Mastery auf).</p>
+    <div class="rm-ext"><span class="rm-lock">Mastermind</span><div class="t">Live Trading Mastermind</div><div class="d">Aufzeichnungen + Live-Sessions</div></div>
+    <div class="rm-ext"><span class="rm-lock">Mastermind</span><div class="t">Webinare & Special Events</div><div class="d">inkl. Bookmap-Webinare</div></div>
+    <div class="rm-ext"><span class="rm-lock">Mastermind</span><div class="t">FAQ Mastermind</div><div class="d">vertiefende Antworten</div></div>
+
+    <div class="rm-wa">
+      <div class="t">◐ Orderflow Mastery · Organisation</div>
+      <div class="d">Optionaler Bereich mit WhatsApp-Verlinkung für Zugänge & Orga.</div>
+    </div>
+  </div>
+</div>
+
+<div class="options" style="margin-top:26px">
+  <div class="option" data-choice="ok" onclick="toggleSelect(this)">
+    <div class="letter">A</div>
+    <div class="content"><h3>Struktur passt so</h3><p>Reihenfolge & Gruppierung sind richtig — weiter zum visuellen Stil der Roadmap.</p></div>
+  </div>
+  <div class="option" data-choice="order" onclick="toggleSelect(this)">
+    <div class="letter">B</div>
+    <div class="content"><h3>Reihenfolge/Phasen anders</h3><p>Ich sag dir im Chat, was umsortiert/umbenannt gehört.</p></div>
+  </div>
+  <div class="option" data-choice="split" onclick="toggleSelect(this)">
+    <div class="letter">C</div>
+    <div class="content"><h3>Zwei getrennte Roadmaps</h3><p>Orderflow Mastery und Mastermind je eigene Roadmap statt einer mit Freischaltung.</p></div>
+  </div>
+</div>

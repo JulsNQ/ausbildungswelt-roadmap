@@ -1,0 +1,114 @@
+{
+  "fundament": {
+    "name": "Gemeinsames Fundament",
+    "note": "jede Welt startet hier",
+    "mods": [
+      "Onboarding",
+      "Grundverstaendnis (Chart + Fundamental)",
+      "Grundlagen-Analyse (Marktphasen, PA, Volumen, Sessions, ATR, Kontext)",
+      "Spielfeldanalyse",
+      "Technische Grundlagen (ATAS, Bookmap, Datenfeed)"
+    ]
+  },
+  "wege": [
+    {
+      "id": "scalping",
+      "name": "Scalping-Welt",
+      "sub": "Traivend Scalping - 498 L",
+      "color": "#f6a823",
+      "mods": [
+        "Die entscheidenden Kernfaktoren",
+        "Die Ausfuehrung - Das Management",
+        "THE SECRET - Der Orderflow",
+        "Fortgeschrittenes Fundament",
+        "Overtrading Webinar",
+        "Die Handelsstrategien",
+        "Vertiefung - Das Research",
+        "Der Tradingplan",
+        "Die Tradingpsychologie",
+        "Umsetzung ins Echtgeld (EK/FK)",
+        "Skalierung & DEIN Weg",
+        "Abschluss"
+      ]
+    },
+    {
+      "id": "intraday",
+      "name": "Intradaywelt",
+      "sub": "Intraday allgemein - 274 L",
+      "color": "#38bdf8",
+      "mods": [
+        "Einfuehrung",
+        "Smart Money Concept",
+        "Bias",
+        "Edge Schmiede",
+        "Handelssysteme",
+        "Indikatoren",
+        "Management",
+        "Marktzyklen & Handelssessions",
+        "Mindset",
+        "Abschluss Intraday-Welt"
+      ]
+    },
+    {
+      "id": "dominik",
+      "name": "Intraday - Dominiks Edge",
+      "sub": "89 L - SMC/ICT",
+      "color": "#34d399",
+      "mods": [
+        "Einfuehrung Dominiks Edge",
+        "Orderbloecke",
+        "Breakerbloecke",
+        "FVG & iFVG",
+        "Liquiditaet",
+        "Data High/Low",
+        "VWAP",
+        "SMT",
+        "Abschluss"
+      ]
+    },
+    {
+      "id": "bias",
+      "name": "BIAS Mastery",
+      "sub": "509 L - Herzstueck",
+      "color": "#a78bfa",
+      "mods": [
+        "Technik (TradingView)",
+        "Price Action (78)",
+        "Volumen",
+        "Handelssessions",
+        "Tagesrange",
+        "Marktphaenomene & fund. Einfluesse",
+        "Bias-Charakteristiken (140)",
+        "Locations, Key Levels & Alarme",
+        "Gewichtung der Faktoren",
+        "Bias-System v1",
+        "Praxisteil der Bias-Analyse",
+        "Bias-System v2",
+        "Anwendung in der Praxis",
+        "Schluss"
+      ]
+    }
+  ],
+  "finale": {
+    "name": "Finale Phase (gemeinsam)",
+    "mods": [
+      "Research-Welt (Orderflow, FPC, Struktur, Bias)",
+      "Umsetzung ins Echtgeld",
+      "Skalierung",
+      "Abschluss"
+    ]
+  },
+  "mastermind": {
+    "name": "Mastermind (parallel)",
+    "color": "#f472b6",
+    "mods": [
+      "Sonntags-Sonderwebinare",
+      "Woechentl. Live-Tradings",
+      "FAQ-Calls / Open Floor",
+      "Special Events",
+      "Footprint-Workshop",
+      "Live Trading Mastermind",
+      "Excellence 1:1 (Kaan)"
+    ]
+  }
+}
