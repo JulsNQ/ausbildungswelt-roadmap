@@ -60,7 +60,7 @@ export const DialogContent = React.forwardRef<
   return (
     <div className="fixed inset-0 z-50 flex items-center justify-center p-4">
       <motion.div
-        className="absolute inset-0 bg-background/80 backdrop-blur-sm"
+        className="absolute inset-0 bg-background/70 backdrop-blur-md"
         initial={{ opacity: 0 }}
         animate={{ opacity: 1 }}
         exit={{ opacity: 0 }}
@@ -72,7 +72,7 @@ export const DialogContent = React.forwardRef<
         role="dialog"
         aria-modal="true"
         className={cn(
-          "relative z-10 w-full max-w-lg rounded-lg border border-border bg-card text-card-foreground shadow-lg",
+          "glass-strong relative z-10 w-full max-w-lg rounded-3xl text-card-foreground",
           className,
         )}
         initial={{ opacity: 0, scale: 0.96, y: 8 }}
@@ -108,7 +108,7 @@ export const DialogTitle = React.forwardRef<
   <h2
     ref={ref}
     className={cn(
-      "text-lg font-semibold leading-tight tracking-tight text-foreground",
+      "font-display text-lg font-bold leading-tight tracking-tight text-foreground",
       className,
     )}
     {...props}

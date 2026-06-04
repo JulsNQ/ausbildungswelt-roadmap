@@ -152,7 +152,7 @@ function renderInline(text: string, keyPrefix: string): React.ReactNode[] {
     if (!part) return;
     if (part.startsWith("**") && part.endsWith("**")) {
       out.push(
-        <strong key={`${keyPrefix}-b-${i}`} className="font-semibold text-foreground">
+        <strong key={`${keyPrefix}-b-${i}`} className="font-display font-semibold text-foreground">
           {part.slice(2, -2)}
         </strong>,
       );
@@ -210,15 +210,15 @@ function PhaseChips({
           type="button"
           onClick={() => onJump(p.number)}
           className={cn(
-            "group inline-flex items-center gap-1.5 rounded-md border border-border bg-card-elevated px-2 py-1",
-            "text-xs font-medium text-card-foreground transition-colors hover:bg-muted",
+            "group inline-flex items-center gap-1.5 rounded-full border border-[hsl(var(--hairline))] bg-[hsl(0_0%_100%/0.03)] px-2.5 py-1",
+            "text-xs font-medium text-card-foreground transition-all hover:-translate-y-0.5 hover:bg-[hsl(0_0%_100%/0.06)]",
             "focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-1 focus-visible:ring-offset-background",
           )}
           title={`Zu Phase ${p.number} springen`}
         >
-          <span className="h-2 w-2 shrink-0 rounded-full bg-primary" aria-hidden />
+          <span className="h-2 w-2 shrink-0 rounded-full bg-primary shadow-glow-sm" aria-hidden />
           <span className="max-w-[12rem] truncate">Phase {p.number}: {p.title}</span>
-          <MapPin className="h-3 w-3 shrink-0 text-muted-foreground transition-colors group-hover:text-foreground" />
+          <MapPin className="h-3 w-3 shrink-0 text-muted-foreground transition-colors group-hover:text-primary" />
         </button>
       ))}
     </div>
@@ -245,17 +245,17 @@ function MessageBubble({
       className={cn("flex gap-2.5", isUser ? "justify-end" : "justify-start")}
     >
       {!isUser && (
-        <div className="mt-0.5 flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-primary/15 text-primary">
+        <div className="mt-0.5 flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-primary/12 text-primary shadow-glow-sm">
           <Bot className="h-4 w-4" />
         </div>
       )}
 
       <div
         className={cn(
-          "max-w-[82%] rounded-lg px-3 py-2",
+          "max-w-[82%] rounded-2xl px-3.5 py-2.5",
           isUser
-            ? "rounded-br-sm bg-primary text-primary-foreground"
-            : "rounded-bl-sm border border-border bg-card-elevated text-card-foreground",
+            ? "rounded-br-md bg-gradient-to-b from-primary-glow to-primary text-primary-foreground shadow-glow-sm"
+            : "glass rounded-bl-md text-card-foreground",
         )}
       >
         <MessageContent content={message.content} />
@@ -265,7 +265,7 @@ function MessageBubble({
       </div>
 
       {isUser && (
-        <div className="mt-0.5 flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-secondary text-foreground">
+        <div className="mt-0.5 flex h-7 w-7 shrink-0 items-center justify-center rounded-full border border-[hsl(var(--hairline))] bg-[hsl(0_0%_100%/0.03)] text-foreground">
           <User2 className="h-4 w-4" />
         </div>
       )}
@@ -277,10 +277,10 @@ function MessageBubble({
 function TypingIndicator() {
   return (
     <div className="flex gap-2.5">
-      <div className="mt-0.5 flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-primary/15 text-primary">
+      <div className="mt-0.5 flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-primary/12 text-primary shadow-glow-sm">
         <Bot className="h-4 w-4" />
       </div>
-      <div className="flex items-center gap-1 rounded-lg rounded-bl-sm border border-border bg-card-elevated px-3 py-3">
+      <div className="glass flex items-center gap-1 rounded-2xl rounded-bl-md px-3.5 py-3">
         {[0, 1, 2].map((i) => (
           <motion.span
             key={i}
@@ -389,12 +389,12 @@ function SupportChat({
       <SheetContent className="max-w-md">
         <SheetHeader>
           <div className="flex items-center gap-2.5">
-            <div className="flex h-9 w-9 shrink-0 items-center justify-center rounded-lg bg-primary/15 text-primary">
+            <div className="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl bg-primary/12 text-primary shadow-glow-sm">
               <Bot className="h-5 w-5" />
             </div>
             <div className="flex min-w-0 flex-col">
-              <SheetTitle>Roadmap-Lotse</SheetTitle>
-              <span className="text-xs text-muted-foreground">
+              <SheetTitle className="font-display font-bold tracking-tight">Roadmap-Lotse</SheetTitle>
+              <span className="eyebrow text-muted-foreground">
                 Hilft dir bei der Orientierung
               </span>
             </div>
@@ -402,7 +402,7 @@ function SupportChat({
               type="button"
               onClick={() => onOpenChange(false)}
               aria-label="Chat schließen"
-              className="ml-auto flex h-9 w-9 shrink-0 items-center justify-center rounded-full border border-border text-muted-foreground transition hover:bg-card-elevated hover:text-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary"
+              className="ml-auto flex h-9 w-9 shrink-0 items-center justify-center rounded-full border border-[hsl(var(--glass-border))] text-muted-foreground transition hover:bg-[hsl(0_0%_100%/0.04)] hover:text-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary"
             >
               <X className="h-5 w-5" />
             </button>
@@ -424,14 +424,16 @@ function SupportChat({
         </ScrollArea>
 
         {/* Quick-Replies – ein-/ausklappbar, anfangs zu */}
-        <div className="border-t border-border px-4">
+        <div className="border-t border-[hsl(var(--hairline))] px-4">
           <button
             type="button"
             onClick={() => setShowQuick((o) => !o)}
             aria-expanded={showQuick}
-            className="flex w-full items-center gap-1.5 py-2.5 text-xs font-medium uppercase tracking-wide text-muted-foreground transition-colors hover:text-foreground"
+            className="eyebrow flex w-full items-center gap-2 py-2.5 text-muted-foreground transition-colors hover:text-foreground"
           >
-            <Sparkles className="h-3.5 w-3.5 text-primary" />
+            <span className="flex h-6 w-6 items-center justify-center rounded-md bg-primary/12 text-primary">
+              <Sparkles className="h-3.5 w-3.5" />
+            </span>
             Schnellfragen
             <ChevronDown className={cn("ml-auto h-4 w-4 transition", showQuick && "rotate-180")} />
           </button>
@@ -456,13 +458,15 @@ function SupportChat({
                           void send(qr.question);
                         }}
                         className={cn(
-                          "inline-flex items-center gap-1.5 rounded-md border border-border bg-card-elevated px-2.5 py-1.5",
-                          "text-xs font-medium text-card-foreground transition-colors hover:bg-muted",
+                          "inline-flex items-center gap-1.5 rounded-full border border-[hsl(var(--hairline))] bg-[hsl(0_0%_100%/0.03)] py-1 pl-1 pr-2.5",
+                          "text-xs font-medium text-card-foreground transition-all hover:-translate-y-0.5 hover:bg-[hsl(0_0%_100%/0.06)]",
                           "focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-1 focus-visible:ring-offset-background",
                           "disabled:pointer-events-none disabled:opacity-50",
                         )}
                       >
-                        <Icon className="h-3.5 w-3.5 text-primary" />
+                        <span className="flex h-6 w-6 items-center justify-center rounded-full bg-primary/12 text-primary">
+                          <Icon className="h-3.5 w-3.5" />
+                        </span>
                         {qr.label}
                       </button>
                     );
@@ -476,7 +480,7 @@ function SupportChat({
         {/* Eingabe */}
         <form
           onSubmit={handleSubmit}
-          className="flex items-center gap-2 border-t border-border p-4"
+          className="flex items-center gap-2 border-t border-[hsl(var(--hairline))] p-4"
         >
           <Input
             ref={inputRef}
@@ -491,6 +495,7 @@ function SupportChat({
             size="icon"
             disabled={isThinking || input.trim() === ""}
             aria-label="Senden"
+            className="rounded-xl bg-gradient-to-b from-primary-glow to-primary text-primary-foreground shadow-glow-sm transition-all hover:-translate-y-px hover:shadow-glow disabled:translate-y-0 disabled:shadow-none"
           >
             <ArrowUp className="h-4 w-4" />
           </Button>

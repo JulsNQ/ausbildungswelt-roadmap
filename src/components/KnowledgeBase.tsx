@@ -182,12 +182,14 @@ function KnowledgeBase({ open, onOpenChange }: KnowledgeBaseProps) {
         {/* Ein gemeinsamer Scroll-Container — Suche/Vorschläge/Tabs scrollen mit. */}
         <ScrollArea ref={scrollRef} className="flex-1">
         {/* Kopf: Titel + Schließen (bleibt oben sichtbar) */}
-        <DialogHeader className="sticky top-0 z-20 flex-row items-start justify-between gap-4 border-b border-border bg-card p-5">
+        <DialogHeader className="sticky top-0 z-20 flex-row items-start justify-between gap-4 border-b border-[hsl(var(--hairline))] glass-strong p-5">
           <div className="flex flex-col gap-1.5">
-            <DialogTitle className="flex flex-wrap items-center gap-2">
-              <BookOpen className="h-5 w-5 text-primary" aria-hidden />
+            <DialogTitle className="flex flex-wrap items-center gap-2 font-display font-extrabold tracking-tight">
+              <span className="flex h-6 w-6 items-center justify-center rounded-md bg-primary/12 text-primary">
+                <BookOpen className="h-3.5 w-3.5" aria-hidden />
+              </span>
               Wissensdatenbank
-              <span className="inline-flex items-center gap-1 rounded-full border border-primary/40 bg-primary/10 px-2 py-0.5 text-[10px] font-bold uppercase tracking-wide text-primary">
+              <span className="eyebrow inline-flex items-center gap-1 rounded-full border border-primary/30 bg-primary/10 px-2.5 py-1 text-primary shadow-glow-sm">
                 <Sparkles className="h-3 w-3" /> KI-gestützt
               </span>
             </DialogTitle>
@@ -199,14 +201,14 @@ function KnowledgeBase({ open, onOpenChange }: KnowledgeBaseProps) {
             type="button"
             onClick={() => onOpenChange(false)}
             aria-label="Schließen"
-            className="rounded-md p-1.5 text-muted-foreground transition-colors hover:bg-secondary hover:text-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
+            className="rounded-xl p-1.5 text-muted-foreground transition-all hover:bg-[hsl(0_0%_100%/0.04)] hover:text-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
           >
             <X className="h-4 w-4" aria-hidden />
           </button>
         </DialogHeader>
 
         {/* Suchfeld */}
-        <div className="border-b border-border p-5 pb-4">
+        <div className="border-b border-[hsl(var(--hairline))] p-5 pb-4">
           <div className="relative">
             <Search
               className="pointer-events-none absolute left-3 top-1/2 h-4 w-4 -translate-y-1/2 text-muted-foreground"
@@ -224,7 +226,7 @@ function KnowledgeBase({ open, onOpenChange }: KnowledgeBaseProps) {
                 type="button"
                 onClick={() => setQuery("")}
                 aria-label="Suche leeren"
-                className="absolute right-2.5 top-1/2 -translate-y-1/2 rounded-md p-1 text-muted-foreground transition-colors hover:bg-secondary hover:text-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
+                className="absolute right-2.5 top-1/2 -translate-y-1/2 rounded-lg p-1 text-muted-foreground transition-all hover:bg-[hsl(0_0%_100%/0.04)] hover:text-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
               >
                 <X className="h-3.5 w-3.5" aria-hidden />
               </button>
@@ -238,7 +240,7 @@ function KnowledgeBase({ open, onOpenChange }: KnowledgeBaseProps) {
                 key={s.label}
                 type="button"
                 onClick={() => handleSuggestionClick(s)}
-                className="rounded-md border border-border bg-card-elevated px-2.5 py-1 text-xs font-medium text-card-foreground transition-colors hover:border-primary hover:bg-primary/10 hover:text-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
+                className="rounded-full border border-[hsl(var(--hairline))] bg-[hsl(0_0%_100%/0.03)] px-2.5 py-1 text-xs font-medium text-card-foreground transition-all hover:-translate-y-0.5 hover:border-primary/40 hover:bg-primary/10 hover:text-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
               >
                 {s.label}
               </button>
@@ -246,7 +248,7 @@ function KnowledgeBase({ open, onOpenChange }: KnowledgeBaseProps) {
           </div>
 
           {/* Tab-Umschalter */}
-          <div className="mt-4 flex items-center gap-1 rounded-lg border border-border bg-background-secondary p-1">
+          <div className="mt-4 flex items-center gap-1 rounded-2xl border border-[hsl(var(--hairline))] bg-[hsl(0_0%_100%/0.02)] p-1">
             <TabButton
               active={tab === "faq"}
               onClick={() => setTab("faq")}
@@ -302,10 +304,10 @@ function TabButton({ active, onClick, icon, label, count }: TabButtonProps) {
       onClick={onClick}
       aria-pressed={active}
       className={cn(
-        "flex flex-1 items-center justify-center gap-2 rounded-md px-3 py-1.5 text-sm font-medium transition-colors",
+        "flex flex-1 items-center justify-center gap-2 rounded-xl px-3 py-1.5 text-sm font-medium transition-all",
         "focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring",
         active
-          ? "bg-card-elevated text-foreground shadow-sm"
+          ? "glass text-foreground shadow-glow-sm"
           : "text-muted-foreground hover:text-foreground",
       )}
     >
@@ -313,7 +315,7 @@ function TabButton({ active, onClick, icon, label, count }: TabButtonProps) {
       <span>{label}</span>
       <Badge
         variant={active ? "secondary" : "outline"}
-        className="ml-0.5 px-1.5"
+        className="ml-0.5 px-1.5 nums"
       >
         {count}
       </Badge>
@@ -339,7 +341,7 @@ function FaqList({ items, query }: { items: FaqEntry[]; query: string }) {
         return (
           <li
             key={faq.q}
-            className="overflow-hidden rounded-lg border border-border bg-background-secondary"
+            className="overflow-hidden rounded-2xl border border-[hsl(var(--hairline))] bg-[hsl(0_0%_100%/0.02)] transition-all hover:border-[hsl(var(--glass-border))]"
           >
             <button
               type="button"
@@ -347,9 +349,9 @@ function FaqList({ items, query }: { items: FaqEntry[]; query: string }) {
                 setOpenIndex((prev) => (prev === i ? null : i))
               }
               aria-expanded={isOpen}
-              className="flex w-full items-center justify-between gap-3 px-4 py-3 text-left transition-colors hover:bg-card-elevated focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-ring"
+              className="flex w-full items-center justify-between gap-3 px-4 py-3 text-left transition-colors hover:bg-[hsl(0_0%_100%/0.03)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-ring"
             >
-              <span className="text-sm font-medium text-foreground">
+              <span className="font-display text-sm font-bold tracking-tight text-foreground">
                 {faq.q}
               </span>
               <ChevronDown
@@ -411,9 +413,9 @@ function GlossaryList({
       {items.map((entry) => (
         <li
           key={entry.term}
-          className="rounded-lg border border-border bg-background-secondary p-4"
+          className="rounded-2xl border border-[hsl(var(--hairline))] bg-[hsl(0_0%_100%/0.02)] p-4 transition-all hover:border-[hsl(var(--glass-border))]"
         >
-          <h3 className="text-sm font-semibold text-foreground">
+          <h3 className="font-display text-sm font-bold tracking-tight text-foreground">
             {highlight(entry.term, query)}
           </h3>
           <p className="mt-1.5 text-sm leading-relaxed text-muted-foreground">
@@ -421,13 +423,13 @@ function GlossaryList({
           </p>
           {entry.related && entry.related.length > 0 ? (
             <div className="mt-3 flex flex-wrap items-center gap-1.5">
-              <span className="text-xs text-muted-foreground">Verwandt:</span>
+              <span className="eyebrow text-muted-foreground">Verwandt</span>
               {entry.related.map((rel) => (
                 <button
                   key={rel}
                   type="button"
                   onClick={() => onRelatedClick(rel)}
-                  className="rounded-md border border-border bg-transparent px-2 py-0.5 text-xs font-medium text-foreground transition-colors hover:border-primary hover:bg-primary/10 hover:text-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
+                  className="rounded-full border border-[hsl(var(--hairline))] bg-[hsl(0_0%_100%/0.03)] px-2.5 py-1 text-xs font-medium text-foreground transition-all hover:-translate-y-0.5 hover:border-primary/40 hover:bg-primary/10 hover:text-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
                 >
                   {rel}
                 </button>
@@ -466,11 +468,11 @@ function highlight(text: string, query: string): React.ReactNode {
 function EmptyState({ query }: { query: string }) {
   return (
     <div className="flex flex-col items-center justify-center gap-3 py-16 text-center">
-      <div className="rounded-full border border-border bg-background-secondary p-3">
+      <div className="glass rounded-full p-3">
         <Search className="h-5 w-5 text-muted-foreground" aria-hidden />
       </div>
       <div>
-        <p className="text-sm font-medium text-foreground">
+        <p className="font-display text-sm font-bold tracking-tight text-foreground">
           Keine Treffer gefunden
         </p>
         <p className="mt-1 text-sm text-muted-foreground">

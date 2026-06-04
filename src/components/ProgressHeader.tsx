@@ -55,42 +55,40 @@ export function ProgressHeader({
   };
 
   return (
-    <header className="sticky top-0 z-40 w-full border-b border-border bg-background/80 backdrop-blur supports-[backdrop-filter]:bg-background/60">
+    <header className="sticky top-0 z-40 w-full border-b border-[hsl(var(--hairline))] bg-background/70 backdrop-blur-xl">
       <div className="mx-auto flex h-16 max-w-7xl items-center gap-4 px-4 sm:px-6">
         {/* Marke (links) */}
-        <div className="flex shrink-0 items-center gap-2.5">
+        <div className="flex shrink-0 items-center gap-3">
           <div
             aria-hidden
-            className="flex h-9 w-9 items-center justify-center rounded-lg bg-primary/15"
+            className="flex h-10 w-10 items-center justify-center rounded-xl bg-gradient-to-br from-primary-glow to-primary text-primary-foreground shadow-glow-sm"
           >
-            <TrendingUp className="h-5 w-5 text-primary" strokeWidth={2.75} />
+            <TrendingUp className="h-5 w-5" strokeWidth={2.75} />
           </div>
-          <div className="flex min-w-0 flex-col leading-none">
-            <span className="text-sm font-extrabold tracking-wide text-foreground">
+          <div className="flex min-w-0 flex-col gap-1 leading-none">
+            <span className="font-display text-sm font-extrabold tracking-wide text-foreground">
               TRAIVEND
             </span>
-            <span className="text-[10px] font-bold tracking-[0.2em] text-primary">
-              AUSBILDUNGSWELT
-            </span>
+            <span className="eyebrow text-primary">Ausbildungswelt</span>
           </div>
         </div>
 
         {/* Gesamtfortschritt (Mitte) – phasenbasiert */}
         <div className="hidden min-w-0 flex-1 items-center gap-3 md:flex">
-          <div className="min-w-0 flex-1">
-            <div className="mb-1 flex items-center justify-between gap-2">
-              <span className="truncate text-xs font-medium text-muted-foreground">
+          <div className="mx-auto min-w-0 max-w-md flex-1">
+            <div className="mb-1.5 flex items-center justify-between gap-2">
+              <span className="eyebrow truncate text-muted-foreground">
                 Gesamtfortschritt
               </span>
-              <span className="shrink-0 text-xs font-semibold tabular-nums text-foreground">
-                Phase {currentPhase}
-                <span className="text-muted-foreground"> / </span>
+              <span className="nums shrink-0 text-xs font-semibold text-muted-foreground">
+                Phase <span className="text-foreground">{currentPhase}</span>
+                <span className="mx-0.5">/</span>
                 {totalPhases}
-                <span className="ml-1.5 text-primary">{pct}%</span>
+                <span className="ml-2 font-bold text-primary">{pct}%</span>
               </span>
             </div>
             <div
-              className="h-2 w-full overflow-hidden rounded-full bg-secondary"
+              className="h-1.5 w-full overflow-hidden rounded-full bg-secondary/70"
               role="progressbar"
               aria-valuemin={0}
               aria-valuemax={100}
@@ -98,10 +96,10 @@ export function ProgressHeader({
               aria-label="Gesamtfortschritt der Ausbildung"
             >
               <motion.div
-                className="h-full rounded-full bg-primary"
+                className="h-full rounded-full bg-gradient-to-r from-primary to-primary-glow shadow-[0_0_12px_hsl(var(--primary)/0.65)]"
                 initial={{ width: 0 }}
                 animate={{ width: `${pct}%` }}
-                transition={{ duration: 0.6, ease: [0.16, 1, 0.3, 1] }}
+                transition={{ duration: 0.8, ease: [0.16, 1, 0.3, 1] }}
               />
             </div>
           </div>
@@ -115,7 +113,7 @@ export function ProgressHeader({
             onClick={toggleTheme}
             aria-label="Hell/Dunkel umschalten"
             title={isDark ? "Zu Light Mode wechseln" : "Zu Dark Mode wechseln"}
-            className="flex h-9 w-9 items-center justify-center rounded-full border border-border text-muted-foreground transition hover:bg-card-elevated hover:text-foreground"
+            className="flex h-9 w-9 items-center justify-center rounded-xl border border-[hsl(var(--glass-border))] text-muted-foreground transition hover:bg-[hsl(0_0%_100%/0.05)] hover:text-foreground"
           >
             {isDark ? <Sun className="h-5 w-5" /> : <Moon className="h-5 w-5" />}
           </button>
@@ -152,17 +150,17 @@ export function ProgressHeader({
       </div>
 
       {/* Fortschritt auf kleinen Viewports (unter der Bar) – phasenbasiert */}
-      <div className="border-t border-border px-4 py-2 md:hidden">
-        <div className="mb-1 flex items-center justify-between gap-2">
-          <span className="truncate text-xs font-medium text-muted-foreground">
+      <div className="border-t border-[hsl(var(--hairline))] px-4 py-2.5 md:hidden">
+        <div className="mb-1.5 flex items-center justify-between gap-2">
+          <span className="eyebrow truncate text-muted-foreground">
             Phase {currentPhase} / {totalPhases}
           </span>
-          <span className="shrink-0 text-xs font-semibold tabular-nums text-foreground">
+          <span className="nums shrink-0 text-xs font-bold text-primary">
             {pct}%
           </span>
         </div>
         <div
-          className="h-2 w-full overflow-hidden rounded-full bg-secondary"
+          className="h-1.5 w-full overflow-hidden rounded-full bg-secondary/70"
           role="progressbar"
           aria-valuemin={0}
           aria-valuemax={100}
@@ -170,10 +168,10 @@ export function ProgressHeader({
           aria-label="Gesamtfortschritt der Ausbildung"
         >
           <motion.div
-            className="h-full rounded-full bg-primary"
+            className="h-full rounded-full bg-gradient-to-r from-primary to-primary-glow shadow-[0_0_12px_hsl(var(--primary)/0.65)]"
             initial={{ width: 0 }}
             animate={{ width: `${pct}%` }}
-            transition={{ duration: 0.6, ease: [0.16, 1, 0.3, 1] }}
+            transition={{ duration: 0.8, ease: [0.16, 1, 0.3, 1] }}
           />
         </div>
       </div>

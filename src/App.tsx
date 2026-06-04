@@ -50,7 +50,15 @@ export default function App() {
     curriculum.nodes.find((n) => n.id === selectedNodeId) ?? null;
 
   return (
-    <div className="min-h-screen bg-background text-foreground">
+    <div className="relative min-h-screen bg-background text-foreground">
+      {/* Atmosphärischer Hintergrund: Glow + feines Raster + Grain + Vignette */}
+      <div aria-hidden className="pointer-events-none fixed inset-0 -z-10 overflow-hidden">
+        <div className="absolute inset-0 bg-glow" />
+        <div className="absolute inset-0 bg-grid" />
+        <div className="absolute inset-0 bg-grain" />
+        <div className="absolute inset-x-0 bottom-0 h-1/2 bg-gradient-to-t from-background via-background/70 to-transparent" />
+      </div>
+
       <ProgressHeader
         curriculum={curriculum}
         progress={progress}
@@ -60,7 +68,7 @@ export default function App() {
         onOpenKB={() => setKbOpen(true)}
       />
 
-      <main className="mx-auto w-full max-w-7xl px-4 py-6 sm:px-6">
+      <main className="relative mx-auto w-full max-w-7xl px-4 py-8 sm:px-6 sm:py-10">
         <PhaseRoadmap onSelectNode={setSelectedNodeId} />
       </main>
 

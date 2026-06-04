@@ -38,7 +38,7 @@ export function Tooltip({
           <motion.span
             role="tooltip"
             className={cn(
-              "pointer-events-none absolute z-50 whitespace-nowrap rounded-md border border-border bg-card-elevated px-2.5 py-1.5 text-xs font-medium text-card-foreground shadow-md",
+              "glass-strong pointer-events-none absolute z-50 whitespace-nowrap rounded-lg px-2.5 py-1.5 text-xs font-medium text-card-foreground",
               sideClasses[side],
               className,
             )}

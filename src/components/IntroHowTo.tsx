@@ -14,18 +14,22 @@ export default function IntroHowTo({ intro }: { intro: string }) {
       initial={{ opacity: 0, y: 12 }}
       animate={{ opacity: 1, y: 0 }}
       transition={{ duration: 0.4, ease: "easeOut" }}
-      className="rounded-2xl border border-border bg-card-elevated shadow-sm"
+      className="glass-strong relative overflow-hidden rounded-2xl"
     >
-      <div className="p-5 sm:p-7">
+      <div
+        aria-hidden
+        className="pointer-events-none absolute -right-16 -top-16 h-48 w-48 rounded-full bg-primary/10 blur-3xl"
+      />
+      <div className="relative p-5 sm:p-7">
         <div className="flex items-start gap-3">
-          <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-primary/12 text-primary">
+          <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-primary/12 text-primary shadow-glow-sm">
             <Eye className="h-5 w-5" />
           </span>
           <div className="min-w-0">
-            <p className="text-xs font-medium uppercase tracking-wider text-muted-foreground">
+            <p className="eyebrow text-muted-foreground">
               Dein Wegweiser
             </p>
-            <h2 className="mt-0.5 text-lg font-semibold leading-tight tracking-tight text-foreground sm:text-xl">
+            <h2 className="mt-1 font-display text-xl font-extrabold leading-tight tracking-tight text-foreground sm:text-2xl">
               So funktioniert der Leitfaden
             </h2>
           </div>
@@ -40,11 +44,13 @@ export default function IntroHowTo({ intro }: { intro: string }) {
             <span
               key={label}
               className={cn(
-                "inline-flex items-center gap-1.5 rounded-full border border-border",
-                "bg-background-secondary px-3 py-1.5 text-xs font-medium text-foreground",
+                "inline-flex items-center gap-1.5 rounded-full border border-[hsl(var(--hairline))]",
+                "bg-[hsl(0_0%_100%/0.03)] px-2.5 py-1 text-xs font-medium text-foreground transition hover:-translate-y-0.5",
               )}
             >
-              <Icon className="h-3.5 w-3.5 text-primary" />
+              <span className="flex h-6 w-6 items-center justify-center rounded-md bg-primary/12 text-primary">
+                <Icon className="h-3.5 w-3.5" />
+              </span>
               {label}
             </span>
           ))}

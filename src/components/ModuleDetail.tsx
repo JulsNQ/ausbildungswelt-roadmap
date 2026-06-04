@@ -66,10 +66,12 @@ function Section({
 }) {
   if (hidden) return null;
   return (
-    <section className="space-y-2">
+    <section className="space-y-2.5">
       <div className="flex items-center gap-2">
-        <Icon className="h-4 w-4 text-primary" />
-        <h3 className="text-sm font-semibold tracking-tight text-foreground">
+        <span className="flex h-6 w-6 items-center justify-center rounded-md bg-primary/12 text-primary">
+          <Icon className="h-3.5 w-3.5" />
+        </span>
+        <h3 className="font-display text-sm font-bold tracking-tight text-foreground">
           {title}
         </h3>
       </div>
@@ -95,9 +97,9 @@ function NodeChip({
       type="button"
       onClick={onClick}
       className={cn(
-        "inline-flex max-w-full items-center gap-1.5 rounded-md border border-border bg-background-secondary px-2 py-1",
-        "text-xs font-medium text-card-foreground transition-colors",
-        "hover:bg-muted focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring",
+        "inline-flex max-w-full items-center gap-1.5 rounded-full border border-[hsl(var(--hairline))] bg-[hsl(0_0%_100%/0.03)] px-2.5 py-1",
+        "text-xs font-medium text-card-foreground transition",
+        "hover:border-primary/50 hover:text-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring",
       )}
     >
       {color ? (
@@ -200,22 +202,22 @@ export default function ModuleDetail({
               {(node.lessonCount != null ||
                 node.durationLabel ||
                 node.hasExam) && (
-                <div className="flex flex-wrap items-center gap-3 pt-1 text-xs text-muted-foreground">
+                <div className="flex flex-wrap items-center gap-1.5 pt-1.5 text-xs text-muted-foreground">
                   {node.lessonCount != null ? (
-                    <span className="inline-flex items-center gap-1.5">
-                      <BookOpen className="h-3.5 w-3.5" />
-                      {node.lessonCount} Lektionen
+                    <span className="inline-flex items-center gap-1.5 rounded-full border border-[hsl(var(--hairline))] bg-[hsl(0_0%_100%/0.03)] px-2.5 py-1">
+                      <BookOpen className="h-3.5 w-3.5 text-primary" />
+                      <span className="nums">{node.lessonCount}</span> Lektionen
                     </span>
                   ) : null}
                   {node.durationLabel ? (
-                    <span className="inline-flex items-center gap-1.5">
-                      <Clock className="h-3.5 w-3.5" />
+                    <span className="inline-flex items-center gap-1.5 rounded-full border border-[hsl(var(--hairline))] bg-[hsl(0_0%_100%/0.03)] px-2.5 py-1">
+                      <Clock className="h-3.5 w-3.5 text-primary" />
                       {node.durationLabel}
                     </span>
                   ) : null}
                   {node.hasExam ? (
-                    <span className="inline-flex items-center gap-1.5">
-                      <GraduationCap className="h-3.5 w-3.5" />
+                    <span className="inline-flex items-center gap-1.5 rounded-full border border-[hsl(var(--hairline))] bg-[hsl(0_0%_100%/0.03)] px-2.5 py-1">
+                      <GraduationCap className="h-3.5 w-3.5 text-primary" />
                       Mit Prüfung
                     </span>
                   ) : null}
@@ -230,16 +232,20 @@ export default function ModuleDetail({
                     initial={{ opacity: 0, y: 6 }}
                     animate={{ opacity: 1, y: 0 }}
                     transition={{ duration: 0.2 }}
-                    className="flex items-start gap-3 rounded-lg border border-primary/40 bg-primary/10 p-3"
+                    className="relative flex items-start gap-3 overflow-hidden rounded-2xl border border-primary/30 bg-primary/5 p-4 shadow-glow-sm"
                   >
                     <div
                       aria-hidden
-                      className="flex h-8 w-8 shrink-0 items-center justify-center rounded-md bg-primary/15 text-primary"
+                      className="pointer-events-none absolute -right-8 -top-10 h-28 w-28 rounded-full bg-primary/10 blur-3xl"
+                    />
+                    <div
+                      aria-hidden
+                      className="relative flex h-8 w-8 shrink-0 items-center justify-center rounded-lg bg-primary/15 text-primary"
                     >
                       <Lock className="h-4 w-4" />
                     </div>
-                    <div className="min-w-0 space-y-1">
-                      <p className="text-sm font-semibold tracking-tight text-foreground">
+                    <div className="relative min-w-0 space-y-1.5">
+                      <p className="eyebrow text-primary">
                         Nur mit Mastermind
                       </p>
                       <p className="text-xs leading-relaxed text-muted-foreground">
@@ -255,7 +261,7 @@ export default function ModuleDetail({
                 ) : null}
 
                 {node.comingSoon && !node.purpose ? (
-                  <div className="rounded-lg border border-destructive/30 bg-destructive/5 p-3 text-sm text-muted-foreground">
+                  <div className="rounded-2xl border border-destructive/25 bg-destructive/5 p-4 text-sm leading-relaxed text-muted-foreground">
                     Dieses Modul ist noch{" "}
                     <span className="font-medium" style={{ color: "hsl(var(--destructive))" }}>
                       in Produktion
@@ -283,15 +289,15 @@ export default function ModuleDetail({
                 >
                   {node.howToStart ? <p>{node.howToStart}</p> : null}
                   {node.prerequisites ? (
-                    <p className="mt-2 flex items-start gap-1.5 text-xs text-muted-foreground/90">
-                      <Hammer className="mt-0.5 h-3.5 w-3.5 shrink-0" />
+                    <div className="mt-2.5 flex items-start gap-2 rounded-xl border border-[hsl(var(--hairline))] bg-[hsl(0_0%_100%/0.03)] p-3 text-xs leading-relaxed text-muted-foreground">
+                      <Hammer className="mt-0.5 h-3.5 w-3.5 shrink-0 text-primary" />
                       <span>
                         <span className="font-medium text-card-foreground">
                           Voraussetzung:{" "}
                         </span>
                         {node.prerequisites}
                       </span>
-                    </p>
+                    </div>
                   ) : null}
                 </Section>
 
@@ -304,7 +310,7 @@ export default function ModuleDetail({
                     {node.keyTopics?.map((topic) => (
                       <span
                         key={topic}
-                        className="inline-flex items-center rounded-md border border-border bg-background-secondary px-2 py-1 text-xs font-medium text-card-foreground"
+                        className="inline-flex items-center rounded-full border border-[hsl(var(--hairline))] bg-[hsl(0_0%_100%/0.03)] px-2.5 py-1 text-xs font-medium text-foreground"
                       >
                         {topic}
                       </span>
@@ -338,8 +344,10 @@ export default function ModuleDetail({
                 {hasGraph ? (
                   <section className="space-y-3">
                     <div className="flex items-center gap-2">
-                      <Layers className="h-4 w-4 text-primary" />
-                      <h3 className="text-sm font-semibold tracking-tight text-foreground">
+                      <span className="flex h-6 w-6 items-center justify-center rounded-md bg-primary/12 text-primary">
+                        <Layers className="h-3.5 w-3.5" />
+                      </span>
+                      <h3 className="font-display text-sm font-bold tracking-tight text-foreground">
                         Modul-Zusammenhang
                       </h3>
                     </div>
@@ -348,11 +356,11 @@ export default function ModuleDetail({
                       initial={{ opacity: 0, y: 6 }}
                       animate={{ opacity: 1, y: 0 }}
                       transition={{ duration: 0.2 }}
-                      className="flex flex-col gap-3 rounded-lg border border-border bg-background-secondary p-3 sm:grid sm:grid-cols-[1fr_auto_1fr] sm:items-stretch sm:gap-2"
+                      className="flex flex-col gap-3 rounded-2xl border border-[hsl(var(--hairline))] bg-[hsl(0_0%_100%/0.02)] p-4 sm:grid sm:grid-cols-[1fr_auto_1fr] sm:items-stretch sm:gap-2"
                     >
                       {/* Voraussetzung */}
                       <div className="space-y-2">
-                        <div className="flex items-center gap-1 text-[11px] font-medium uppercase tracking-wide text-muted-foreground">
+                        <div className="eyebrow flex items-center gap-1 text-muted-foreground">
                           <ArrowLeft className="h-3 w-3" />
                           Voraussetzung
                         </div>
@@ -377,7 +385,7 @@ export default function ModuleDetail({
                       {/* dieses Modul */}
                       <div className="flex items-center justify-center px-1">
                         <div
-                          className="rounded-md border px-2 py-1 text-center text-xs font-semibold text-card-foreground"
+                          className="rounded-full border px-2.5 py-1 text-center text-xs font-semibold text-card-foreground"
                           style={{
                             borderColor: track ? `${track.color}66` : undefined,
                             backgroundColor: track
@@ -391,7 +399,7 @@ export default function ModuleDetail({
 
                       {/* Schaltet frei */}
                       <div className="space-y-2">
-                        <div className="flex items-center gap-1 text-[11px] font-medium uppercase tracking-wide text-muted-foreground sm:justify-end sm:text-right">
+                        <div className="eyebrow flex items-center gap-1 text-muted-foreground sm:justify-end sm:text-right">
                           Schaltet frei
                           <ArrowRight className="h-3 w-3" />
                         </div>

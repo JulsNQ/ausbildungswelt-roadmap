@@ -27,7 +27,7 @@ function ViewToggle({ view, onChange }: { view: ViewMode; onChange: (v: ViewMode
     { value: "phasen", label: "Phasen", icon: ListOrdered },
   ];
   return (
-    <div role="radiogroup" aria-label="Ansicht umschalten" className="inline-flex items-center gap-0.5 rounded-xl border border-border bg-background-secondary p-1">
+    <div role="radiogroup" aria-label="Ansicht umschalten" className="glass inline-flex items-center gap-0.5 rounded-xl p-1">
       {options.map((opt) => {
         const active = view === opt.value;
         const Icon = opt.icon;
@@ -39,12 +39,12 @@ function ViewToggle({ view, onChange }: { view: ViewMode; onChange: (v: ViewMode
             aria-checked={active}
             onClick={() => onChange(opt.value)}
             className={cn(
-              "relative inline-flex items-center gap-1.5 rounded-lg px-3 py-1.5 text-sm font-semibold transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary",
+              "relative inline-flex items-center gap-1.5 rounded-lg px-3.5 py-1.5 text-sm font-semibold transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary",
               active ? "text-primary-foreground" : "text-muted-foreground hover:text-foreground",
             )}
           >
             {active && (
-              <motion.span layoutId="abw-view-pill" className="absolute inset-0 -z-0 rounded-lg bg-primary" transition={{ type: "spring", stiffness: 400, damping: 32 }} />
+              <motion.span layoutId="abw-view-pill" className="absolute inset-0 -z-0 rounded-lg bg-gradient-to-b from-primary-glow to-primary shadow-glow-sm" transition={{ type: "spring", stiffness: 400, damping: 32 }} />
             )}
             <span className="relative z-10 inline-flex items-center gap-1.5">
               <Icon className="h-4 w-4" /> {opt.label}
@@ -63,8 +63,8 @@ function TierSwitch({ tier, onChange }: { tier: Tier; onChange: (t: Tier) => voi
     { value: "mastermind", label: "Mastermind", short: "Mastermind", icon: Sparkles },
   ];
   return (
-    <div role="radiogroup" aria-label="Zugang umschalten" className="inline-flex items-center gap-0.5 rounded-lg border border-border bg-background-secondary p-0.5">
-      <span className="px-1.5 text-[10px] font-bold uppercase tracking-wide text-muted-foreground">Zugang</span>
+    <div role="radiogroup" aria-label="Zugang umschalten" className="glass inline-flex items-center gap-0.5 rounded-xl p-1">
+      <span className="eyebrow px-1.5 text-muted-foreground">Zugang</span>
       {options.map((opt) => {
         const active = tier === opt.value;
         const Icon = opt.icon;
@@ -76,12 +76,12 @@ function TierSwitch({ tier, onChange }: { tier: Tier; onChange: (t: Tier) => voi
             aria-checked={active}
             onClick={() => onChange(opt.value)}
             className={cn(
-              "relative inline-flex items-center gap-1 rounded-md px-2 py-1 text-xs font-semibold transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary",
+              "relative inline-flex items-center gap-1 rounded-lg px-2.5 py-1.5 text-xs font-semibold transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary",
               active ? "text-primary-foreground" : "text-muted-foreground hover:text-foreground",
             )}
           >
             {active && (
-              <motion.span layoutId="abw-tier-pill" className="absolute inset-0 -z-0 rounded-md bg-primary" transition={{ type: "spring", stiffness: 400, damping: 32 }} />
+              <motion.span layoutId="abw-tier-pill" className="absolute inset-0 -z-0 rounded-lg bg-gradient-to-b from-primary-glow to-primary shadow-glow-sm" transition={{ type: "spring", stiffness: 400, damping: 32 }} />
             )}
             <span className="relative z-10 inline-flex items-center gap-1">
               <Icon className="h-3.5 w-3.5" />
@@ -115,10 +115,14 @@ function PhaseStepper({ selectedNum, currentNum, onSelect }: { selectedNum: numb
                     borderColor: done ? GREEN : cur ? "hsl(var(--primary))" : "hsl(var(--border))",
                     background: done ? GREEN : sel ? "hsl(var(--primary))" : "hsl(var(--card))",
                     color: done || sel ? "#fff" : cur ? "hsl(var(--primary))" : "hsl(var(--muted-foreground))",
-                    boxShadow: sel ? "0 0 0 4px hsl(var(--primary)/0.18)" : undefined,
+                    boxShadow: sel
+                      ? "0 0 0 4px hsl(var(--primary)/0.18), 0 8px 22px -8px hsl(var(--primary)/0.65)"
+                      : cur
+                        ? "0 6px 18px -10px hsl(var(--primary)/0.6)"
+                        : undefined,
                   }}
                 >
-                  {done ? <Check className="h-4 w-4 sm:h-5 sm:w-5" strokeWidth={3} /> : <span className="text-xs font-extrabold sm:text-sm">{p.number}</span>}
+                  {done ? <Check className="h-4 w-4 sm:h-5 sm:w-5" strokeWidth={3} /> : <span className="nums text-xs font-extrabold sm:text-sm">{p.number}</span>}
                 </span>
               </button>
               {i < phases.length - 1 && (
@@ -130,7 +134,7 @@ function PhaseStepper({ selectedNum, currentNum, onSelect }: { selectedNum: numb
       </div>
       <div className="mt-3 flex items-center justify-center gap-2 text-center">
         <PhaseIcon n={selectedNum} className="h-4 w-4 text-primary" />
-        <span className="text-sm font-bold text-foreground">Phase {selectedNum}: {phase.title}</span>
+        <span className="font-display text-sm font-bold text-foreground">Phase {selectedNum}: {phase.title}</span>
       </div>
     </div>
   );
@@ -181,10 +185,17 @@ export default function PhaseRoadmap({ onSelectNode }: PhaseRoadmapProps) {
   return (
     <div className="mx-auto w-full max-w-5xl">
       {/* Hero */}
-      <div className="mb-5 text-center">
-        <div className="text-[11px] font-bold uppercase tracking-[0.2em] text-primary">Deine Ausbildungs-Roadmap</div>
-        <h2 className="mt-1 text-2xl font-extrabold text-foreground">Leitfaden — in 9 Phasen zum Trader</h2>
-        <p className="mx-auto mt-1 max-w-md text-sm text-muted-foreground">Eine Phase nach der anderen. Tippe eine Station an, um Theorie &amp; Praxis zu sehen.</p>
+      <div className="relative mb-8 text-center">
+        <div className="mb-4 inline-flex items-center gap-2 rounded-full border border-[hsl(var(--glass-border))] bg-[hsl(0_0%_100%/0.03)] px-3 py-1">
+          <span className="h-1.5 w-1.5 rounded-full bg-primary shadow-[0_0_8px_hsl(var(--primary))]" />
+          <span className="eyebrow text-primary">Deine Ausbildungs-Roadmap</span>
+        </div>
+        <h2 className="font-display text-3xl font-extrabold leading-[1.05] tracking-tight text-foreground sm:text-[2.6rem]">
+          Leitfaden — in <span className="text-gradient-primary">9 Phasen</span> zum Trader
+        </h2>
+        <p className="mx-auto mt-3 max-w-lg text-sm leading-relaxed text-muted-foreground sm:text-[15px]">
+          Eine Phase nach der anderen. Tippe eine Station an, um Theorie &amp; Praxis zu sehen.
+        </p>
       </div>
 
       {/* Ansicht- + Zugang-Umschalter */}
@@ -212,7 +223,7 @@ export default function PhaseRoadmap({ onSelectNode }: PhaseRoadmapProps) {
       ) : (
         <>
           {/* Metro-Karte oben — Antippen einer Station zeigt die Phase unten */}
-          <div className="mb-3 text-center text-[11px] font-bold uppercase tracking-[0.16em] text-muted-foreground">Dein Weg — alle 9 Phasen</div>
+          <div className="eyebrow mb-4 text-center text-muted-foreground">Dein Weg — alle 9 Phasen</div>
           <MetroMap selectedNum={selectedNum} onSelect={selectFromMetro} />
           <div ref={detailRef} className="mt-8 scroll-mt-20">
             <PhaseDetailCard phase={phase} total={phases.length} onPrev={goPrev} onNext={goNext} onJumpToPhase={selectFromMetro} />

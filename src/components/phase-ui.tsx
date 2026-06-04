@@ -26,11 +26,18 @@ export function ProgressRing({ pct }: { pct: number }) {
   return (
     <div className="relative h-12 w-12 shrink-0">
       <svg viewBox="0 0 44 44" className="h-12 w-12 -rotate-90">
-        <circle cx="22" cy="22" r={r} fill="none" stroke="hsl(var(--secondary))" strokeWidth="4" />
-        <motion.circle cx="22" cy="22" r={r} fill="none" stroke="hsl(var(--primary))" strokeWidth="4" strokeLinecap="round"
-          strokeDasharray={c} initial={{ strokeDashoffset: c }} animate={{ strokeDashoffset: c * (1 - pct / 100) }} transition={{ duration: 0.6 }} />
+        <defs>
+          <linearGradient id="abw-ring" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0%" stopColor="hsl(var(--primary-glow))" />
+            <stop offset="100%" stopColor="hsl(var(--primary))" />
+          </linearGradient>
+        </defs>
+        <circle cx="22" cy="22" r={r} fill="none" stroke="hsl(var(--secondary))" strokeWidth="3.5" />
+        <motion.circle cx="22" cy="22" r={r} fill="none" stroke="url(#abw-ring)" strokeWidth="3.5" strokeLinecap="round"
+          strokeDasharray={c} initial={{ strokeDashoffset: c }} animate={{ strokeDashoffset: c * (1 - pct / 100) }} transition={{ duration: 0.7, ease: [0.16, 1, 0.3, 1] }}
+          style={{ filter: "drop-shadow(0 0 4px hsl(var(--primary)/0.55))" }} />
       </svg>
-      <span className="absolute inset-0 flex items-center justify-center text-[10px] font-extrabold text-foreground">{pct}%</span>
+      <span className="nums absolute inset-0 flex items-center justify-center font-mono text-[10px] font-bold text-foreground">{pct}%</span>
     </div>
   );
 }
@@ -38,9 +45,9 @@ export function ProgressRing({ pct }: { pct: number }) {
 export function Collapsible({ title, icon, children, defaultOpen = false }: { title: string; icon: ReactNode; children: ReactNode; defaultOpen?: boolean }) {
   const [open, setOpen] = useState(defaultOpen);
   return (
-    <div className="rounded-xl border border-border bg-background-secondary/60">
-      <button onClick={() => setOpen((o) => !o)} className="flex w-full items-center gap-2 px-4 py-3 text-left text-sm font-bold text-foreground">
-        <span className="text-primary">{icon}</span>
+    <div className="glass overflow-hidden rounded-2xl">
+      <button onClick={() => setOpen((o) => !o)} className="flex w-full items-center gap-3 px-4 py-3.5 text-left text-sm font-bold text-foreground transition hover:bg-[hsl(0_0%_100%/0.03)]">
+        <span className="flex h-7 w-7 shrink-0 items-center justify-center rounded-lg bg-primary/12 text-primary">{icon}</span>
         {title}
         <ChevronDown className={cn("ml-auto h-4 w-4 text-muted-foreground transition", open && "rotate-180")} />
       </button>

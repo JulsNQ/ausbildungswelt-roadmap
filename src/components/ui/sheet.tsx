@@ -66,7 +66,7 @@ export const SheetContent = React.forwardRef<HTMLDivElement, SheetContentProps>(
     return (
       <div className="fixed inset-0 z-50">
         <motion.div
-          className="absolute inset-0 bg-background/80 backdrop-blur-sm"
+          className="absolute inset-0 bg-background/70 backdrop-blur-md"
           initial={{ opacity: 0 }}
           animate={{ opacity: 1 }}
           exit={{ opacity: 0 }}
@@ -78,8 +78,8 @@ export const SheetContent = React.forwardRef<HTMLDivElement, SheetContentProps>(
           role="dialog"
           aria-modal="true"
           className={cn(
-            "absolute top-0 z-10 flex h-full w-full max-w-sm flex-col border-border bg-card text-card-foreground shadow-lg",
-            side === "right" ? "right-0 border-l" : "left-0 border-r",
+            "glass-strong absolute top-0 z-10 flex h-full w-full max-w-md flex-col text-card-foreground",
+            side === "right" ? "right-0 rounded-l-3xl" : "left-0 rounded-r-3xl",
             className,
           )}
           initial={{ x: offscreen }}
@@ -102,7 +102,7 @@ export const SheetHeader = React.forwardRef<
 >(({ className, ...props }, ref) => (
   <div
     ref={ref}
-    className={cn("flex flex-col gap-1.5 border-b border-border p-5", className)}
+    className={cn("flex flex-col gap-1.5 border-b border-[hsl(var(--hairline))] p-5", className)}
     {...props}
   />
 ));
@@ -115,7 +115,7 @@ export const SheetTitle = React.forwardRef<
   <h2
     ref={ref}
     className={cn(
-      "text-lg font-semibold leading-tight tracking-tight text-foreground",
+      "font-display text-lg font-bold leading-tight tracking-tight text-foreground",
       className,
     )}
     {...props}

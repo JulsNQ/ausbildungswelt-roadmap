@@ -15,13 +15,14 @@ import type { Tier } from "@/types";
 export function OfmAccessCard() {
   const isPlaceholder = ofmAccess.whatsappUrl.includes("REPLACE_MICH");
   return (
-    <div className="rounded-2xl border border-success/30 bg-success/5 p-5">
-      <div className="flex items-start gap-3">
+    <div className="glass relative overflow-hidden rounded-2xl border border-success/25 bg-success/5 p-5 shadow-glow-success">
+      <div aria-hidden className="pointer-events-none absolute -right-10 -top-12 h-40 w-40 rounded-full bg-success/10 blur-3xl" />
+      <div className="relative flex items-start gap-3">
         <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-success/15 text-success">
           <MessageCircle className="h-5 w-5" />
         </span>
         <div className="min-w-0 flex-1">
-          <h3 className="text-base font-extrabold text-foreground">{ofmAccess.title}</h3>
+          <h3 className="font-display text-lg font-extrabold tracking-tight text-foreground">{ofmAccess.title}</h3>
           <p className="mt-1 text-sm leading-relaxed text-muted-foreground">{ofmAccess.description}</p>
           <div className="mt-3 flex flex-wrap items-center gap-2">
             <a
@@ -31,10 +32,10 @@ export function OfmAccessCard() {
               aria-disabled={isPlaceholder}
               onClick={(e) => { if (isPlaceholder) e.preventDefault(); }}
               className={cn(
-                "inline-flex items-center gap-2 rounded-lg px-4 py-2 text-sm font-bold transition",
+                "inline-flex items-center gap-2 rounded-xl px-4 py-2 text-sm font-bold transition-all",
                 isPlaceholder
                   ? "cursor-not-allowed bg-success/20 text-success/70"
-                  : "bg-success text-success-foreground hover:brightness-110",
+                  : "bg-success text-success-foreground shadow-glow-success hover:-translate-y-px hover:brightness-110",
               )}
             >
               <MessageCircle className="h-4 w-4" /> {ofmAccess.whatsappLabel}
@@ -57,20 +58,21 @@ export function MastermindSection({ tier }: { tier: Tier }) {
   useEffect(() => { if (unlocked) setOpen(true); }, [unlocked]);
 
   return (
-    <div className="rounded-2xl border-2 border-dashed p-5" style={{ borderColor: "hsl(330 80% 60% / 0.4)" }}>
-      <button onClick={() => setOpen((o) => !o)} className="flex w-full items-center gap-2.5 text-left">
+    <div className="glass relative overflow-hidden rounded-2xl border border-dashed p-5" style={{ borderColor: "hsl(330 80% 60% / 0.4)" }}>
+      <div aria-hidden className="pointer-events-none absolute -right-12 -top-14 h-44 w-44 rounded-full blur-3xl" style={{ background: "hsl(330 80% 60% / 0.12)" }} />
+      <button onClick={() => setOpen((o) => !o)} className="relative flex w-full items-center gap-2.5 text-left">
         <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl" style={{ background: "hsl(330 80% 60% / 0.15)", color: "hsl(330 80% 62%)" }}>
           <Sparkles className="h-5 w-5" />
         </span>
         <div className="min-w-0 flex-1">
-          <h3 className="flex items-center gap-2 text-base font-extrabold text-foreground">
+          <h3 className="flex items-center gap-2 font-display text-lg font-extrabold tracking-tight text-foreground">
             Mastermind
             <span className="text-xs font-normal text-muted-foreground">· parallele Live-Begleitung</span>
           </h3>
           <p className="text-xs text-muted-foreground">Läuft begleitend zu jeder Phase – live mit Kaan & Team.</p>
         </div>
         {!unlocked && (
-          <span className="inline-flex shrink-0 items-center gap-1 rounded-full border px-2 py-0.5 text-[10px] font-bold" style={{ borderColor: "hsl(330 80% 62%)", color: "hsl(330 80% 62%)" }}>
+          <span className="eyebrow inline-flex shrink-0 items-center gap-1 rounded-full border px-2.5 py-1" style={{ borderColor: "hsl(330 80% 62% / 0.5)", color: "hsl(330 80% 62%)", background: "hsl(330 80% 60% / 0.06)" }}>
             <Lock className="h-3 w-3" /> Mit Mastermind freischalten
           </span>
         )}
@@ -84,15 +86,17 @@ export function MastermindSection({ tier }: { tier: Tier }) {
               {mastermindOffers.map((m) => {
                 const show = unlocked || m.forAll;
                 return (
-                  <div key={m.label} className={cn("rounded-xl border border-border bg-card p-3.5", !show && "opacity-70")}>
+                  <div key={m.label} className={cn("rounded-2xl border border-[hsl(var(--hairline))] bg-[hsl(0_0%_100%/0.02)] p-3.5 transition hover:-translate-y-0.5", !show && "opacity-70")}>
                     <div className="flex items-center gap-2">
-                      <Radio className="h-3.5 w-3.5 shrink-0" style={{ color: "hsl(330 80% 62%)" }} />
+                      <span className="flex h-6 w-6 shrink-0 items-center justify-center rounded-md" style={{ background: "hsl(330 80% 60% / 0.12)", color: "hsl(330 80% 62%)" }}>
+                        <Radio className="h-3.5 w-3.5" />
+                      </span>
                       <span className="text-sm font-bold text-foreground">{m.label}</span>
                       {m.forAll && (
-                        <span className="rounded-full border border-success/40 bg-success/10 px-1.5 py-0.5 text-[9px] font-bold uppercase text-success">für alle</span>
+                        <span className="eyebrow rounded-full border border-success/25 bg-success/10 px-2.5 py-1 text-success">für alle</span>
                       )}
                       {m.comingSoon && (
-                        <span className="ml-auto rounded-full border border-border px-1.5 py-0.5 text-[9px] font-bold uppercase text-muted-foreground">bald</span>
+                        <span className="eyebrow ml-auto rounded-full border border-[hsl(var(--hairline))] bg-[hsl(0_0%_100%/0.03)] px-2.5 py-1 text-muted-foreground">bald</span>
                       )}
                     </div>
                     <p className="mt-1 text-xs leading-relaxed text-muted-foreground">{m.purpose}</p>

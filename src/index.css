@@ -2,14 +2,19 @@
 @tailwind components;
 @tailwind utilities;
 
-/* Design-Tokens: Light (:root) + Dark (.dark) — passend zu ausbildungswelt.traivend.com */
+/* =========================================================================
+   Traivend Ausbildungswelt — Design-Tokens & Premium-Layer
+   Dark = Default. Traivend-Orange-DNA bleibt erhalten; aufgewertet mit
+   Tiefe (Grid + Glow + Grain), Glass-Flächen, Display-/Mono-Typografie.
+   ========================================================================= */
+
 @layer base {
   :root {
-    /* ---- Light Mode (warmes Creme/Weiß wie im Screenshot) ---- */
-    --background: 36 24% 87%;
-    --background-secondary: 36 30% 92%;
-    --foreground: 24 12% 14%;
-    --primary: 33 94% 52%;
+    /* ---- Light Mode (warmes Creme/Weiß) ---- */
+    --background: 36 24% 88%;
+    --background-secondary: 36 30% 93%;
+    --foreground: 24 14% 12%;
+    --primary: 33 94% 50%;
     --primary-glow: 33 100% 60%;
     --primary-foreground: 0 0% 100%;
     --card: 40 40% 99%;
@@ -17,61 +22,198 @@
     --card-foreground: 24 12% 16%;
     --popover: 0 0% 100%;
     --popover-foreground: 24 12% 16%;
-    --secondary: 36 22% 90%;
+    --secondary: 36 24% 91%;
     --secondary-foreground: 24 12% 18%;
-    --muted: 36 20% 89%;
-    /* dunkler für klare Lesbarkeit auf hellem Creme (WCAG-AA) */
-    --muted-foreground: 26 12% 30%;
-    --accent: 33 94% 52%;
+    --muted: 36 20% 90%;
+    --muted-foreground: 26 11% 33%;
+    --accent: 33 94% 50%;
     --accent-foreground: 0 0% 100%;
-    --success: 142 65% 35%;
+    --success: 142 64% 33%;
     --success-glow: 142 70% 45%;
     --success-foreground: 0 0% 100%;
     --destructive: 0 75% 50%;
     --destructive-foreground: 0 0% 100%;
-    --border: 32 16% 73%;
-    --input: 32 18% 84%;
-    --ring: 33 94% 52%;
-    --radius: 0.75rem;
+    --border: 32 16% 76%;
+    --input: 32 18% 86%;
+    --ring: 33 94% 50%;
+    --radius: 0.85rem;
+    /* Premium-Layer-Variablen */
+    --grid-line: 24 14% 12% / 0.05;
+    --glass-bg: 0 0% 100% / 0.55;
+    --glass-border: 24 14% 12% / 0.09;
+    --hairline: 24 14% 12% / 0.08;
   }
 
   .dark {
     /* ---- Dark Mode (Default) ---- */
-    --background: 0 0% 7%;
-    --background-secondary: 0 0% 12%;
+    --background: 0 0% 5%;
+    --background-secondary: 0 0% 8%;
     --foreground: 0 0% 98%;
     --primary: 38 92% 55%;
     --primary-glow: 33 100% 64%;
-    --primary-foreground: 0 0% 7%;
-    --card: 0 0% 10%;
-    --card-elevated: 0 0% 14%;
-    --card-foreground: 0 0% 95%;
-    --popover: 0 0% 10%;
-    --popover-foreground: 0 0% 95%;
-    --secondary: 0 0% 18%;
-    --secondary-foreground: 0 0% 95%;
-    --muted: 0 0% 20%;
-    --muted-foreground: 0 0% 65%;
+    --primary-foreground: 0 0% 6%;
+    --card: 0 0% 9%;
+    --card-elevated: 0 0% 13%;
+    --card-foreground: 0 0% 96%;
+    --popover: 0 0% 8%;
+    --popover-foreground: 0 0% 96%;
+    --secondary: 0 0% 15%;
+    --secondary-foreground: 0 0% 96%;
+    --muted: 0 0% 16%;
+    --muted-foreground: 0 0% 64%;
     --accent: 38 92% 55%;
-    --accent-foreground: 0 0% 7%;
-    --success: 142 76% 36%;
-    --success-glow: 142 76% 50%;
-    --success-foreground: 0 0% 98%;
-    --destructive: 0 84.2% 60.2%;
+    --accent-foreground: 0 0% 6%;
+    --success: 142 70% 42%;
+    --success-glow: 142 76% 52%;
+    --success-foreground: 0 0% 6%;
+    --destructive: 0 84% 60%;
     --destructive-foreground: 0 0% 98%;
-    --border: 0 0% 20%;
-    --input: 0 0% 18%;
+    --border: 0 0% 16%;
+    --input: 0 0% 16%;
     --ring: 38 92% 55%;
-    --radius: 0.75rem;
+    --radius: 0.85rem;
+    /* Premium-Layer-Variablen */
+    --grid-line: 0 0% 100% / 0.035;
+    --glass-bg: 0 0% 100% / 0.045;
+    --glass-border: 0 0% 100% / 0.08;
+    --hairline: 0 0% 100% / 0.08;
   }
 
   * {
     border-color: hsl(var(--border));
   }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
   body {
     background-color: hsl(var(--background));
     color: hsl(var(--foreground));
     font-family: Inter, system-ui, -apple-system, sans-serif;
     -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+  }
+
+  h1, h2, h3, h4 {
+    font-family: "Sora", Inter, system-ui, sans-serif;
+  }
+
+  ::selection {
+    background: hsl(var(--primary) / 0.28);
+    color: hsl(var(--foreground));
+  }
+
+  /* Schlanke, dezente Scrollbars */
+  * {
+    scrollbar-width: thin;
+    scrollbar-color: hsl(var(--border)) transparent;
+  }
+  ::-webkit-scrollbar {
+    width: 10px;
+    height: 10px;
+  }
+  ::-webkit-scrollbar-track {
+    background: transparent;
+  }
+  ::-webkit-scrollbar-thumb {
+    background: hsl(var(--border));
+    border-radius: 999px;
+    border: 2px solid transparent;
+    background-clip: content-box;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: hsl(var(--muted-foreground) / 0.55);
+    background-clip: content-box;
+  }
+}
+
+@layer components {
+  /* Mono-Eyebrow — kleine, gesperrte Label-Zeile */
+  .eyebrow {
+    font-family: "JetBrains Mono", ui-monospace, monospace;
+    text-transform: uppercase;
+    letter-spacing: 0.2em;
+    font-weight: 600;
+    font-size: 0.6875rem;
+    line-height: 1;
+  }
+
+  /* Glass-Fläche: leicht durchscheinend, Blur, innenliegender Lichtkante. */
+  .glass {
+    background:
+      linear-gradient(180deg, hsl(var(--glass-bg)), hsl(0 0% 100% / 0)),
+      hsl(var(--card) / 0.72);
+    backdrop-filter: blur(14px) saturate(135%);
+    -webkit-backdrop-filter: blur(14px) saturate(135%);
+    border: 1px solid hsl(var(--glass-border));
+    box-shadow:
+      0 1px 0 0 hsl(0 0% 100% / 0.05) inset,
+      0 18px 42px -28px hsl(0 0% 0% / 0.9);
+  }
+
+  .glass-strong {
+    background:
+      linear-gradient(180deg, hsl(var(--glass-bg)), hsl(0 0% 100% / 0)),
+      hsl(var(--card) / 0.88);
+    backdrop-filter: blur(22px) saturate(140%);
+    -webkit-backdrop-filter: blur(22px) saturate(140%);
+    border: 1px solid hsl(var(--glass-border));
+    box-shadow:
+      0 1px 0 0 hsl(0 0% 100% / 0.07) inset,
+      0 34px 70px -32px hsl(0 0% 0% / 0.96);
+  }
+
+  /* Sanfte Hairline-Umrandung (heller als --border, premium) */
+  .hairline {
+    border: 1px solid hsl(var(--hairline));
+  }
+
+  /* Text-Verläufe */
+  .text-gradient {
+    background: linear-gradient(180deg, hsl(var(--foreground)), hsl(var(--foreground) / 0.68));
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+  }
+  .text-gradient-primary {
+    background: linear-gradient(135deg, hsl(var(--primary-glow)), hsl(var(--primary)));
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+  }
+
+  /* Primärer Glow (z. B. aktive Station / CTA) */
+  .glow-primary {
+    box-shadow:
+      0 0 0 1px hsl(var(--primary) / 0.4),
+      0 10px 34px -10px hsl(var(--primary) / 0.6);
+  }
+
+  /* ---- Atmosphärische Hintergrund-Layer (siehe <AppBackground/>) ---- */
+  .bg-grid {
+    background-image:
+      linear-gradient(hsl(var(--grid-line)) 1px, transparent 1px),
+      linear-gradient(90deg, hsl(var(--grid-line)) 1px, transparent 1px);
+    background-size: 56px 56px;
+    -webkit-mask-image: radial-gradient(125% 80% at 50% 0%, #000 28%, transparent 80%);
+    mask-image: radial-gradient(125% 80% at 50% 0%, #000 28%, transparent 80%);
+  }
+  .bg-glow {
+    background:
+      radial-gradient(48% 36% at 50% -6%, hsl(var(--primary) / 0.2), transparent 72%),
+      radial-gradient(38% 30% at 86% 6%, hsl(var(--primary) / 0.08), transparent 70%);
+  }
+  .bg-grain {
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='140' height='140'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+    opacity: 0.45;
+    mix-blend-mode: overlay;
+  }
+}
+
+@layer utilities {
+  /* Tabellarische Ziffern für Fortschritt/Prozente */
+  .nums {
+    font-variant-numeric: tabular-nums;
   }
 }

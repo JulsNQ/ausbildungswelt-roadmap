@@ -24,31 +24,30 @@ export default function TheoryList({ groups }: TheoryListProps) {
           return (
             <li
               key={`${group.group}-${gi}`}
-              className="rounded-lg border border-border bg-card p-3"
+              className="rounded-2xl border border-[hsl(var(--hairline))] bg-[hsl(0_0%_100%/0.02)] p-3.5 transition hover:-translate-y-0.5"
             >
               <div className="flex items-start justify-between gap-3">
-                <span className="flex min-w-0 items-center gap-2 text-sm font-semibold text-foreground">
-                  <Video
-                    className="size-3.5 shrink-0 text-muted-foreground"
-                    aria-hidden
-                  />
+                <span className="flex min-w-0 items-center gap-2.5 font-display text-sm font-bold tracking-tight text-foreground">
+                  <span className="flex h-6 w-6 shrink-0 items-center justify-center rounded-md bg-primary/12 text-primary">
+                    <Video className="h-3.5 w-3.5" aria-hidden />
+                  </span>
                   <span className="truncate">{group.group}</span>
                 </span>
                 {meta && (
-                  <span className="shrink-0 whitespace-nowrap text-xs text-muted-foreground">
+                  <span className="eyebrow nums shrink-0 whitespace-nowrap text-muted-foreground">
                     {meta}
                   </span>
                 )}
               </div>
 
               {group.modules.length > 0 && (
-                <ul className="mt-2 flex flex-wrap gap-1.5 pl-6">
+                <ul className="mt-2.5 flex flex-wrap gap-1.5 pl-[2.125rem]">
                   {group.modules.map((mod, mi) => (
                     <li
                       key={`${mod}-${mi}`}
                       className={cn(
-                        "inline-flex items-center rounded-md border border-border",
-                        "bg-background-secondary px-2 py-0.5 text-xs text-muted-foreground"
+                        "inline-flex items-center rounded-full border border-[hsl(var(--hairline))]",
+                        "bg-[hsl(0_0%_100%/0.03)] px-2.5 py-1 text-xs text-muted-foreground transition"
                       )}
                     >
                       {mod}
