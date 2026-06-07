@@ -10,6 +10,12 @@ export interface TheoryGroup {
   durationLabel?: string;
 }
 
+export interface PhaseResource {
+  label: string;
+  url: string;
+  note?: string;
+}
+
 export interface LeitfadenPhase {
   id: string;
   number: number;
@@ -19,18 +25,17 @@ export interface LeitfadenPhase {
   practiceIntro: string;
   practiceLists?: { heading: string; items: string[] }[];
   todos: string[];
+  resources?: PhaseResource[];
 }
 
 export const leitfadenIntro: string =
-  "Der Leitfaden für die Traivend-Ausbildungswelt ist so aufgebaut, dass du in jeder Phase genau weißt, welches Video als Nächstes dran ist und welche Aufgaben anschließend folgen. Wegen des großen Umfangs solltest du die Inhalte nicht auf einmal konsumieren – stattdessen wechseln sich Theorie- und Praxisphasen bewusst ab, damit du Gelerntes direkt anwendest. Jede Phase besteht aus einem Video-Block und einem darauf aufbauenden Aufgaben-Block. Schau die Videos jeweils zweimal durch: im ersten Durchgang nur für das Verständnis, im zweiten Durchgang machst du ergänzende Notizen – erst danach bearbeitest du die Aufgaben. Schließe ein Thema erst ab, wenn du es wirklich verstanden hast. Offene Fragen analysierst du zuerst eigenständig, bevor du sie im Discord stellst – genau dieser eigene Lösungsprozess ist ein wesentlicher Teil des Lerneffekts.";
+  "Der Leitfaden für die Traivend-Ausbildungswelt ist so aufgebaut, dass du in jeder Phase genau weißt, welches Video als Nächstes dran ist und welche Aufgaben anschließend folgen. Wegen des großen Umfangs solltest du die Inhalte nicht auf einmal konsumieren – stattdessen wechseln sich Theorie- und Praxisphasen bewusst ab, damit du Gelerntes direkt anwendest. Jede Phase besteht aus einem Video-Block und einem darauf aufbauenden Aufgaben-Block. Schau die Videos jeweils zweimal durch: im ersten Durchgang nur für das Verständnis, im zweiten Durchgang machst du ergänzende Notizen – erst danach bearbeitest du die Aufgaben. Schließe ein Thema erst ab, wenn du es wirklich verstanden hast. Offene Fragen analysierst du zuerst eigenständig, bevor du sie im Discord stellst – genau dieser eigene Lösungsprozess ist ein wesentlicher Teil des Lerneffekts. Der Ablauf ist in jeder Phase gleich: erst die Videos, dann die praktische Umsetzung – und wenn dir dabei etwas unklar ist, springst du jederzeit ins passende Modul zurück, bevor du weitermachst.";
 
 export const phases: LeitfadenPhase[] = [
   {
     id: "phase-1",
     number: 1,
     title: "Grundlagen & Bias",
-    goal:
-      "Den Markt nicht mehr zufällig wahrnehmen, sondern klare Strukturen, Wahrscheinlichkeiten und wiederkehrende Verhaltensmuster erkennen lernen.",
     theory: [
       {
         group: "Einstieg ins Trading",
@@ -55,11 +60,13 @@ export const phases: LeitfadenPhase[] = [
       },
     ],
     practiceIntro:
-      "Sobald ein grundlegendes Marktverständnis aufgebaut ist, beginnt das strukturierte Bias- und Analyse-Training. Dazu gehören das Erstellen von M15-Analysen (einfache Handelsverlaufsanalyse) sowie eigener Bias-Analysen. Für die Aufgaben bekommst du Musterlösungen, jeweils für den NQ und den ES.",
+      "Sobald ein grundlegendes Marktverständnis aufgebaut ist, beginnt das strukturierte Bias- und Analyse-Training. Du strukturierst die Bias zuerst selbst – mit einer Mindmap (am besten in Miro) und einer Beschreibung aus dem Kopf. Anschließend arbeitest du die vorgegebenen Bias-Analysen durch: Du suchst dir dabei bewusst keine eigenen Tage heraus, sondern nutzt die vorgegebenen Beispiel-Tage und gleichst deine Ergebnisse mit den Musterlösungen (je NQ und ES) ab.",
     todos: [
-      "5 Handelsverlaufsbeschreibungen erstellen",
+      "Eine Mindmap über die Bias erstellen",
+      "Die Bias einmal komplett aus dem Kopf beschreiben/erklären (in eigenen Worten)",
       "4 Bias-Analysen gemäß Workbook erstellen – mit Beschreibung, Interpretation, Bias-Einschätzung und eingezeichneter Location (2x NQ, 2x ES)",
     ],
+    resources: [{ label: "Miro – für die Mindmap", url: "https://miro.com" }],
   },
   {
     id: "phase-2",
@@ -72,18 +79,15 @@ export const phases: LeitfadenPhase[] = [
       },
     ],
     practiceIntro:
-      "Installiere und konfiguriere deine bevorzugten Trading-Plattformen. Für den Beginn reicht entweder Atas oder TradingView. Achte bei TradingView darauf, dass du Replay (Balkenwiedergabe) hast – dafür brauchst du mindestens das Essential-Paket; in Atas ist das automatisch enthalten. Bookmap kannst du zunächst über den Discord-Stream nutzen, ein Monats-Abo lohnt sich aber für spätere Übungen. Stelle außerdem sicher, dass dein Datenfeed sauber läuft, damit du für die Beobachtungsphase bereit bist. Mach dich mit den Plattformen vertraut, indem du eigene Bias-Analysen an ausgewählten Handelstagen erstellst und sie mit Musterlösung und echtem Handelsverlauf abgleichst. Notiere, was gut lief und woran du noch arbeiten musst – bei Unsicherheiten gehst du ins entsprechende Modul zurück.",
+      "Installiere und konfiguriere deine bevorzugten Trading-Plattformen. Für den Beginn reicht entweder Atas oder TradingView. Achte bei TradingView darauf, dass du Replay (Balkenwiedergabe) hast – dafür brauchst du mindestens das Essential-Paket; in Atas ist das automatisch enthalten. Bookmap kannst du zunächst über den Discord-Stream nutzen, ein Monats-Abo lohnt sich aber für spätere Übungen. Stelle außerdem sicher, dass dein Datenfeed sauber läuft, damit du für die Beobachtungsphase bereit bist. Mach dich mit den Plattformen vertraut, indem du Charts und Templates aufbaust und Hotkeys, Locations und Farben einrichtest.",
     todos: [
       "Plattform einrichten und einen ersten Testrade absetzen – Executions üben, Hotkeys, Locations und Farben einrichten",
-      "6 Bias-Analysen an ausgewählten Handelstagen erstellen – nur Bias-Einschätzung und Locations einzeichnen (3x NQ, 3x ES)",
     ],
   },
   {
     id: "phase-3",
     number: 3,
     title: "Orderflow und erste Marktbeobachtung",
-    goal:
-      "Die Marktmechanik und das Verhalten von Käufern und Verkäufern besser verstehen, bevor überhaupt aktiv gehandelt wird.",
     theory: [
       {
         group: "Vorbereitung Live-Markt – Management",
@@ -123,7 +127,7 @@ export const phases: LeitfadenPhase[] = [
         ],
       },
       {
-        heading: "Beobachtet werden sollen u.a.:",
+        heading: "Woche 1 – darauf achten (Price Action / FPC):",
         items: [
           "Trend- und Balancephasen",
           "Auktionsqualität",
@@ -140,7 +144,7 @@ export const phases: LeitfadenPhase[] = [
         ],
       },
       {
-        heading: "In Woche 2 (Bookmap) zusätzlich im Fokus:",
+        heading: "Woche 2 – in Bookmap zusätzlich:",
         items: [
           "Liquidität (Spoofing & Flipping, langfristige LQ, LQ-Blocks, offene LQ-Zonen)",
           "Velocity",
@@ -174,7 +178,7 @@ export const phases: LeitfadenPhase[] = [
       },
     ],
     practiceIntro:
-      "Gehe in die Charts (M5-Chart im ES ohne FPC, M1-Chart im NQ) und achte bewusst auf die folgenden Marktcharakteristika. Zu jeder Charakteristik suchst du zehn Handelssituationen per Screenshot heraus und hältst die wichtigsten Auffälligkeiten fest. Frage dich dabei u.a.: Woran erkennt man, dass es eine Konsolidierung, Akkumulation etc. war? Macht es Sinn, dass der Markt hier konsolidiert/akkumuliert (ja/nein mit Begründung)? Hätte man die Situation auch traden können (ja/nein mit Begründung)?",
+      "Gehe in die Charts (M5-Chart im ES ohne FPC, M1-Chart im NQ) und achte bewusst auf die folgenden Marktcharakteristika. Zu jeder Charakteristik suchst du zehn Handelssituationen per Screenshot heraus und hältst die wichtigsten Auffälligkeiten fest. Frage dich dabei u.a.: Woran erkennt man, dass es eine Konsolidierung, Akkumulation etc. war? Macht es Sinn, dass der Markt hier konsolidiert/akkumuliert (ja/nein mit Begründung)? Hätte man die Situation auch traden können (ja/nein mit Begründung)? Zur Orientierung findest du je Charakteristik ein Muster-Beispiel (NQ & ES), an dem du dich beim Format orientieren kannst.",
     practiceLists: [
       {
         heading: "Marktcharakteristika (je 10 Situationen):",
@@ -202,7 +206,7 @@ export const phases: LeitfadenPhase[] = [
       },
     ],
     practiceIntro:
-      "Darauf aufbauend beginnt das eigentliche Strategie-Research. Für jeden Handelsansatz sammelst du zehn hochwertige Praxisbeispiele per Screenshot – sowohl Gewinner als auch Verlierer. Dokumentiere dabei vorherigen Handelsverlauf, Marktsituation, Location, Entry, Stop-Loss und Take-Profit. Entscheide dich zunächst entweder für die Strategien aus dem Scalping oder aus dem Intraday-Handel; gerne auch beides, um ein Gefühl für deine spätere Ausrichtung zu bekommen. Für die Dokumentation der Scalping-Ansätze ist Bookmap sehr zu empfehlen (mind. ein Monats-Abo lohnt sich) – fürs Intraday-Research reicht der Kerzenchart.",
+      "Darauf aufbauend beginnt das eigentliche Strategie-Research. Für jeden Handelsansatz sammelst du zehn hochwertige Praxisbeispiele per Screenshot – sowohl Gewinner als auch Verlierer. Dokumentiere dabei vorherigen Handelsverlauf, Marktsituation, Location, Entry, Stop-Loss und Take-Profit. Entscheide dich zunächst entweder für die Strategien aus dem Scalping oder aus dem Intraday-Handel; gerne auch beides, um ein Gefühl für deine spätere Ausrichtung zu bekommen. Für die Dokumentation der Scalping-Ansätze ist Bookmap sehr zu empfehlen (mind. ein Monats-Abo lohnt sich) – fürs Intraday-Research reicht der Kerzenchart. Zur Orientierung gibt es je Ansatz ein Muster-Beispiel (NQ & ES).",
     practiceLists: [
       {
         heading: "Pro Beispiel zusätzlich beschreiben:",
@@ -217,6 +221,14 @@ export const phases: LeitfadenPhase[] = [
     ],
     todos: [
       "Jeweils ein Beispiel im NQ & ES zu jedem Handelsansatz erstellen – sowohl Scalping als auch Intraday (als Orientierung)",
+      "Zu deinen ausgewählten Research-Tagen jeweils eine Bias-Analyse erstellen (NQ & ES) und mit dem echten Handelsverlauf abgleichen",
+    ],
+    resources: [
+      {
+        label: "Bookmap-Replay-Dateien",
+        url: "#TODO-bookmap-replay",
+        note: "Echten Link noch eintragen",
+      },
     ],
   },
   {
@@ -227,6 +239,10 @@ export const phases: LeitfadenPhase[] = [
       {
         group: "Findung der Edge",
         modules: ["Live-Markt-Analyse"],
+      },
+      {
+        group: "Journaling",
+        modules: ["TradeTracer – Video-Lektion"],
       },
     ],
     practiceIntro:
@@ -244,16 +260,21 @@ export const phases: LeitfadenPhase[] = [
     todos: [
       "Pro Handelsansatz 20 Beispiele im Research raussuchen (Gewinner und Verlierer)",
     ],
+    resources: [
+      {
+        label: "TradeTracer-Abo (inkl. Gratismonat)",
+        url: "#TODO-tradetracer",
+        note: "Affiliate-/Abo-Link noch eintragen",
+      },
+    ],
   },
   {
     id: "phase-7",
     number: 7,
     title: "Fokusphase",
-    goal:
-      "Spezialisierung und Routine aufbauen, statt ständig zwischen verschiedenen Ansätzen zu wechseln – und herausfinden, wie man sich im aktiven Trading verhält.",
     theory: [],
     practiceIntro:
-      "Welche zwei Setups aus Phase 6 haben dir am besten gefallen? Diese werden nun in einem Markt aktiv gehandelt. Definiere dir im Vorhinein feste Regeln, die du während des aktiven Handels einhalten möchtest. Jeder Trade wird vollständig dokumentiert. So entsteht eine strukturierte Arbeitsweise und die Fähigkeit, konsistent nach klaren Regeln zu handeln – und der spätere Persönlichkeitstest kann bereits mit echter Markterfahrung beantwortet werden.",
+      "Welche zwei Setups aus Phase 6 haben dir am besten gefallen? Diese handelst du nun aktiv in einem Markt. Lege dir vorab feste Regeln fest, die du während des aktiven Handels einhältst, und dokumentiere jeden Trade vollständig. So entsteht eine strukturierte Arbeitsweise und die Fähigkeit, konsistent nach klaren Regeln zu handeln – und du sammelst echte Markterfahrung, auf die du beim späteren Persönlichkeitstest aufbauen kannst.",
     practiceLists: [
       {
         heading: "Orientiere dich an folgenden Parametern:",
@@ -278,7 +299,7 @@ export const phases: LeitfadenPhase[] = [
     ],
     todos: [
       "Zwei Lieblings-Setups aus Phase 6 in einem Markt aktiv handeln",
-      "Feste Regeln vorab definieren und während des Handels einhalten",
+      "Trading Plan erstellen (Vorlage aus der Ausbildungswelt nutzen) und im Handel einhalten",
       "Jeden Trade vollständig dokumentieren (Charts, Bookmap, Emotionen, Fehler, Regelverstöße)",
     ],
   },
@@ -296,12 +317,37 @@ export const phases: LeitfadenPhase[] = [
       "In dieser Phase bestimmst du deine eigene Trading-Persönlichkeit. Anhand von 10–20 Fragen findest du heraus, welcher Trading-Stil am besten zu dir passt und mit welchen Tools und Chartdarstellungen du dich am wohlsten fühlst. Der Test ist in die Ausbildungswelt integriert und liefert nach dem Beantworten automatisch ein Ergebnis. Dieses ist lediglich eine Empfehlung, um Fokus zu setzen und Überforderung zu vermeiden – letztlich entscheidest du selbst über Ansatz (Scalping, Intraday oder dazwischen), Markt (NQ oder ES) und Chart-Setup (mit/ohne FPC, mit/ohne Bookmap etc.).",
     todos: [
       "Persönlichkeitstest absolvieren und Ergebnis als Empfehlung einordnen",
-      "Einen Mentoren-Call buchen, um deine Ausrichtung zu besprechen (keine Pflicht)",
+      "Einen Mentoren-Call buchen, um deine Ausrichtung zu besprechen (Empfehlung)",
     ],
   },
   {
     id: "phase-9",
     number: 9,
+    title: "Trading-Plan erstellen",
+    theory: [],
+    practiceIntro:
+      "Jetzt, wo dein Persönlichkeitstest und deine ersten aktiven Trades Klarheit über deine Ausrichtung geben, gießt du alles in einen verbindlichen Trading-Plan. Er legt fest, was du wann und wie handelst – von Markt und Ansatz über deine Kern-Setups und Regeln bis zu Risiko-, Zeit- und Tageslimits. Nutze die Vorlage aus der Ausbildungswelt und formuliere die Punkte so konkret, dass im Handel keine Interpretationsspielräume mehr bleiben.",
+    practiceLists: [
+      {
+        heading: "Dein Trading-Plan enthält mindestens:",
+        items: [
+          "Markt (NQ oder ES)",
+          "Ansatz (Scalping, Intraday oder dazwischen)",
+          "Deine 1–2 Kern-Setups mit klaren Regeln",
+          "Risiko pro Trade & Kontraktanzahl",
+          "Handelszeiten (EU-, US- oder Abend-Session)",
+          "Tageslimits (Daily Win/Loss) & Trade-Limits",
+          "Routine vor, während und nach dem Handel",
+        ],
+      },
+    ],
+    todos: [
+      "Erstelle deinen vollständigen Trading-Plan mit der Vorlage aus der Ausbildungswelt und halte dich im Handel konsequent daran.",
+    ],
+  },
+  {
+    id: "phase-10",
+    number: 10,
     title: "Performanceaufbau und Evaluation",
     theory: [
       {
@@ -338,9 +384,8 @@ export const phases: LeitfadenPhase[] = [
     ],
     todos: [
       "Jeden Trade im Journal (TradeTracer) dokumentieren (Screenshots mit TP, Entry, SL)",
-      "Wöchentliche Wochenreflexionen erstellen (Fehler, Erfolge, Emotionen)",
       "Tutorials erstellen, wie man seine Trades am besten dokumentiert und in TradeTracer einpflegt",
-      "Einen Mentoren-Call machen, um dein Vorgehen exakt zu besprechen (keine Pflicht)",
+      "Einen Mentoren-Call machen, um dein Vorgehen exakt zu besprechen (Empfehlung)",
     ],
   },
 ];
@@ -368,4 +413,4 @@ export const finaleSection: { title: string; body: string; theory: TheoryGroup[]
 };
 
 export const buddyNote: string =
-  "Der Trader wird an dieser Stelle automatisch einer Buddy-Gruppe von 2–3 Personen zugewiesen, die ebenfalls die gesamte Ausbildungswelt bis hierher erfolgreich durchgearbeitet haben und eine ähnliche Trading-Persönlichkeit aufweisen. Dafür gibst du an, welchen übergeordneten Handelsansatz (Scalping, Intraday oder etwas dazwischen) du verfolgst, welche Märkte du tradest und zu welchen Uhrzeiten du aktiv bist. So entsteht ein Austausch auf Augenhöhe, der gerade am Anfang einer Trader-Laufbahn sehr wichtig ist.";
+  "Trag deinen Trading-Stil ein, und wir matchen dich automatisch im Hintergrund mit 2–3 Tradern, die genauso ticken wie du – gleicher Markt, gleicher übergeordneter Ansatz und ähnliche Handelszeiten. So entsteht ein Austausch auf Augenhöhe, der gerade am Anfang einer Trader-Laufbahn sehr wertvoll ist.";

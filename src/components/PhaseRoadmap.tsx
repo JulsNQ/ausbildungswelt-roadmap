@@ -4,13 +4,14 @@ import { useState, useEffect, useRef, Fragment } from "react";
 import { motion } from "framer-motion";
 import { Check, Info, Flag, Map, ListOrdered, Sparkles, Layers } from "lucide-react";
 import { cn } from "@/lib/utils";
-import { phases, finaleSection, leitfadenIntro, buddyNote, type LeitfadenPhase } from "@/data/phases";
+import { phases, finaleSection, leitfadenIntro, type LeitfadenPhase } from "@/data/phases";
 import { usePhaseProgress } from "@/lib/phase-progress";
 import { GREEN, PhaseIcon, Collapsible } from "@/components/phase-ui";
 import PhaseDetailCard from "@/components/PhaseDetailCard";
 import MetroMap from "@/components/MetroMap";
 import IntroHowTo from "@/components/IntroHowTo";
 import FinaleSection from "@/components/FinaleSection";
+// import BuddyMatchCard from "@/components/BuddyMatch"; // TODO: Buddy-Gruppe kommt später wieder rein
 import { OfmAccessCard, MastermindSection } from "@/components/ExtraSections";
 import type { Tier } from "@/types";
 
@@ -141,7 +142,7 @@ function PhaseStepper({ selectedNum, currentNum, onSelect }: { selectedNum: numb
 }
 
 export default function PhaseRoadmap({ onSelectNode }: PhaseRoadmapProps) {
-  void onSelectNode;
+  const handleOpenModule = (nodeId: string) => onSelectNode?.(nodeId);
   const prog = usePhaseProgress();
   const currentNum = prog.currentPhaseNumber(phases);
   const [selectedNum, setSelectedNum] = useState(currentNum);
@@ -191,7 +192,7 @@ export default function PhaseRoadmap({ onSelectNode }: PhaseRoadmapProps) {
           <span className="eyebrow text-primary">Deine Ausbildungs-Roadmap</span>
         </div>
         <h2 className="font-display text-3xl font-extrabold leading-[1.05] tracking-tight text-foreground sm:text-[2.6rem]">
-          Leitfaden — in <span className="text-gradient-primary">9 Phasen</span> zum Trader
+          Leitfaden — in <span className="text-gradient-primary">{phases.length} Phasen</span> zum Trader
         </h2>
         <p className="mx-auto mt-3 max-w-lg text-sm leading-relaxed text-muted-foreground sm:text-[15px]">
           Eine Phase nach der anderen. Tippe eine Station an, um Theorie &amp; Praxis zu sehen.
@@ -217,16 +218,16 @@ export default function PhaseRoadmap({ onSelectNode }: PhaseRoadmapProps) {
             <PhaseStepper selectedNum={selectedNum} currentNum={currentNum} onSelect={setSelectedNum} />
           </div>
           <div ref={detailRef} className="scroll-mt-20">
-            <PhaseDetailCard phase={phase} total={phases.length} onPrev={goPrev} onNext={goNext} onJumpToPhase={setSelectedNum} />
+            <PhaseDetailCard phase={phase} total={phases.length} onPrev={goPrev} onNext={goNext} onJumpToPhase={setSelectedNum} onOpenModule={handleOpenModule} />
           </div>
         </>
       ) : (
         <>
           {/* Metro-Karte oben — Antippen einer Station zeigt die Phase unten */}
-          <div className="eyebrow mb-4 text-center text-muted-foreground">Dein Weg — alle 9 Phasen</div>
+          <div className="eyebrow mb-4 text-center text-muted-foreground">Dein Weg — alle {phases.length} Phasen</div>
           <MetroMap selectedNum={selectedNum} onSelect={selectFromMetro} />
           <div ref={detailRef} className="mt-8 scroll-mt-20">
-            <PhaseDetailCard phase={phase} total={phases.length} onPrev={goPrev} onNext={goNext} onJumpToPhase={selectFromMetro} />
+            <PhaseDetailCard phase={phase} total={phases.length} onPrev={goPrev} onNext={goNext} onJumpToPhase={selectFromMetro} onOpenModule={handleOpenModule} />
           </div>
         </>
       )}
@@ -234,14 +235,15 @@ export default function PhaseRoadmap({ onSelectNode }: PhaseRoadmapProps) {
       {/* Optionaler OFM-Zugang (WhatsApp). Mastermind nur bei aktivem Mastermind-Zugang. */}
       <div className="mt-8 space-y-4">
         <OfmAccessCard />
+        {/* TODO: Buddy-Gruppe kommt später wieder rein: <BuddyMatchCard /> */}
         {tier === "mastermind" && <MastermindSection tier={tier} />}
       </div>
 
       {/* Abschluss / Research – erst beim letzten Schritt (Phase 10) einblenden */}
       {selectedNum === phases.length && (
         <div className="mt-6">
-          <Collapsible title="Nach den 9 Phasen: Research & Abschluss" icon={<Flag className="h-4 w-4" />} defaultOpen>
-            <FinaleSection data={finaleSection} buddyNote={buddyNote} />
+          <Collapsible title={`Nach den ${phases.length} Phasen: Research & Abschluss`} icon={<Flag className="h-4 w-4" />} defaultOpen>
+            <FinaleSection data={finaleSection} />
           </Collapsible>
         </div>
       )}

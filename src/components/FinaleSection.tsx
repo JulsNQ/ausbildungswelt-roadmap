@@ -1,5 +1,5 @@
 import { motion } from "framer-motion";
-import { Trophy, Layers, Users } from "lucide-react";
+import { Trophy, Layers } from "lucide-react";
 import type { TheoryGroup } from "@/data/phases";
 
 interface FinaleData {
@@ -8,13 +8,7 @@ interface FinaleData {
   theory: TheoryGroup[];
 }
 
-export default function FinaleSection({
-  data,
-  buddyNote,
-}: {
-  data: FinaleData;
-  buddyNote: string;
-}) {
+export default function FinaleSection({ data }: { data: FinaleData }) {
   return (
     <motion.section
       initial={{ opacity: 0, y: 16 }}
@@ -90,18 +84,6 @@ export default function FinaleSection({
             </div>
           </div>
         )}
-
-        <div className="mt-6 rounded-2xl border border-primary/25 bg-primary/5 p-4 shadow-glow-sm sm:p-5">
-          <div className="flex items-center gap-2 text-sm font-display font-bold tracking-tight text-primary">
-            <span className="flex h-6 w-6 items-center justify-center rounded-md bg-primary/12 text-primary">
-              <Users className="h-3.5 w-3.5" />
-            </span>
-            Buddy-Gruppe
-          </div>
-          <p className="mt-2 text-sm leading-relaxed text-foreground">
-            {buddyNote}
-          </p>
-        </div>
       </div>
     </motion.section>
   );

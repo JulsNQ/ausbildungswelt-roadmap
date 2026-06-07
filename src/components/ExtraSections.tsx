@@ -6,9 +6,9 @@
 
 import { useState, useEffect } from "react";
 import { motion, AnimatePresence } from "framer-motion";
-import { MessageCircle, Sparkles, Lock, ChevronDown, Radio, Clock } from "lucide-react";
+import { MessageCircle, Sparkles, Lock, ChevronDown, Radio, Clock, Crown } from "lucide-react";
 import { cn } from "@/lib/utils";
-import { mastermindOffers, ofmAccess } from "@/data/phase-extras";
+import { mastermindOffers, ofmAccess, type MastermindOffer } from "@/data/phase-extras";
 import type { Tier } from "@/types";
 
 /** Optionaler OFM-Bereich: Zugänge & Organisation über WhatsApp. */
@@ -50,9 +50,51 @@ export function OfmAccessCard() {
   );
 }
 
+/** Angebots-Kacheln (Sonntags-Webinar, Live-Trading, 1:1 …) mit Akzent-Hue. */
+function OfferGrid({ offers, hue, unlocked }: { offers: MastermindOffer[]; hue: number; unlocked: boolean }) {
+  return (
+    <div className="grid gap-2.5 sm:grid-cols-2">
+      {offers.map((m) => {
+        const show = unlocked || m.forAll;
+        return (
+          <div key={m.label} className={cn("rounded-2xl border border-[hsl(var(--hairline))] bg-[hsl(0_0%_100%/0.02)] p-3.5 transition hover:-translate-y-0.5", !show && "opacity-70")}>
+            <div className="flex items-center gap-2">
+              <span className="flex h-6 w-6 shrink-0 items-center justify-center rounded-md" style={{ background: `hsl(${hue} 80% 60% / 0.12)`, color: `hsl(${hue} 80% 62%)` }}>
+                <Radio className="h-3.5 w-3.5" />
+              </span>
+              <span className="text-sm font-bold text-foreground">{m.label}</span>
+              {m.forAll && (
+                <span className="eyebrow rounded-full border border-success/25 bg-success/10 px-2.5 py-1 text-success">für alle</span>
+              )}
+              {m.comingSoon && (
+                <span className="eyebrow ml-auto rounded-full border border-[hsl(var(--hairline))] bg-[hsl(0_0%_100%/0.03)] px-2.5 py-1 text-muted-foreground">bald</span>
+              )}
+            </div>
+            <p className="mt-1 text-xs leading-relaxed text-muted-foreground">{m.purpose}</p>
+            {show ? (
+              <div className="mt-2 space-y-1.5">
+                <p className="text-xs leading-relaxed text-foreground">{m.outcome}</p>
+                <div className="flex items-start gap-1.5 text-[11px] text-muted-foreground">
+                  <Clock className="mt-0.5 h-3 w-3 shrink-0 text-primary" /> {m.timingNote}
+                </div>
+              </div>
+            ) : (
+              <div className="mt-2 flex items-center gap-1.5 text-[11px] font-medium" style={{ color: `hsl(${hue} 80% 62%)` }}>
+                <Lock className="h-3 w-3" /> Details mit Mastermind-Zugang
+              </div>
+            )}
+          </div>
+        );
+      })}
+    </div>
+  );
+}
+
 /** Mastermind – parallele Live-Begleitung. unlocked steuert das Gating. */
 export function MastermindSection({ tier }: { tier: Tier }) {
   const unlocked = tier === "mastermind";
+  const liveOffers = mastermindOffers.filter((m) => !m.excellence);
+  const excellenceOffers = mastermindOffers.filter((m) => m.excellence);
   const [open, setOpen] = useState(unlocked);
   // Beim Freischalten automatisch aufklappen.
   useEffect(() => { if (unlocked) setOpen(true); }, [unlocked]);
@@ -82,39 +124,23 @@ export function MastermindSection({ tier }: { tier: Tier }) {
       <AnimatePresence initial={false}>
         {open && (
           <motion.div initial={{ height: 0, opacity: 0 }} animate={{ height: "auto", opacity: 1 }} exit={{ height: 0, opacity: 0 }} className="overflow-hidden">
-            <div className="mt-4 grid gap-2.5 sm:grid-cols-2">
-              {mastermindOffers.map((m) => {
-                const show = unlocked || m.forAll;
-                return (
-                  <div key={m.label} className={cn("rounded-2xl border border-[hsl(var(--hairline))] bg-[hsl(0_0%_100%/0.02)] p-3.5 transition hover:-translate-y-0.5", !show && "opacity-70")}>
-                    <div className="flex items-center gap-2">
-                      <span className="flex h-6 w-6 shrink-0 items-center justify-center rounded-md" style={{ background: "hsl(330 80% 60% / 0.12)", color: "hsl(330 80% 62%)" }}>
-                        <Radio className="h-3.5 w-3.5" />
-                      </span>
-                      <span className="text-sm font-bold text-foreground">{m.label}</span>
-                      {m.forAll && (
-                        <span className="eyebrow rounded-full border border-success/25 bg-success/10 px-2.5 py-1 text-success">für alle</span>
-                      )}
-                      {m.comingSoon && (
-                        <span className="eyebrow ml-auto rounded-full border border-[hsl(var(--hairline))] bg-[hsl(0_0%_100%/0.03)] px-2.5 py-1 text-muted-foreground">bald</span>
-                      )}
+            <div className="mt-4">
+              <OfferGrid offers={liveOffers} hue={330} unlocked={unlocked} />
+
+              {excellenceOffers.length > 0 && (
+                <div className="mt-5 border-t border-[hsl(var(--hairline))] pt-4">
+                  <div className="mb-3 flex items-center gap-2.5">
+                    <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl" style={{ background: "hsl(40 90% 55% / 0.15)", color: "hsl(40 95% 62%)" }}>
+                      <Crown className="h-5 w-5" />
+                    </span>
+                    <div className="min-w-0">
+                      <h4 className="font-display text-base font-extrabold tracking-tight text-foreground">Exzellenz Mastermind</h4>
+                      <p className="text-xs text-muted-foreground">Die höchste Stufe – persönliches 1:1-Mentoring.</p>
                     </div>
-                    <p className="mt-1 text-xs leading-relaxed text-muted-foreground">{m.purpose}</p>
-                    {show ? (
-                      <div className="mt-2 space-y-1.5">
-                        <p className="text-xs leading-relaxed text-foreground">{m.outcome}</p>
-                        <div className="flex items-start gap-1.5 text-[11px] text-muted-foreground">
-                          <Clock className="mt-0.5 h-3 w-3 shrink-0 text-primary" /> {m.timingNote}
-                        </div>
-                      </div>
-                    ) : (
-                      <div className="mt-2 flex items-center gap-1.5 text-[11px] font-medium" style={{ color: "hsl(330 80% 62%)" }}>
-                        <Lock className="h-3 w-3" /> Details mit Mastermind-Zugang
-                      </div>
-                    )}
                   </div>
-                );
-              })}
+                  <OfferGrid offers={excellenceOffers} hue={40} unlocked={unlocked} />
+                </div>
+              )}
             </div>
             {!unlocked && (
               <p className="mt-3 text-center text-xs text-muted-foreground">

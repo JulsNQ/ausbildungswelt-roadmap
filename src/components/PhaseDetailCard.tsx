@@ -7,8 +7,8 @@
 import { useState, useEffect } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import {
-  ChevronRight, ChevronLeft, Film, Target, Trophy, Compass, Clock,
-  Network, ArrowRight, ArrowLeft, Layers,
+  ChevronRight, ChevronLeft, Film, Target, Trophy, Clock,
+  Network, ArrowRight, ArrowLeft, Layers, ExternalLink,
 } from "lucide-react";
 import { cn } from "@/lib/utils";
 import { phases, type LeitfadenPhase } from "@/data/phases";
@@ -16,7 +16,6 @@ import { phaseExtras } from "@/data/phase-extras";
 import { usePhaseProgress } from "@/lib/phase-progress";
 import { PhaseIcon, ProgressRing } from "@/components/phase-ui";
 import TheoryList from "@/components/TheoryList";
-import TodoChecklist from "@/components/TodoChecklist";
 
 interface PhaseDetailCardProps {
   phase: LeitfadenPhase;
@@ -24,6 +23,8 @@ interface PhaseDetailCardProps {
   onPrev: () => void;
   onNext: () => void;
   onJumpToPhase?: (n: number) => void;
+  /** Öffnet ein Modul/Video im Detail-Modal (an TheoryList durchgereicht). */
+  onOpenModule?: (nodeId: string) => void;
 }
 
 /** Flache, deduplizierte Liste aller Module einer Phase (für den Graph). */
@@ -38,7 +39,7 @@ function phaseModules(phase: LeitfadenPhase): string[] {
   return out;
 }
 
-export default function PhaseDetailCard({ phase, total, onPrev, onNext, onJumpToPhase }: PhaseDetailCardProps) {
+export default function PhaseDetailCard({ phase, total, onPrev, onNext, onJumpToPhase, onOpenModule }: PhaseDetailCardProps) {
   const prog = usePhaseProgress();
   const [descOpen, setDescOpen] = useState(false);
   useEffect(() => { setDescOpen(false); }, [phase.number]);
@@ -91,7 +92,7 @@ export default function PhaseDetailCard({ phase, total, onPrev, onNext, onJumpTo
               <span className="flex h-6 w-6 items-center justify-center rounded-md bg-primary/12 text-primary"><Film className="h-3.5 w-3.5" /></span>
               Das schaust du <span className="font-normal text-muted-foreground">· Theorie</span>
             </div>
-            {phase.theory.length ? <TheoryList groups={phase.theory} /> : <p className="text-sm text-muted-foreground">In dieser Phase keine neuen Videos — Fokus liegt auf der Praxis.</p>}
+            {phase.theory.length ? <TheoryList groups={phase.theory} onOpenModule={onOpenModule} /> : <p className="text-sm text-muted-foreground">In dieser Phase keine neuen Videos — Fokus liegt auf der Praxis.</p>}
             {extra?.timingNote && (
               <div className="mt-3 flex items-start gap-2 rounded-xl border border-[hsl(var(--hairline))] bg-[hsl(0_0%_100%/0.03)] p-3">
                 <Clock className="mt-0.5 h-3.5 w-3.5 shrink-0 text-primary" />
@@ -109,15 +110,6 @@ export default function PhaseDetailCard({ phase, total, onPrev, onNext, onJumpTo
               <span className="flex h-6 w-6 items-center justify-center rounded-md bg-primary/12 text-primary"><Target className="h-3.5 w-3.5" /></span>
               Das machst du <span className="font-normal text-muted-foreground">· Praxis</span>
             </div>
-            {extra?.howToStart && (
-              <div className="mb-3 flex items-start gap-2 rounded-xl border border-primary/25 bg-primary/5 p-3">
-                <Compass className="mt-0.5 h-3.5 w-3.5 shrink-0 text-primary" />
-                <div>
-                  <div className="eyebrow text-primary">So fängst du an</div>
-                  <p className="mt-1 text-xs leading-relaxed text-foreground">{extra.howToStart}</p>
-                </div>
-              </div>
-            )}
             {phase.practiceIntro && (
               <>
                 <p className={cn("text-sm leading-relaxed text-muted-foreground", !descOpen && "line-clamp-3")}>{phase.practiceIntro}</p>
@@ -129,14 +121,47 @@ export default function PhaseDetailCard({ phase, total, onPrev, onNext, onJumpTo
             {phase.practiceLists?.map((l, li) => (
               <div key={li} className="mt-3">
                 <div className="eyebrow mb-2 text-muted-foreground">{l.heading}</div>
-                <div className="flex flex-wrap gap-1.5">
+                <ul className="space-y-1">
                   {l.items.map((it, ii) => (
-                    <span key={ii} className="rounded-lg border border-[hsl(var(--hairline))] bg-[hsl(0_0%_100%/0.03)] px-2.5 py-1 text-[11px] text-foreground">{it}</span>
+                    <li key={ii} className="flex items-start gap-2 text-[13px] leading-relaxed text-foreground/90">
+                      <span aria-hidden className="mt-1.5 h-1 w-1 shrink-0 rounded-full bg-primary/70" />
+                      {it}
+                    </li>
                   ))}
-                </div>
+                </ul>
               </div>
             ))}
-            {phase.todos.length > 0 && <div className="mt-4 border-t border-[hsl(var(--hairline))] pt-3"><TodoChecklist phaseId={phase.id} todos={phase.todos} /></div>}
+
+            {/* Hilfsmittel & Tools – externe Ressourcen dieser Phase. */}
+            {phase.resources && phase.resources.length > 0 && (
+              <div className="mt-4">
+                <div className="eyebrow mb-2 text-muted-foreground">Hilfsmittel & Tools</div>
+                <div className="flex flex-wrap gap-1.5">
+                  {phase.resources.map((r, ri) =>
+                    r.url.startsWith("#") ? (
+                      <span
+                        key={ri}
+                        className="inline-flex items-center gap-1.5 rounded-lg border border-dashed border-[hsl(var(--hairline))] bg-[hsl(0_0%_100%/0.02)] px-2.5 py-1 text-[11px] text-muted-foreground"
+                      >
+                        {r.label} · Link folgt
+                      </span>
+                    ) : (
+                      <a
+                        key={ri}
+                        href={r.url}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="inline-flex items-center gap-1.5 rounded-lg border border-[hsl(var(--hairline))] bg-[hsl(0_0%_100%/0.03)] px-2.5 py-1 text-[11px] text-foreground transition hover:border-primary/50 hover:text-primary"
+                      >
+                        <ExternalLink className="h-3 w-3 shrink-0" />
+                        {r.label}
+                      </a>
+                    )
+                  )}
+                </div>
+              </div>
+            )}
+
           </div>
         </div>
 

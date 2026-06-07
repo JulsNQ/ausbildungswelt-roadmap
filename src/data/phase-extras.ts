@@ -5,84 +5,64 @@
 export interface PhaseExtra {
   /** Was kannst du nach dieser Phase? */
   outcome: string;
-  /** Wie fängst du in dieser Phase an? */
-  howToStart: string;
   /** Wann/Reihenfolge anschauen, Aufzeichnung vs. live. */
-  timingNote: string;
+  timingNote?: string;
 }
 
 export const phaseExtras: Record<number, PhaseExtra> = {
   1: {
     outcome:
-      "Du nimmst den Markt nicht mehr zufällig wahr, sondern erkennst Strukturen, Wahrscheinlichkeiten und wiederkehrende Verhaltensmuster – und kannst eigene M15- und Bias-Analysen für NQ und ES erstellen.",
-    howToStart:
-      "Starte mit dem Onboarding, dann Grundverständnis → Analyse → Bias. Erst Verständnis aufbauen, danach die ersten M15- und Bias-Analysen erstellen und mit den Musterlösungen abgleichen.",
+      "Du nimmst den Markt nicht mehr zufällig wahr, sondern erkennst Strukturen, Wahrscheinlichkeiten und wiederkehrende Verhaltensmuster – und kannst eigene Bias-Analysen für NQ und ES erstellen.",
     timingNote:
-      "Alles Aufzeichnungen – in der gelisteten Reihenfolge schauen (Onboarding zuerst). Jedes Video 2× ansehen: 1. Durchgang Verständnis, 2. Durchgang Notizen. Live-Calls brauchst du hier noch nicht – die laufen separat über den Mastermind-Bereich.",
+      "Live-Calls brauchst du hier noch nicht – die laufen separat über den Mastermind-Bereich.",
   },
   2: {
     outcome:
       "Deine Plattformen (Atas oder TradingView, optional Bookmap) laufen sauber inkl. Replay und Datenfeed – du bist technisch bereit für die Beobachtungsphase.",
-    howToStart:
-      "Konfiguriere zuerst eine Plattform (Atas oder TradingView). Datenfeed prüfen, dann mit eigenen Bias-Analysen an ausgewählten Tagen üben und mit Musterlösung abgleichen.",
-    timingNote:
-      "Setup-Videos in Reihenfolge (Technische Grundlagen → Datenfeed → Plattformen). Aufzeichnungen; bei Unsicherheit ins jeweilige Modul zurückspringen.",
   },
   3: {
     outcome:
       "Du verstehst die Marktmechanik und das Verhalten von Käufern und Verkäufern und kannst Marktverhalten lesen – ganz ohne schon aktiv zu traden.",
-    howToStart:
-      "Erst die Orderflow- und Management-Module schauen, dann mind. 2 Wochen täglich 60–90 Min beobachten (Woche 1 Price Action/FPC, Woche 2 Bookmap) – bewusst ohne Trades.",
     timingNote:
-      "Wichtigste Phase – nicht überspringen. Bevorzugte Beobachtungszeit 15–18 Uhr (US-Open). Aufzeichnungen + eigene Live-Beobachtung; noch keine Webinarpflicht.",
+      "Bevorzugte Beobachtungszeit ist 15–18 Uhr (US-Open) – wichtigste Phase, nicht überspringen.",
   },
   4: {
     outcome:
       "Du erkennst Marktcharakteristika (Konsolidierung, Akkumulation, Distribution, Exhaustion, Fakeouts) sicher und kannst begründen, ob und warum eine Situation handelbar war.",
-    howToStart:
-      "Erst die Fortgeschrittenen-Fundament-Module inkl. Orderflow Workshop schauen, dann je Charakteristik 10 Situationen in den Charts heraussuchen und schriftlich begründen.",
-    timingNote:
-      "Module der Reihe nach ansehen, danach praktisch anwenden. Aufzeichnungen.",
   },
   5: {
     outcome:
       "Du kennst die Scalping- und Intraday-Ansätze und hast pro Ansatz 10 dokumentierte Beispiele (Gewinner und Verlierer) – die Basis für deine spätere Edge.",
-    howToStart:
-      "Entscheide dich zunächst für Scalping ODER Intraday (gern auch beides). Pro Ansatz 10 Beispiele dokumentieren (Verlauf, Marktsituation, Location, Entry, SL, TP).",
-    timingNote:
-      "Strategie-Videos zuerst, dann das Research. Aufzeichnungen; Bookmap fürs Scalping-Research empfohlen (Monats-Abo lohnt sich).",
+    timingNote: "Für das Scalping-Research lohnt sich ein Bookmap-Monats-Abo.",
   },
   6: {
     outcome:
       "Du wendest deine Setups am Live-Markt (oder im Replay) an und dokumentierst pro Setup 4 Beispiele (2 Win, 2 Loss) inkl. Fill-or-Kill-Management.",
-    howToStart:
-      "Live-Markt-Analyse schauen, dann pro Setup 4 Beispiele traden (Replay möglich) und in TradeTracer einpflegen.",
-    timingNote:
-      "Live-Markt-Modul zuerst. Trades live oder im Replay; ab hier darfst du in TradeTracer dokumentieren.",
+    timingNote: "Ab hier darfst du deine Trades in TradeTracer dokumentieren.",
   },
   7: {
     outcome:
       "Du hast dich auf deine 2 Lieblings-Setups spezialisiert, handelst konsistent nach festen Regeln und kennst dein Verhalten im aktiven Trading.",
-    howToStart:
-      "Wähle 2 Setups aus Phase 6, definiere vorab feste Regeln (Risiko, Handelszeiten, Tages-/Trade-Limits) und handle sie aktiv in einem Markt – jeder Trade vollständig dokumentiert.",
     timingNote:
       "Keine neuen Videos – der Fokus liegt voll auf Praxis und Routine.",
   },
   8: {
     outcome:
       "Du kennst deine Trading-Persönlichkeit – welcher Stil, welcher Markt und welches Chart-Setup am besten zu dir passen.",
-    howToStart:
-      "Edge-Schmiede schauen, dann den integrierten Persönlichkeitstest (10–20 Fragen) absolvieren und das Ergebnis als Fokus-Empfehlung einordnen.",
     timingNote:
-      "Der Test ist in die Ausbildungswelt integriert und liefert direkt ein Ergebnis. Es ist eine Empfehlung, keine Vorschrift.",
+      "Der Test ist in die Ausbildungswelt integriert und liefert direkt eine Empfehlung (keine Vorschrift).",
   },
   9: {
     outcome:
-      "Du baust über mehrere Monate eine konstante Performance-Statistik auf (empf. mind. 3 positive Monate) und bist bereit für den Schritt ins EK/FK.",
-    howToStart:
-      "Nach deinem Tradingplan strukturiert im Demo handeln, jeden Trade im Journal (TradeTracer) dokumentieren und wöchentliche Reflexionen schreiben.",
+      "Du hast einen verbindlichen, schriftlichen Trading-Plan, der Markt, Ansatz, Setups, Regeln sowie Risiko-, Zeit- und Tageslimits klar festlegt – deine Grundlage für konsistenten, regelbasierten Handel.",
     timingNote:
-      "Research-, Psychologie- und Echtgeld-Module begleitend schauen. Erst ins EK/FK, wenn die Statistik über mehrere Monate trägt.",
+      "Keine neuen Videos – du verdichtest deine bisherige Erfahrung zu einem klaren Plan.",
+  },
+  10: {
+    outcome:
+      "Du baust über mehrere Monate eine konstante Performance-Statistik auf (empf. mind. 3 positive Monate) und bist bereit für den Schritt ins EK/FK.",
+    timingNote:
+      "Research-, Psychologie- und Echtgeld-Module begleitend; erst ins EK/FK, wenn die Statistik über mehrere Monate trägt.",
   },
 };
 
@@ -97,6 +77,8 @@ export interface MastermindOffer {
   comingSoon?: boolean;
   /** Für ALLE Mitglieder verfügbar (nicht Mastermind-exklusiv) → nicht gesperrt. */
   forAll?: boolean;
+  /** Gehört zur höchsten Stufe „Exzellenz Mastermind“ (eigene Sektion). */
+  excellence?: boolean;
 }
 
 export const mastermindOffers: MastermindOffer[] = [
@@ -126,11 +108,11 @@ export const mastermindOffers: MastermindOffer[] = [
     timingNote: "Termine flexibel – Kalender im Auge behalten; teils nur live.",
   },
   {
-    label: "Excellence 1:1 (Kian)",
+    label: "1:1-Mentoring mit Kian",
     purpose: "Persönliches 1:1-Mentoring direkt mit Kian auf dem Weg zum hauptberuflichen Trader.",
     outcome: "Individuelles Mentoring mit personalisierten Aufgaben und persönlicher Performance-Kontrolle.",
     timingNote: "Plätze stark begrenzt, Qualität über Quantität; rein persönliche Termine.",
-    comingSoon: true,
+    excellence: true,
   },
 ];
 

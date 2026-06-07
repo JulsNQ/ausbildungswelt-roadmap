@@ -1,9 +1,17 @@
-import { Video } from "lucide-react";
+import { Video, Play } from "lucide-react";
 import { cn } from "@/lib/utils";
+import { findNodeIdForModule } from "@/lib/module-links";
 import type { TheoryGroup } from "@/data/phases";
 
 interface TheoryListProps {
   groups: TheoryGroup[];
+  /**
+   * Öffnet das passende In-App-Modul-Detail (ModuleDetail-Sheet) anhand der
+   * Curriculum-Node-ID. Ist dies gesetzt und für ein Modul ein Knoten auffindbar,
+   * wird der Modul-Chip klickbar (öffnet die Lektion). Ohne diese Prop bleibt
+   * alles wie bisher (nicht-klickbare Chips).
+   */
+  onOpenModule?: (nodeId: string) => void;
 }
 
 /**
@@ -13,7 +21,7 @@ interface TheoryListProps {
  * (z.B. "67 Lektionen · 5h 46min"). Die Überschrift liefert die umgebende
  * Karte ("Das schaust du · Theorie") – hier bewusst keine zweite Überschrift.
  */
-export default function TheoryList({ groups }: TheoryListProps) {
+export default function TheoryList({ groups, onOpenModule }: TheoryListProps) {
   if (groups.length === 0) return null;
 
   return (
@@ -42,17 +50,48 @@ export default function TheoryList({ groups }: TheoryListProps) {
 
               {group.modules.length > 0 && (
                 <ul className="mt-2.5 flex flex-wrap gap-1.5 pl-[2.125rem]">
-                  {group.modules.map((mod, mi) => (
-                    <li
-                      key={`${mod}-${mi}`}
-                      className={cn(
-                        "inline-flex items-center rounded-full border border-[hsl(var(--hairline))]",
-                        "bg-[hsl(0_0%_100%/0.03)] px-2.5 py-1 text-xs text-muted-foreground transition"
-                      )}
-                    >
-                      {mod}
-                    </li>
-                  ))}
+                  {group.modules.map((mod, mi) => {
+                    const nodeId = onOpenModule
+                      ? findNodeIdForModule(mod, group.group)
+                      : undefined;
+
+                    // Klickbarer Chip → öffnet die passende Lektion (ModuleDetail).
+                    if (onOpenModule && nodeId) {
+                      return (
+                        // display:contents, damit der Button selbst Flex-Item bleibt
+                        // und das Wrap-Layout exakt wie bei den statischen Chips ist.
+                        <li key={`${mod}-${mi}`} className="contents">
+                          <button
+                            type="button"
+                            onClick={() => onOpenModule(nodeId)}
+                            aria-label={`Lektion öffnen: ${mod}`}
+                            className={cn(
+                              "inline-flex cursor-pointer items-center gap-1 rounded-full",
+                              "border border-[hsl(var(--hairline))] bg-[hsl(0_0%_100%/0.03)]",
+                              "px-2.5 py-1 text-xs text-muted-foreground transition",
+                              "hover:border-primary/50 hover:text-foreground"
+                            )}
+                          >
+                            <Play className="h-3 w-3 shrink-0 text-primary" aria-hidden />
+                            {mod}
+                          </button>
+                        </li>
+                      );
+                    }
+
+                    // Statischer Chip (unverändert, Abwärtskompatibilität).
+                    return (
+                      <li
+                        key={`${mod}-${mi}`}
+                        className={cn(
+                          "inline-flex items-center rounded-full border border-[hsl(var(--hairline))]",
+                          "bg-[hsl(0_0%_100%/0.03)] px-2.5 py-1 text-xs text-muted-foreground transition"
+                        )}
+                      >
+                        {mod}
+                      </li>
+                    );
+                  })}
                 </ul>
               )}
             </li>

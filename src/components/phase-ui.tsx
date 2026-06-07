@@ -6,14 +6,14 @@ import { useState, type ReactNode } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import {
   ChevronDown, Flag, BookOpen, Wrench, Eye, Layers, Crosshair, Focus,
-  UserCog, TrendingUp,
+  UserCog, ClipboardList, TrendingUp,
 } from "lucide-react";
 import { cn } from "@/lib/utils";
 
 export const GREEN = "#22c55e";
 
 export const PHASE_ICONS = [
-  Flag, BookOpen, Wrench, Eye, Layers, Crosshair, Focus, UserCog, TrendingUp,
+  Flag, BookOpen, Wrench, Eye, Layers, Crosshair, Focus, UserCog, ClipboardList, TrendingUp,
 ];
 
 export function PhaseIcon({ n, className }: { n: number; className?: string }) {
