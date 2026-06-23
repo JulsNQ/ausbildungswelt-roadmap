@@ -39,7 +39,7 @@ import { Input } from "@/components/ui/input";
 import { ScrollArea } from "@/components/ui/scroll-area";
 import { askAssistant } from "@/lib/assistant";
 import { phases, type LeitfadenPhase } from "@/data/phases";
-import { usePhaseProgress } from "@/lib/phase-progress";
+import { currentPhaseNumber, isPhaseComplete } from "@/lib/phase-progress";
 import { cn } from "@/lib/utils";
 import type {
   ChatMessage,
@@ -305,10 +305,11 @@ function TypingIndicator() {
 function SupportChat({
   open,
   onOpenChange,
+  progress,
 }: SupportChatProps) {
-  const prog = usePhaseProgress();
-  const currentPhase = prog.currentPhaseNumber(phases);
-  const donePhases = phases.filter((p) => prog.phaseDone(p)).map((p) => p.number);
+  const passed = new Set(progress.completedNodeIds);
+  const currentPhase = currentPhaseNumber(phases, passed);
+  const donePhases = phases.filter((p) => isPhaseComplete(p, passed)).map((p) => p.number);
   const tier = readTier();
 
   const [messages, setMessages] = React.useState<ChatMessage[]>([]);

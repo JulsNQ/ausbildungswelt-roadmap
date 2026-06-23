@@ -1,57 +1,17 @@
 "use client";
 
 // Zusatz-Sektionen unter der Roadmap:
-//  - OfmAccessCard: optionaler Orderflow-Mastery-Bereich mit WhatsApp (Zugänge/Orga).
 //  - MastermindSection: parallele Live-Begleitung, gated nach Tier.
 
 import { useState, useEffect } from "react";
 import { motion, AnimatePresence } from "framer-motion";
-import { MessageCircle, Sparkles, Lock, ChevronDown, Radio, Clock, Crown } from "lucide-react";
+import { Sparkles, Lock, ChevronDown, Radio, Clock, Crown } from "lucide-react";
 import { cn } from "@/lib/utils";
-import { mastermindOffers, ofmAccess, type MastermindOffer } from "@/data/phase-extras";
+import { mastermindOffers, type MastermindOffer } from "@/data/phase-extras";
 import type { Tier } from "@/types";
 
-/** Optionaler OFM-Bereich: Zugänge & Organisation über WhatsApp. */
-export function OfmAccessCard() {
-  const isPlaceholder = ofmAccess.whatsappUrl.includes("REPLACE_MICH");
-  return (
-    <div className="glass relative overflow-hidden rounded-2xl border border-success/25 bg-success/5 p-5 shadow-glow-success">
-      <div aria-hidden className="pointer-events-none absolute -right-10 -top-12 h-40 w-40 rounded-full bg-success/10 blur-3xl" />
-      <div className="relative flex items-start gap-3">
-        <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-success/15 text-success">
-          <MessageCircle className="h-5 w-5" />
-        </span>
-        <div className="min-w-0 flex-1">
-          <h3 className="font-display text-lg font-extrabold tracking-tight text-foreground">{ofmAccess.title}</h3>
-          <p className="mt-1 text-sm leading-relaxed text-muted-foreground">{ofmAccess.description}</p>
-          <div className="mt-3 flex flex-wrap items-center gap-2">
-            <a
-              href={ofmAccess.whatsappUrl}
-              target="_blank"
-              rel="noopener noreferrer"
-              aria-disabled={isPlaceholder}
-              onClick={(e) => { if (isPlaceholder) e.preventDefault(); }}
-              className={cn(
-                "inline-flex items-center gap-2 rounded-xl px-4 py-2 text-sm font-bold transition-all",
-                isPlaceholder
-                  ? "cursor-not-allowed bg-success/20 text-success/70"
-                  : "bg-success text-success-foreground shadow-glow-success hover:-translate-y-px hover:brightness-110",
-              )}
-            >
-              <MessageCircle className="h-4 w-4" /> {ofmAccess.whatsappLabel}
-            </a>
-            {isPlaceholder && (
-              <span className="text-xs text-muted-foreground">Link folgt – wird noch eingetragen.</span>
-            )}
-          </div>
-        </div>
-      </div>
-    </div>
-  );
-}
-
 /** Angebots-Kacheln (Sonntags-Webinar, Live-Trading, 1:1 …) mit Akzent-Hue. */
-function OfferGrid({ offers, hue, unlocked }: { offers: MastermindOffer[]; hue: number; unlocked: boolean }) {
+function OfferGrid({ offers, hue, unlocked, lockLabel }: { offers: MastermindOffer[]; hue: number; unlocked: boolean; lockLabel: string }) {
   return (
     <div className="grid gap-2.5 sm:grid-cols-2">
       {offers.map((m) => {
@@ -80,7 +40,7 @@ function OfferGrid({ offers, hue, unlocked }: { offers: MastermindOffer[]; hue: 
               </div>
             ) : (
               <div className="mt-2 flex items-center gap-1.5 text-[11px] font-medium" style={{ color: `hsl(${hue} 80% 62%)` }}>
-                <Lock className="h-3 w-3" /> Details mit Mastermind-Zugang
+                <Lock className="h-3 w-3" /> Details mit {lockLabel}
               </div>
             )}
           </div>
@@ -92,57 +52,77 @@ function OfferGrid({ offers, hue, unlocked }: { offers: MastermindOffer[]; hue: 
 
 /** Mastermind – parallele Live-Begleitung. unlocked steuert das Gating. */
 export function MastermindSection({ tier }: { tier: Tier }) {
-  const unlocked = tier === "mastermind";
+  // Mastermind schaltet die Live-Formate frei; Excellence ist die höhere Stufe und
+  // schaltet zusätzlich die Excellence-Angebote (1:1-Mentoring mit Kian) frei.
+  const isMastermind = tier === "mastermind" || tier === "excellence";
+  const isExcellence = tier === "excellence";
   const liveOffers = mastermindOffers.filter((m) => !m.excellence);
   const excellenceOffers = mastermindOffers.filter((m) => m.excellence);
-  const [open, setOpen] = useState(unlocked);
-  // Beim Freischalten automatisch aufklappen.
-  useEffect(() => { if (unlocked) setOpen(true); }, [unlocked]);
+  // Immer aufgeklappt: Nicht-Member sehen sofort den (gesperrten) Preview der Formate.
+  const [open, setOpen] = useState(true);
+  useEffect(() => { if (isMastermind) setOpen(true); }, [isMastermind]);
+
+  const lockBadge = { borderColor: "hsl(330 80% 62% / 0.5)", color: "hsl(330 80% 62%)", background: "hsl(330 80% 60% / 0.06)" };
 
   return (
     <div className="glass relative overflow-hidden rounded-2xl border border-dashed p-5" style={{ borderColor: "hsl(330 80% 60% / 0.4)" }}>
       <div aria-hidden className="pointer-events-none absolute -right-12 -top-14 h-44 w-44 rounded-full blur-3xl" style={{ background: "hsl(330 80% 60% / 0.12)" }} />
-      <button onClick={() => setOpen((o) => !o)} className="relative flex w-full items-center gap-2.5 text-left">
-        <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl" style={{ background: "hsl(330 80% 60% / 0.15)", color: "hsl(330 80% 62%)" }}>
-          <Sparkles className="h-5 w-5" />
-        </span>
-        <div className="min-w-0 flex-1">
-          <h3 className="flex items-center gap-2 font-display text-lg font-extrabold tracking-tight text-foreground">
-            Mastermind
-            <span className="text-xs font-normal text-muted-foreground">· parallele Live-Begleitung</span>
-          </h3>
-          <p className="text-xs text-muted-foreground">Läuft begleitend zu jeder Phase – live mit Kaan & Team.</p>
+      <button onClick={() => setOpen((o) => !o)} className="relative w-full text-left">
+        <div className="flex items-start gap-2.5">
+          <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl" style={{ background: "hsl(330 80% 60% / 0.15)", color: "hsl(330 80% 62%)" }}>
+            <Sparkles className="h-5 w-5" />
+          </span>
+          <div className="min-w-0 flex-1">
+            <h3 className="flex flex-wrap items-center gap-x-2 gap-y-0.5 font-display text-lg font-extrabold leading-tight tracking-tight text-foreground">
+              Mastermind
+              <span className="text-xs font-normal text-muted-foreground">· parallele Live-Begleitung</span>
+            </h3>
+            <p className="mt-0.5 text-xs text-muted-foreground">Läuft begleitend zu jeder Phase – live mit Kaan & Team.</p>
+          </div>
+          {/* Desktop: Freischalten-Badge inline rechts. Auf dem Handy ist sie zu breit
+              und wandert unter den Titel (eigene Zeile unten) → kein Überlappen mehr. */}
+          {!isMastermind && (
+            <span className="eyebrow hidden shrink-0 items-center gap-1 rounded-full border px-2.5 py-1 sm:inline-flex" style={lockBadge}>
+              <Lock className="h-3 w-3" /> Mit Mastermind freischalten
+            </span>
+          )}
+          <ChevronDown className={cn("ml-1 mt-0.5 h-4 w-4 shrink-0 text-muted-foreground transition", open && "rotate-180")} />
         </div>
-        {!unlocked && (
-          <span className="eyebrow inline-flex shrink-0 items-center gap-1 rounded-full border px-2.5 py-1" style={{ borderColor: "hsl(330 80% 62% / 0.5)", color: "hsl(330 80% 62%)", background: "hsl(330 80% 60% / 0.06)" }}>
+        {/* Mobile: Freischalten-Badge als eigene, volle Zeile. */}
+        {!isMastermind && (
+          <span className="eyebrow mt-3 flex w-full items-center justify-center gap-1 rounded-full border px-2.5 py-1.5 sm:hidden" style={lockBadge}>
             <Lock className="h-3 w-3" /> Mit Mastermind freischalten
           </span>
         )}
-        <ChevronDown className={cn("ml-1 h-4 w-4 shrink-0 text-muted-foreground transition", open && "rotate-180")} />
       </button>
 
       <AnimatePresence initial={false}>
         {open && (
           <motion.div initial={{ height: 0, opacity: 0 }} animate={{ height: "auto", opacity: 1 }} exit={{ height: 0, opacity: 0 }} className="overflow-hidden">
             <div className="mt-4">
-              <OfferGrid offers={liveOffers} hue={330} unlocked={unlocked} />
+              <OfferGrid offers={liveOffers} hue={330} unlocked={isMastermind} lockLabel="Mastermind-Zugang" />
 
               {excellenceOffers.length > 0 && (
                 <div className="mt-5 border-t border-[hsl(var(--hairline))] pt-4">
-                  <div className="mb-3 flex items-center gap-2.5">
+                  <div className="mb-3 flex flex-wrap items-center gap-2.5">
                     <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl" style={{ background: "hsl(40 90% 55% / 0.15)", color: "hsl(40 95% 62%)" }}>
                       <Crown className="h-5 w-5" />
                     </span>
                     <div className="min-w-0">
-                      <h4 className="font-display text-base font-extrabold tracking-tight text-foreground">Exzellenz Mastermind</h4>
-                      <p className="text-xs text-muted-foreground">Die höchste Stufe – persönliches 1:1-Mentoring.</p>
+                      <h4 className="font-display text-base font-extrabold tracking-tight text-foreground">Excellence Mastermind</h4>
+                      <p className="text-xs text-muted-foreground">Die höchste Stufe – noch eine Schippe über Mastermind.</p>
                     </div>
+                    {!isExcellence && (
+                      <span className="eyebrow ml-auto inline-flex max-w-full items-start gap-1 rounded-full border px-2.5 py-1" style={{ borderColor: "hsl(40 95% 62% / 0.5)", color: "hsl(40 95% 62%)", background: "hsl(40 90% 55% / 0.06)" }}>
+                        <Lock className="mt-px h-3 w-3 shrink-0" /> Nur mit Excellence Mastermind
+                      </span>
+                    )}
                   </div>
-                  <OfferGrid offers={excellenceOffers} hue={40} unlocked={unlocked} />
+                  <OfferGrid offers={excellenceOffers} hue={40} unlocked={isExcellence} lockLabel="Excellence Mastermind Zugang" />
                 </div>
               )}
             </div>
-            {!unlocked && (
+            {!isMastermind && (
               <p className="mt-3 text-center text-xs text-muted-foreground">
                 Du bist im <b className="text-foreground">Orderflow Mastery</b>-Zugang. Mit Mastermind kommen diese Live-Formate dazu.
               </p>

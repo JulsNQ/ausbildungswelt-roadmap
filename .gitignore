@@ -3,3 +3,10 @@ node_modules
 dist
 *.tsbuildinfo
 .DS_Store
+
+# Auth/Session-Crawl-Artefakte (enthalten Login-Cookies) – NIE committen/deployen
+design-variants/app/tv-state.json
+
+# Interne Crawl-/Debug-Artefakte (Skripte + Member-Area-Screenshots) – nicht ins öffentliche Repo
+debug/
+design-variants/

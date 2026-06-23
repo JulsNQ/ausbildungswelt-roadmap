@@ -5,20 +5,41 @@
 import { useState, type ReactNode } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import {
-  ChevronDown, Flag, BookOpen, Wrench, Eye, Layers, Crosshair, Focus,
-  UserCog, ClipboardList, TrendingUp,
+  ChevronDown, Flag, BookOpen, Brain, Wrench, ShieldCheck, Activity,
+  Crosshair, Hammer, HeartPulse, Banknote, TrendingUp, FlaskConical,
 } from "lucide-react";
 import { cn } from "@/lib/utils";
+import { categories, type CategoryId } from "@/data/phases";
 
 export const GREEN = "#22c55e";
 
+// Genau 12 Icons – eines je Haupt-Phase (1..12). Zugriff per number über (n-1).
 export const PHASE_ICONS = [
-  Flag, BookOpen, Wrench, Eye, Layers, Crosshair, Focus, UserCog, ClipboardList, TrendingUp,
+  Flag,         // 1 – Onboarding + Grundverständnis
+  BookOpen,     // 2 – Grundlagen-Analyse
+  Brain,        // 3 – BIAS + Spielfeldanalyse
+  Wrench,       // 4 – Technische Grundlagen
+  ShieldCheck,  // 5 – Management
+  Activity,     // 6 – Orderflow + Fundament
+  Crosshair,    // 7 – Handelsansätze (Scalping/Intraday/Live)
+  Hammer,       // 8 – Edge-Schmiede + Tradingplan
+  HeartPulse,   // 9 – Trading-Psychologie
+  Banknote,     // 10 – Umsetzung Echt-/Fremdkapital
+  TrendingUp,   // 11 – Skalierung
+  FlaskConical, // 12 – Researchwelt
 ];
 
 export function PhaseIcon({ n, className }: { n: number; className?: string }) {
   const C = PHASE_ICONS[(n - 1) % PHASE_ICONS.length] ?? BookOpen;
   return <C className={className} />;
+}
+
+/**
+ * Liefert das hsl-Tripel der Kategorie (ohne hsl()), z.B. "212 90% 60%".
+ * Nutzung: `hsl(${categoryColor(p.category)})`. Fallback: primary-Tripel.
+ */
+export function categoryColor(id: CategoryId): string {
+  return categories.find((c) => c.id === id)?.color ?? "33 94% 50%";
 }
 
 export function ProgressRing({ pct }: { pct: number }) {

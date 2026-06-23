@@ -1,38 +1,40 @@
-import { Video, Play } from "lucide-react";
+"use client";
+
+import { Video, Check, Play, Lock } from "lucide-react";
 import { cn } from "@/lib/utils";
+import { moduleUrl } from "@/data/video-links";
 import { findNodeIdForModule } from "@/lib/module-links";
 import type { TheoryGroup } from "@/data/phases";
 
 interface TheoryListProps {
   groups: TheoryGroup[];
-  /**
-   * Öffnet das passende In-App-Modul-Detail (ModuleDetail-Sheet) anhand der
-   * Curriculum-Node-ID. Ist dies gesetzt und für ein Modul ein Knoten auffindbar,
-   * wird der Modul-Chip klickbar (öffnet die Lektion). Ohne diese Prop bleibt
-   * alles wie bisher (nicht-klickbare Chips).
-   */
+  /** Bestandene Curriculum-Node-IDs → grünes Häkchen am Modul. */
+  passed?: Set<string>;
+  /** Klick auf ein Modul → öffnet die Modul-Ansicht (sofern kein externer Video-Link). */
   onOpenModule?: (nodeId: string) => void;
+  /** Phase gesperrt → Module als Vorschau (ausgegraut, nicht klickbar). */
+  locked?: boolean;
 }
 
 /**
- * Rendert die Video-Gruppen einer Phase (Theorie-Block). Je TheoryGroup ein
- * Block mit fettem Gruppentitel (Video-Icon) und den Modulen als dezente Chips
- * darunter. Falls Lektionen/Dauer vorhanden, werden sie rechts klein angezeigt
- * (z.B. "67 Lektionen · 5h 46min"). Die Überschrift liefert die umgebende
- * Karte ("Das schaust du · Theorie") – hier bewusst keine zweite Überschrift.
+ * Rendert die Video-Gruppen einer Phase. Je Gruppe ein Block mit Titel (+ Lektionen/
+ * Dauer) und den Modulen als Chips. Ein Modul-Chip ist klickbar und führt direkt zum
+ * Modul: zum echten Video, sobald in `video-links.ts` eine URL hinterlegt ist, sonst
+ * zur In-App-Modul-Ansicht. Bestandene Module (aus den realen Abschlussprüfungen)
+ * bekommen ein grünes Häkchen.
  */
-export default function TheoryList({ groups, onOpenModule }: TheoryListProps) {
+export default function TheoryList({ groups, passed, onOpenModule, locked }: TheoryListProps) {
   if (groups.length === 0) return null;
 
   return (
-    <section aria-label="Anzusehende Videos (Theorie)">
+    <section aria-label="Videos der Phase">
       <ul className="space-y-3">
         {groups.map((group, gi) => {
           const meta = formatMeta(group);
           return (
             <li
               key={`${group.group}-${gi}`}
-              className="rounded-2xl border border-[hsl(var(--hairline))] bg-[hsl(0_0%_100%/0.02)] p-3.5 transition hover:-translate-y-0.5"
+              className="rounded-2xl border border-[hsl(var(--hairline))] bg-[hsl(0_0%_100%/0.02)] p-3.5"
             >
               <div className="flex items-start justify-between gap-3">
                 <span className="flex min-w-0 items-center gap-2.5 font-display text-sm font-bold tracking-tight text-foreground">
@@ -51,45 +53,53 @@ export default function TheoryList({ groups, onOpenModule }: TheoryListProps) {
               {group.modules.length > 0 && (
                 <ul className="mt-2.5 flex flex-wrap gap-1.5 pl-[2.125rem]">
                   {group.modules.map((mod, mi) => {
-                    const nodeId = onOpenModule
-                      ? findNodeIdForModule(mod, group.group)
-                      : undefined;
-
-                    // Klickbarer Chip → öffnet die passende Lektion (ModuleDetail).
-                    if (onOpenModule && nodeId) {
+                    if (locked) {
                       return (
-                        // display:contents, damit der Button selbst Flex-Item bleibt
-                        // und das Wrap-Layout exakt wie bei den statischen Chips ist.
-                        <li key={`${mod}-${mi}`} className="contents">
-                          <button
-                            type="button"
-                            onClick={() => onOpenModule(nodeId)}
-                            aria-label={`Lektion öffnen: ${mod}`}
-                            className={cn(
-                              "inline-flex cursor-pointer items-center gap-1 rounded-full",
-                              "border border-[hsl(var(--hairline))] bg-[hsl(0_0%_100%/0.03)]",
-                              "px-2.5 py-1 text-xs text-muted-foreground transition",
-                              "hover:border-primary/50 hover:text-foreground"
-                            )}
-                          >
-                            <Play className="h-3 w-3 shrink-0 text-primary" aria-hidden />
-                            {mod}
-                          </button>
+                        <li key={`${mod}-${mi}`} className="inline-flex items-center gap-1.5 rounded-md border border-[hsl(var(--hairline))] bg-[hsl(0_0%_100%/0.02)] px-2.5 py-1 text-xs text-muted-foreground/70">
+                          <Lock className="h-3 w-3 shrink-0 opacity-70" aria-hidden />{mod}
                         </li>
                       );
                     }
+                    const nodeId = findNodeIdForModule(mod, group.group);
+                    const done = Boolean(nodeId && passed?.has(nodeId));
+                    const url = moduleUrl(mod);
+                    const canOpen = Boolean(url) || Boolean(nodeId && onOpenModule);
 
-                    // Statischer Chip (unverändert, Abwärtskompatibilität).
-                    return (
-                      <li
-                        key={`${mod}-${mi}`}
-                        className={cn(
-                          "inline-flex items-center rounded-full border border-[hsl(var(--hairline))]",
-                          "bg-[hsl(0_0%_100%/0.03)] px-2.5 py-1 text-xs text-muted-foreground transition"
-                        )}
-                      >
+                    const cls = cn(
+                      "inline-flex items-center gap-1.5 rounded-md border px-2.5 py-1 text-xs transition",
+                      done
+                        ? "border-success/40 bg-success/10 text-foreground"
+                        : "border-[hsl(var(--hairline))] bg-[hsl(0_0%_100%/0.03)] text-muted-foreground",
+                      canOpen && "cursor-pointer hover:border-primary/50 hover:text-foreground",
+                    );
+
+                    const inner = (
+                      <>
+                        {done ? (
+                          <Check className="h-3 w-3 shrink-0 text-success" aria-hidden />
+                        ) : canOpen ? (
+                          <Play className="h-3 w-3 shrink-0 text-primary" aria-hidden />
+                        ) : null}
                         {mod}
-                      </li>
+                      </>
+                    );
+
+                    if (url) {
+                      return (
+                        <li key={`${mod}-${mi}`} className="contents">
+                          <a href={url} target="_blank" rel="noopener noreferrer" className={cls}>{inner}</a>
+                        </li>
+                      );
+                    }
+                    if (nodeId && onOpenModule) {
+                      return (
+                        <li key={`${mod}-${mi}`} className="contents">
+                          <button type="button" onClick={() => onOpenModule(nodeId)} aria-label={`Modul öffnen: ${mod}`} className={cls}>{inner}</button>
+                        </li>
+                      );
+                    }
+                    return (
+                      <li key={`${mod}-${mi}`} className={cls}>{inner}</li>
                     );
                   })}
                 </ul>

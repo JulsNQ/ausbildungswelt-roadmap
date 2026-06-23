@@ -1,178 +1,106 @@
-import * as React from "react";
-import { motion } from "framer-motion";
-import { BookOpen, MessageCircle, Play, TrendingUp, Sun, Moon } from "lucide-react";
+"use client";
 
+// Top-Nav im echten ausbildungswelt.traivend.com-Look: echtes Logo + Wortmarke,
+// Navigationslinks, Gamification-Chips (Level / XP / Streak), Wissens-/Lotse- und
+// Theme-Icons, Upgrade-Pill und Avatar. Light/Dark umschaltbar. Mobil: Dropdown-Menü.
+
+import { useState } from "react";
+import { Flame, MessageCircle, BookOpen, Crown, Sun, Moon, Menu, X } from "lucide-react";
 import type { Curriculum, Tier, UserProgress } from "@/types";
 import { cn } from "@/lib/utils";
-import { Button } from "@/components/ui/button";
-import { phases } from "@/data/phases";
-import { usePhaseProgress } from "@/lib/phase-progress";
 
 export interface ProgressHeaderProps {
   curriculum: Curriculum;
   progress: UserProgress;
-  /** Aktuell gewähltes Paket/Tier. */
   tier: Tier;
-  /** Umschalter für das Paket/Tier. */
   onTierChange: (tier: Tier) => void;
   onOpenChat: () => void;
   onOpenKB: () => void;
 }
 
-export function ProgressHeader({
-  progress,
-  onOpenChat,
-  onOpenKB,
-}: ProgressHeaderProps) {
-  // Gesamtfortschritt jetzt phasenbasiert (9 Phasen, To-Do-Erledigung).
-  const { overallPct, currentPhaseNumber } = usePhaseProgress();
-  const pct = overallPct(phases);
-  const currentPhase = currentPhaseNumber(phases);
-  const totalPhases = phases.length;
+const NAV = ["Dashboard", "Ausbildung", "Wissen", "Events", "Mentoring", "Community", "Sonstiges"];
 
-  const [isDark, setIsDark] = React.useState(() =>
+// Gamification-Optik (Demo-Werte – echte Zahlen kommen später aus der Plattform).
+const LEVEL = 5;
+const XP = "2.459";
+const STREAK = 5;
+
+export function ProgressHeader({ tier, onTierChange, onOpenChat, onOpenKB }: ProgressHeaderProps) {
+  const tierActive = tier !== "beide";
+  const tierLabel = tier === "excellence" ? "Excellence" : tier === "mastermind" ? "Mastermind" : "Upgrade";
+  const [isDark, setIsDark] = useState(() =>
     typeof document !== "undefined" ? document.documentElement.classList.contains("dark") : true,
   );
+  const [menuOpen, setMenuOpen] = useState(false);
+
   const toggleTheme = () => {
     const root = document.documentElement;
     const next = !root.classList.contains("dark");
     root.classList.toggle("dark", next);
-    try {
-      localStorage.setItem("theme", next ? "dark" : "light");
-    } catch (e) {
-      /* ignore */
-    }
+    try { localStorage.setItem("theme", next ? "dark" : "light"); } catch { /* ignore */ }
     setIsDark(next);
   };
 
-  const handleContinue = () => {
-    // "Fortsetzen": Aktuelle Station markieren -> wird vom Host/UI verarbeitet.
-    // Wir nutzen das Chat-Panel als Lotsen, falls keine aktive Station gesetzt ist.
-    const ev = new CustomEvent("abw:continue", {
-      detail: { nodeId: progress.currentNodeId },
-    });
-    window.dispatchEvent(ev);
-  };
+  const logoSrc = isDark ? "/traivend-icon.png" : "/traivend-icon-light.png";
+  // Demo-Toggle: beide → Mastermind → Excellence → beide (im Host kommt der Tier real).
+  const toggleTier = () => onTierChange(tier === "beide" ? "mastermind" : tier === "mastermind" ? "excellence" : "beide");
 
   return (
-    <header className="sticky top-0 z-40 w-full border-b border-[hsl(var(--hairline))] bg-background/70 backdrop-blur-xl">
-      <div className="mx-auto flex h-16 max-w-7xl items-center gap-4 px-4 sm:px-6">
-        {/* Marke (links) */}
-        <div className="flex shrink-0 items-center gap-3">
-          <div
-            aria-hidden
-            className="flex h-10 w-10 items-center justify-center rounded-xl bg-gradient-to-br from-primary-glow to-primary text-primary-foreground shadow-glow-sm"
-          >
-            <TrendingUp className="h-5 w-5" strokeWidth={2.75} />
-          </div>
-          <div className="flex min-w-0 flex-col gap-1 leading-none">
-            <span className="font-display text-sm font-extrabold tracking-wide text-foreground">
-              TRAIVEND
-            </span>
-            <span className="eyebrow text-primary">Ausbildungswelt</span>
-          </div>
-        </div>
+    <header className="topbar">
+      <div className="topbar-inner">
+        <a className="brand" href="#" aria-label="Traivend Ausbildungswelt">
+          <img src={logoSrc} alt="Traivend" />
+          <span className="word">
+            <span className="mark">TRAIVEND</span>
+            <span className="sub">AUSBILDUNGSWELT</span>
+          </span>
+        </a>
 
-        {/* Gesamtfortschritt (Mitte) – phasenbasiert */}
-        <div className="hidden min-w-0 flex-1 items-center gap-3 md:flex">
-          <div className="mx-auto min-w-0 max-w-md flex-1">
-            <div className="mb-1.5 flex items-center justify-between gap-2">
-              <span className="eyebrow truncate text-muted-foreground">
-                Gesamtfortschritt
-              </span>
-              <span className="nums shrink-0 text-xs font-semibold text-muted-foreground">
-                Phase <span className="text-foreground">{currentPhase}</span>
-                <span className="mx-0.5">/</span>
-                {totalPhases}
-                <span className="ml-2 font-bold text-primary">{pct}%</span>
-              </span>
-            </div>
-            <div
-              className="h-1.5 w-full overflow-hidden rounded-full bg-secondary/70"
-              role="progressbar"
-              aria-valuemin={0}
-              aria-valuemax={100}
-              aria-valuenow={pct}
-              aria-label="Gesamtfortschritt der Ausbildung"
-            >
-              <motion.div
-                className="h-full rounded-full bg-gradient-to-r from-primary to-primary-glow shadow-[0_0_12px_hsl(var(--primary)/0.65)]"
-                initial={{ width: 0 }}
-                animate={{ width: `${pct}%` }}
-                transition={{ duration: 0.8, ease: [0.16, 1, 0.3, 1] }}
-              />
-            </div>
-          </div>
-        </div>
+        <nav className="nav" aria-label="Hauptnavigation">
+          {NAV.map((item) => (
+            <a key={item} href="#" className={item === "Ausbildung" ? "active" : undefined}>{item}</a>
+          ))}
+        </nav>
 
-        {/* Aktionen (rechts) */}
-        <div className="ml-auto flex shrink-0 items-center gap-1.5">
-          {/* Hell/Dunkel-Umschalter */}
-          <button
-            type="button"
-            onClick={toggleTheme}
-            aria-label="Hell/Dunkel umschalten"
-            title={isDark ? "Zu Light Mode wechseln" : "Zu Dark Mode wechseln"}
-            className="flex h-9 w-9 items-center justify-center rounded-xl border border-[hsl(var(--glass-border))] text-muted-foreground transition hover:bg-[hsl(0_0%_100%/0.05)] hover:text-foreground"
-          >
-            {isDark ? <Sun className="h-5 w-5" /> : <Moon className="h-5 w-5" />}
+        <div className="gam">
+          <span className="lvl desktop-only" title={`Level ${LEVEL}`}>{LEVEL}</span>
+          <span className="chip desktop-only" title="Erfahrungspunkte"><span className="k">XP</span><span className="v">{XP}</span></span>
+          <span className="chip desktop-only" title="Lern-Serie"><Flame className="h-3.5 w-3.5" style={{ color: "var(--tv-orange)" }} /> <span className="v">{STREAK}</span></span>
+
+          <button className="iconbtn" onClick={toggleTheme} aria-label={isDark ? "Light Mode aktivieren" : "Dark Mode aktivieren"} title={isDark ? "Light Mode" : "Dark Mode"}>
+            {isDark ? <Sun className="h-4 w-4" /> : <Moon className="h-4 w-4" />}
           </button>
-          <Button
-            size="sm"
-            variant="default"
-            onClick={handleContinue}
-            className="gap-1.5"
-          >
-            <Play className="h-3.5 w-3.5" />
-            <span className="hidden sm:inline">Fortsetzen</span>
-          </Button>
-          <Button
-            size="icon"
-            variant="ghost"
-            aria-label="Roadmap-Lotse öffnen"
-            title="Roadmap-Lotse (Chat)"
-            onClick={onOpenChat}
-            className={cn("text-muted-foreground hover:text-foreground")}
-          >
-            <MessageCircle className="h-5 w-5" />
-          </Button>
-          <Button
-            size="icon"
-            variant="ghost"
-            aria-label="Wissensdatenbank öffnen"
-            title="Wissensdatenbank"
-            onClick={onOpenKB}
-            className={cn("text-muted-foreground hover:text-foreground")}
-          >
-            <BookOpen className="h-5 w-5" />
-          </Button>
+          <button className="iconbtn desktop-only" onClick={onOpenKB} aria-label="Wissensdatenbank" title="Wissensdatenbank"><BookOpen className="h-4 w-4" /></button>
+          <button className="iconbtn desktop-only" onClick={onOpenChat} aria-label="Roadmap-Lotse" title="Roadmap-Lotse"><MessageCircle className="h-4 w-4" /></button>
+
+          <button className="upgrade desktop-only" onClick={toggleTier} title={tierActive ? `${tierLabel} aktiv – klicken zum Wechseln` : "Auf Mastermind upgraden"}>
+            {tierActive ? <><Crown className="mr-1 inline h-3.5 w-3.5" /> {tierLabel}</> : "Upgrade"}
+          </button>
+          <span className="avatar desktop-only" title="Profil">JG</span>
+
+          <button className="iconbtn mobile-only" onClick={() => setMenuOpen((o) => !o)} aria-label="Menü" aria-expanded={menuOpen}>
+            {menuOpen ? <X className="h-5 w-5" /> : <Menu className="h-5 w-5" />}
+          </button>
         </div>
       </div>
 
-      {/* Fortschritt auf kleinen Viewports (unter der Bar) – phasenbasiert */}
-      <div className="border-t border-[hsl(var(--hairline))] px-4 py-2.5 md:hidden">
-        <div className="mb-1.5 flex items-center justify-between gap-2">
-          <span className="eyebrow truncate text-muted-foreground">
-            Phase {currentPhase} / {totalPhases}
-          </span>
-          <span className="nums shrink-0 text-xs font-bold text-primary">
-            {pct}%
-          </span>
-        </div>
-        <div
-          className="h-1.5 w-full overflow-hidden rounded-full bg-secondary/70"
-          role="progressbar"
-          aria-valuemin={0}
-          aria-valuemax={100}
-          aria-valuenow={pct}
-          aria-label="Gesamtfortschritt der Ausbildung"
-        >
-          <motion.div
-            className="h-full rounded-full bg-gradient-to-r from-primary to-primary-glow shadow-[0_0_12px_hsl(var(--primary)/0.65)]"
-            initial={{ width: 0 }}
-            animate={{ width: `${pct}%` }}
-            transition={{ duration: 0.8, ease: [0.16, 1, 0.3, 1] }}
-          />
+      {/* Mobiles Dropdown-Menü */}
+      <div className={cn("mobile-menu", menuOpen && "open")}>
+        <div className="mobile-menu-inner">
+          <div className="mm-gam">
+            <span className="chip"><span className="k">LVL</span><span className="v">{LEVEL}</span></span>
+            <span className="chip"><span className="k">XP</span><span className="v">{XP}</span></span>
+            <span className="chip"><Flame className="h-3.5 w-3.5" style={{ color: "var(--tv-orange)" }} /> <span className="v">{STREAK}</span></span>
+          </div>
+          {NAV.map((item) => (
+            <a key={item} href="#" className={item === "Ausbildung" ? "active" : undefined} onClick={() => setMenuOpen(false)}>{item}</a>
+          ))}
+          <div className="mm-divider" />
+          <button className="mm" onClick={() => { onOpenKB(); setMenuOpen(false); }}><BookOpen className="h-4 w-4" /> Wissensdatenbank</button>
+          <button className="mm" onClick={() => { onOpenChat(); setMenuOpen(false); }}><MessageCircle className="h-4 w-4" /> Roadmap-Lotse</button>
+          <button className="mm-upgrade" onClick={() => { toggleTier(); setMenuOpen(false); }}>
+            {tierActive ? <><Crown className="mr-1 inline h-3.5 w-3.5" /> {tierLabel} aktiv</> : "Auf Mastermind upgraden"}
+          </button>
         </div>
       </div>
     </header>

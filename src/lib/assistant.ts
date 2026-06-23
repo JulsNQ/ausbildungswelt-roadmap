@@ -1,15 +1,15 @@
 // Lokale, KI-gestützte Antwort-Engine für den Roadmap-Lotsen.
 //
 // Arbeitet rein lokal/heuristisch (kein Netzwerk) und – wichtig – PHASEN-BASIERT,
-// passend zur sichtbaren 10-Phasen-Roadmap. Nutzt phases + phase-extras +
+// passend zur sichtbaren 12-Phasen-Roadmap. Nutzt phases + phase-extras +
 // mastermindOffers + den echten Phasen-Fortschritt + den gewählten Zugang (Tier).
 //
 // Modul-/Phasen-Referenzen werden als "phase:N" kodiert; der Chat rendert daraus
 // klickbare Chips, die per CustomEvent zur Phase springen.
 
 import type { ChatMessage, Tier } from "@/types";
-import { phases, type LeitfadenPhase } from "@/data/phases";
-import { phaseExtras, mastermindOffers, ofmAccess } from "@/data/phase-extras";
+import { phases, phaseLabel, type LeitfadenPhase } from "@/data/phases";
+import { phaseExtras, mastermindOffers } from "@/data/phase-extras";
 
 export interface AssistantContext {
   /** Erste nicht abgeschlossene Phase (Nummer). */
@@ -92,16 +92,17 @@ function lessonCount(p: LeitfadenPhase): number {
 
 function answerWhereToStart(ctx: AssistantContext): ChatMessage {
   const cur = byNumber(ctx.currentPhase) ?? phases[0];
-  const ex = phaseExtras[cur.number];
+  const ex = phaseExtras[cur.id];
   const isStart = ctx.donePhases.length === 0;
   return msg(
     [
       isStart
         ? "Du startest ganz vorne – bei **Phase 1**. Geh die Phasen der Reihe nach durch, eine nach der anderen."
-        : `Dein Fortschritt ist gespeichert. Weiter geht's bei **Phase ${cur.number}: ${cur.title}**.`,
+        : `Dein Fortschritt ist gespeichert. Weiter geht's bei **Phase ${phaseLabel(cur)}: ${cur.title}**.`,
       "",
       cur.goal ? `**Ziel:** ${cur.goal}` : "",
-      ex?.timingNote ? `\n**Reihenfolge & wann:** ${ex.timingNote}` : "",
+      ex?.learn ? `\n**Was du lernst:** ${ex.learn}` : "",
+      ex?.misc ? `\n**Sonstiges:** ${ex.misc}` : "",
       "\nTipp: Tippe unten auf den Chip, um direkt zur Phase zu springen.",
     ].filter(Boolean).join("\n"),
     [cur.number],
@@ -110,13 +111,13 @@ function answerWhereToStart(ctx: AssistantContext): ChatMessage {
 
 function answerWhatsNext(ctx: AssistantContext): ChatMessage {
   const cur = byNumber(ctx.currentPhase) ?? phases[0];
-  const ex = phaseExtras[cur.number];
+  const ex = phaseExtras[cur.id];
   const next = byNumber(cur.number + 1);
   return msg(
     [
-      `Deine aktuelle Phase ist **Phase ${cur.number}: ${cur.title}** – das ist dein nächster Schritt.`,
+      `Deine aktuelle Phase ist **Phase ${phaseLabel(cur)}: ${cur.title}** – das ist dein nächster Schritt.`,
       ex?.outcome ? `\n**Was du danach kannst:** ${ex.outcome}` : "",
-      next ? `\nDanach kommt **Phase ${next.number}: ${next.title}**.` : "\nDanach folgt der Abschluss: Research & Echtgeld.",
+      next ? `\nDanach kommt **Phase ${phaseLabel(next)}: ${next.title}**.` : "\nDanach folgt der Abschluss: Research & Echtgeld.",
     ].filter(Boolean).join("\n"),
     next ? [cur.number, next.number] : [cur.number],
   );
@@ -124,12 +125,12 @@ function answerWhatsNext(ctx: AssistantContext): ChatMessage {
 
 function answerTutorialsFirst(ctx: AssistantContext, raw: string): ChatMessage {
   const target = findPhaseByText(raw) ?? byNumber(ctx.currentPhase) ?? phases[0];
-  const ex = phaseExtras[target.number];
+  const ex = phaseExtras[target.id];
   if (!target.theory.length) {
     return msg(
       [
-        `In **Phase ${target.number}: ${target.title}** gibt es keine neuen Videos – hier liegt der Fokus voll auf der Praxis.`,
-        ex?.timingNote ? `\n**Hinweis:** ${ex.timingNote}` : "",
+        `In **Phase ${phaseLabel(target)}: ${target.title}** gibt es keine neuen Videos – hier liegt der Fokus voll auf der Praxis.`,
+        ex?.misc ? `\n**Sonstiges:** ${ex.misc}` : "",
       ].filter(Boolean).join("\n"),
       [target.number],
     );
@@ -139,10 +140,10 @@ function answerTutorialsFirst(ctx: AssistantContext, raw: string): ChatMessage {
     .join("\n");
   return msg(
     [
-      `Für **Phase ${target.number}: ${target.title}** schaust du die Video-Gruppen in dieser Reihenfolge – sie bauen aufeinander auf:`,
+      `Für **Phase ${phaseLabel(target)}: ${target.title}** schaust du die Video-Gruppen in dieser Reihenfolge – sie bauen aufeinander auf:`,
       "",
       list,
-      ex?.timingNote ? `\n**Wann/Reihenfolge:** ${ex.timingNote}` : "",
+      ex?.misc ? `\n**Sonstiges:** ${ex.misc}` : "",
       "\nTipp: Jedes Video 2× ansehen – 1. Durchgang Verständnis, 2. Durchgang Notizen.",
     ].filter(Boolean).join("\n"),
     [target.number],
@@ -185,10 +186,10 @@ function answerOfmVsMastermind(ctx: AssistantContext): ChatMessage {
     : "Du bist aktuell im **Orderflow Mastery**-Zugang (Basis) – die Live-Formate sind für dich gesperrt.";
   return msg(
     [
-      "Es gibt zwei Zugangs-Stufen – **derselbe Lehrplan (die 10 Phasen)**, aber unterschiedlich viel Live-Begleitung:",
+      "Es gibt zwei Zugangs-Stufen – **derselbe Lehrplan (die 12 Phasen)**, aber unterschiedlich viel Live-Begleitung:",
       "",
       "**Orderflow Mastery (Basis)**",
-      "Der komplette Lehrplan als Aufzeichnungen in deinem Tempo – die 10 Phasen von Grundlagen & Bias bis zur Performance-Evaluation.",
+      "Der komplette Lehrplan als Aufzeichnungen in deinem Tempo – die 12 Phasen von Grundlagen & Bias bis zur Performance-Evaluation.",
       "",
       "**Mastermind (voller Zugang)**",
       "Alles aus der Basis **plus** laufende Live-Begleitung:",
@@ -199,27 +200,16 @@ function answerOfmVsMastermind(ctx: AssistantContext): ChatMessage {
   );
 }
 
-function answerOrga(): ChatMessage {
-  return msg(
-    [
-      `**${ofmAccess.title}**`,
-      "",
-      ofmAccess.description,
-      "",
-      "Den Beitritts-Link findest du im Bereich **Orderflow Mastery – Zugänge & Organisation** direkt unter der Roadmap.",
-    ].join("\n"),
-  );
-}
-
 function describePhase(p: LeitfadenPhase): ChatMessage {
-  const ex = phaseExtras[p.number];
+  const ex = phaseExtras[p.id];
   const lc = lessonCount(p);
   const lines = [
-    `**Phase ${p.number}: ${p.title}**`,
+    `**Phase ${phaseLabel(p)}: ${p.title}**`,
     p.goal ? `\n**Wofür?** ${p.goal}` : "",
+    ex?.learn ? `\n**Was du lernst:** ${ex.learn}` : "",
     ex?.outcome ? `\n**Was du danach kannst:** ${ex.outcome}` : "",
-    ex?.timingNote ? `\n**Reihenfolge & wann:** ${ex.timingNote}` : "",
-    lc ? `\n**Umfang:** ${lc} Lektionen · ${p.todos.length} Aufgaben` : (p.todos.length ? `\n**Aufgaben:** ${p.todos.length}` : ""),
+    ex?.misc ? `\n**Sonstiges:** ${ex.misc}` : "",
+    lc ? `\n**Umfang:** ${lc} Lektionen${p.todos.length ? ` · ${p.todos.length} Aufgaben` : ""}` : (p.todos.length ? `\n**Aufgaben:** ${p.todos.length}` : ""),
   ].filter(Boolean);
   return msg(lines.join("\n"), [p.number]);
 }
@@ -270,9 +260,6 @@ export async function askAssistant(
   }
   if (includesAny(q, ["webinar", "live trading", "live tradings", "wann live", "events", "sonntag", "zoom", "open floor", "faq call"]) || (q.includes("mastermind") && includesAny(q, ["wann", "termin", "live", "calls"]))) {
     return answerLiveWebinars(ctx);
-  }
-  if (includesAny(q, ["whatsapp", "zugang", "zugaenge", "organisation", "orga", "gruppe", "beitreten"])) {
-    return answerOrga();
   }
   if (includesAny(q, ["welcher weg", "welche welt", "welcher pfad", "welchen weg", "passt zu mir", "scalping oder", "intraday oder", "spezialisierung", "scalping vs"])) {
     return answerWhichPath();

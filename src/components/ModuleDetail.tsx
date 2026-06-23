@@ -97,7 +97,7 @@ function NodeChip({
       type="button"
       onClick={onClick}
       className={cn(
-        "inline-flex max-w-full items-center gap-1.5 rounded-full border border-[hsl(var(--hairline))] bg-[hsl(0_0%_100%/0.03)] px-2.5 py-1",
+        "inline-flex max-w-full items-center gap-1.5 rounded-md border border-[hsl(var(--hairline))] bg-[hsl(0_0%_100%/0.03)] px-2.5 py-1",
         "text-xs font-medium text-card-foreground transition",
         "hover:border-primary/50 hover:text-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring",
       )}
@@ -105,7 +105,7 @@ function NodeChip({
       {color ? (
         <span
           aria-hidden
-          className="h-2 w-2 shrink-0 rounded-full"
+          className="h-2 w-2 shrink-0 rounded-md"
           style={{ backgroundColor: color }}
         />
       ) : null}
@@ -204,19 +204,19 @@ export default function ModuleDetail({
                 node.hasExam) && (
                 <div className="flex flex-wrap items-center gap-1.5 pt-1.5 text-xs text-muted-foreground">
                   {node.lessonCount != null ? (
-                    <span className="inline-flex items-center gap-1.5 rounded-full border border-[hsl(var(--hairline))] bg-[hsl(0_0%_100%/0.03)] px-2.5 py-1">
+                    <span className="inline-flex items-center gap-1.5 rounded-md border border-[hsl(var(--hairline))] bg-[hsl(0_0%_100%/0.03)] px-2.5 py-1">
                       <BookOpen className="h-3.5 w-3.5 text-primary" />
                       <span className="nums">{node.lessonCount}</span> Lektionen
                     </span>
                   ) : null}
                   {node.durationLabel ? (
-                    <span className="inline-flex items-center gap-1.5 rounded-full border border-[hsl(var(--hairline))] bg-[hsl(0_0%_100%/0.03)] px-2.5 py-1">
+                    <span className="inline-flex items-center gap-1.5 rounded-md border border-[hsl(var(--hairline))] bg-[hsl(0_0%_100%/0.03)] px-2.5 py-1">
                       <Clock className="h-3.5 w-3.5 text-primary" />
                       {node.durationLabel}
                     </span>
                   ) : null}
                   {node.hasExam ? (
-                    <span className="inline-flex items-center gap-1.5 rounded-full border border-[hsl(var(--hairline))] bg-[hsl(0_0%_100%/0.03)] px-2.5 py-1">
+                    <span className="inline-flex items-center gap-1.5 rounded-md border border-[hsl(var(--hairline))] bg-[hsl(0_0%_100%/0.03)] px-2.5 py-1">
                       <GraduationCap className="h-3.5 w-3.5 text-primary" />
                       Mit Prüfung
                     </span>
@@ -236,7 +236,7 @@ export default function ModuleDetail({
                   >
                     <div
                       aria-hidden
-                      className="pointer-events-none absolute -right-8 -top-10 h-28 w-28 rounded-full bg-primary/10 blur-3xl"
+                      className="pointer-events-none absolute -right-8 -top-10 h-28 w-28 rounded-md bg-primary/10 blur-3xl"
                     />
                     <div
                       aria-hidden
@@ -310,7 +310,7 @@ export default function ModuleDetail({
                     {node.keyTopics?.map((topic) => (
                       <span
                         key={topic}
-                        className="inline-flex items-center rounded-full border border-[hsl(var(--hairline))] bg-[hsl(0_0%_100%/0.03)] px-2.5 py-1 text-xs font-medium text-foreground"
+                        className="inline-flex items-center rounded-md border border-[hsl(var(--hairline))] bg-[hsl(0_0%_100%/0.03)] px-2.5 py-1 text-xs font-medium text-foreground"
                       >
                         {topic}
                       </span>
@@ -385,7 +385,7 @@ export default function ModuleDetail({
                       {/* dieses Modul */}
                       <div className="flex items-center justify-center px-1">
                         <div
-                          className="rounded-full border px-2.5 py-1 text-center text-xs font-semibold text-card-foreground"
+                          className="rounded-md border px-2.5 py-1 text-center text-xs font-semibold text-card-foreground"
                           style={{
                             borderColor: track ? `${track.color}66` : undefined,
                             backgroundColor: track

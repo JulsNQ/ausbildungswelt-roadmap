@@ -12,8 +12,8 @@ export type TrackId =
 
 export type TrackKind = "shared" | "weg" | "overlay";
 
-/** Tier: für alle, oder nur Mastermind. */
-export type Tier = "beide" | "mastermind";
+/** Tier: für alle, Mastermind, oder die höhere Stufe Excellence Mastermind. */
+export type Tier = "beide" | "mastermind" | "excellence";
 
 /** Roher Status, wie er ggf. vom Host kommt. Abgeleiteter Status siehe deriveStatus(). */
 export type ModuleStatus = "done" | "active" | "available" | "locked" | "coming";
